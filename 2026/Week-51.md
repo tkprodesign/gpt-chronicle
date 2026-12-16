@@ -695,3 +695,44 @@ The production project must not be called the clone project, and the former proj
 ### Chronicle recovery
 
 The user invoked **Rdk ptc** to request this recovery/logging pass. The Week 51 archive was checked before writing; this exchange was not already present. The existing Greensphere summary's terminology was also corrected to use **production project** and **former project** consistently.
+
+
+---
+
+## Conversation: Greensphere — Supabase project creation and connection preparation
+
+**Date:** Wednesday, December 16, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Creating a dedicated Supabase backend for the Greensphere Company Hub production project
+
+### User and assistant exchange
+
+**User:** Asked to create a Supabase project for Greensphere Company Hub and connect it for possible future use.
+
+**Assistant:** Confirmed the intention to create a separate backend under the TK Pro Design Supabase organization, without changing the live website or creating database tables yet. Recommended the London region.
+
+**User:** Approved the TK Pro Design organization and asked how project credentials would be obtained.
+
+**Assistant:** Explained that the project URL and publishable key are available from Supabase project API settings, while secret keys must remain server-side and must never be exposed in browser code. Asked which of the two connected account entries to use.
+
+**User:** Selected the project name `greensphere-company-hub`, then confirmed use of the **Primary** Supabase connection.
+
+**Assistant:** Created the project successfully and verified its status as `ACTIVE_HEALTHY`.
+
+### Verified project details
+
+- **Project name:** `greensphere-company-hub`
+- **Organization:** TK Pro Design
+- **Connection used:** Primary
+- **Project reference:** `tlxkiwskipavwlxpqatk`
+- **Region:** `eu-west-2` (London)
+- **Project URL:** `https://tlxkiwskipavwlxpqatk.supabase.co`
+- **Status:** `ACTIVE_HEALTHY`
+- A modern publishable key was retrieved. No secret/service-role key was retrieved or exposed.
+- No tables, schema, policies, functions, or application integrations were created or changed.
+- The project has not yet been connected to Lovable. That remains a separate step requiring deliberate configuration.
+- The secret key can be obtained from the Supabase project's API Keys settings and must be stored only in server-side secrets.
+
+### Chronicle recovery
+
+This entry records the project creation and the credential handoff accurately. The Supabase project is created and healthy; Lovable connection and any future schema work remain pending.
