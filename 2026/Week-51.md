@@ -369,3 +369,33 @@ The assistant recommended confirming that DC is genuinely online before resuming
 ### Assistant
 
 Recognised PTC as the manual Chronicle recovery trigger and inspected the RDK protocol, README, and current Week 51 archive. The current exchange is being appended and verified. The repository is still public, so this entry is limited to a work-summary record and contains no credentials or private account data.
+
+
+---
+
+## Conversation: Desktop Commander verification before battery identification
+
+**Date:** Wednesday, December 16, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Confirming Desktop Commander is genuinely live before collecting laptop and battery specifications
+
+### User and assistant exchange
+
+**User:** dc live, i nned pc an battery specs so i can ask a dealer for cost of new battery
+
+**Assistant:** Used the available prior hardware notes to identify the laptop as a CLEVO W150HNM / W170HN with 8 GB RAM and a 320 GB HDD, and supplied tentative replacement-battery information from listings: 11.1V, 6-cell Li-ion, with several possible capacities and part numbers. The assistant cautioned that the original battery label must be checked before purchase.
+
+**User:** you don kolo, first check if dc is live
+
+**Assistant:** Checked the available Desktop Commander device status and reported that DESKTOP-VC62086 was Offline on both linked DC accounts. The ALT DC record had a recent last-seen timestamp, but the device itself was still reported Offline. No live PC commands or hardware inspection were possible.
+
+**User:** ptc
+
+**Assistant:** Recognised PTC as the manual Chronicle logging trigger and is recording this missing exchange in Week 51, then verifying the GitHub update.
+
+### Outcome and constraints
+
+- DC was reported Offline by the device-status lookup; no live hardware inventory was collected.
+- The previously supplied battery details are tentative compatibility leads, not a confirmed battery identification.
+- Before recommending or ordering a replacement, inspect the physical battery label and verify its exact part number, voltage, connector, dimensions, and fit.
+- Resume live PC inspection only after Desktop Commander reports the device Online.
