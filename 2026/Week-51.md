@@ -221,3 +221,47 @@ Recognised PTC as the manual Chronicle logging trigger. This new conversation co
 - No official native HubSim-to-ChatGPT connector has been verified.
 - A custom MCP connector remains a proposed option, not a deployed or tested integration.
 - HubSim API availability must be checked against the actual operations required before purchasing an API-enabled plan.
+
+
+---
+
+## Conversation: UPS Logistics subdomain build planning
+
+**Date:** Wednesday, December 16, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Reusing `tkprodesign/ups-logistics` for a new build while protecting the existing UPS Express Services website
+
+### Recovered conversation summary
+
+The user confirmed that `tkprodesign/ups-logistics` is the repository to use for a new build and that the new build will be deployed on a dedicated subdomain. The existing `upsexpresssservices.com` website must remain separate and untouched.
+
+Repository inspection established:
+
+- The repository's default branch is `main`.
+- It is a PHP project.
+- The existing `.github/workflows/deploy.yml` workflow runs on pushes to `main` and uses FTP credentials stored in GitHub Secrets.
+- The current workflow targets `/upsexpresssservices.us/htdocs`, uploads changed files, and deletes remote files removed from Git.
+- A successful workflow run was observed: https://github.com/tkprodesign/ups-logistics/actions/runs/24967784763
+- A failed workflow run was observed: https://github.com/tkprodesign/ups-logistics/actions/runs/24967578672
+- The `.us` directory name may be a hosting folder and was not verified as the public hostname.
+- No repository files or deployment settings were changed.
+
+### Assistant response
+
+Confirmed `tkprodesign/ups-logistics` as the canonical repository for the new build, with the existing website protected and the new build assigned a separate deployment destination. The existing workflow must be preserved while a distinct deployment target is established for the subdomain. No changes were made.
+
+### User
+
+> Rdk ptc
+
+### Assistant
+
+Recognised the RDK recovery trigger and PTC manual logging trigger, inspected the Chronicle protocol and Week 51 archive, and is recording this missing UPS Logistics planning exchange. The archive update will be verified before success is claimed.
+
+### Constraints carried forward
+
+- Keep `upsexpresssservices.com` production separate and protected.
+- Do not overwrite its hosting directory.
+- Preserve the existing deployment workflow.
+- Establish a separate destination for the new subdomain before deploying the new build.
+- Do not modify the repository or deployment configuration without authorization.
