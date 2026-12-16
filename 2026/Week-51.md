@@ -736,3 +736,29 @@ The user invoked **Rdk ptc** to request this recovery/logging pass. The Week 51 
 ### Chronicle recovery
 
 This entry records the project creation and the credential handoff accurately. The Supabase project is created and healthy; Lovable connection and any future schema work remain pending.
+
+
+---
+
+## Conversation: Greensphere — Supabase connection confirmed in Lovable
+
+**Date:** Wednesday, December 16, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** User confirms the existing Supabase project is connected to the Greensphere Company Hub production project in Lovable.
+
+### User confirmation
+
+**User:** “I have connected it.”
+
+This confirms the user's completion of the Lovable connection step for the Supabase project created in the preceding exchange:
+
+- **Supabase project:** `greensphere-company-hub`
+- **Project reference:** `tlxkiwskipavwlxpqatk`
+- **Organization:** TK Pro Design
+- **Region:** `eu-west-2` (London)
+
+The connection was user-reported; no independent verification of Lovable's connection status was performed in this exchange. No schema, tables, policies, or application code were changed.
+
+### Chronicle action
+
+Recorded the user's confirmation without overstating independent verification.  
