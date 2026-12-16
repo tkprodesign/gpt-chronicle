@@ -84,3 +84,42 @@ So PTC, atk, ply as their shorts, case insensitive
 **User:** To test you, PTC
 
 **Assistant:** Invoked the manual recovery trigger. The current conversation's unlogged discussion and this test invocation are being recorded; success is not claimed until the GitHub update is verified.
+
+---
+
+## Conversation: HNT status check and waiting for PC/DC
+
+**Date:** Wednesday, December 16, 2026  
+**Topic:** Resuming Windows Wi-Fi optimisation after the PC was shut down; manual Chronicle trigger test
+
+### User
+
+> Hnt
+
+### Assistant
+
+Reported that the current work was Windows Wi-Fi stability optimisation on the Intel Dual Band Wireless-AC 3165, with the next step being to restore Desktop Commander responsiveness before inspecting adapter power management and applying safe, lightweight settings. No Wi-Fi settings had been changed.
+
+### User
+
+> Ptc
+
+### Assistant
+
+Checked the Week 51 archive and reported three existing conversation entries, including the manual trigger selection and PTC test. The assistant did not yet append this HNT exchange.
+
+### User
+
+> Pc down so we are waiting ptc
+
+### Assistant
+
+Acknowledged that the PC was shut down and that work must wait until Desktop Commander is back online. No settings were changed.
+
+### User
+
+> Ptc
+
+### Assistant
+
+Recognised PTC as the manual Chronicle recovery trigger and is appending this missing exchange to Week 51, then verifying the GitHub update.
