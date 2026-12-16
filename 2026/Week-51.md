@@ -580,3 +580,40 @@ The user asked for a new chat title and requested guidance from previous Chronic
 - Treat the CSV as highly sensitive: do not expose, quote, or reproduce saved passwords in chat.
 - Once Google is connected, locate the file and provide its actual direct download URL.
 
+
+
+---
+
+## Conversation: Northcrest Bank — three homepage baby steps and Canaan documentation
+
+**Date:** Wednesday, December 16, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Recovering the three mock-homepage iterations and preserving their progression in the Northcrest source repository
+
+### User and assistant exchange
+
+**User:**
+
+> We have now done 3 instances of mock homepage, intelligently retrieve and intelligently save in Canaan like something of baby steps Rdk ptc
+
+**Assistant:** Recognised RDK as the manual Chronicle recovery trigger. Retrieved and reviewed the Chronicle README, RDK protocol, and current Week 51 archive. Recovered the three cumulative Northcrest homepage iterations:
+
+1. **First concept:** a standalone dark-navy homepage mockup with the initial navigation, hero, assurance strip, service cards, feature band, closing CTA, and footer.
+2. **Brand alignment:** refreshed the concept with Northcrest's official logo/favicon, navy-blue/ice/gold palette, Manrope and Inter typography, responsive refinements, and reduced-motion support.
+3. **Long-form extension:** preserved the existing homepage and added Personal Banking, Business Banking, Northcrest principles, a customer journey, and an interactive concept-status FAQ. The section pacing was informed by MevrelBank and Northfield Crest references without copying their wording or claims.
+
+The implementation history was recovered as belonging to the staging repository `tkprodesign/ups-logistics`, branch `staging/northcrest-preview`, with the preview at https://nfs.22web.org/. Canaan is the Northcrest brand/source repository `codywoods8899/nothcrestbank`; the intended documentation file was `docs/website/NORTHCREST-HOMEPAGE-PROGRESSION.md`.
+
+A direct GitHub file-creation attempt in Canaan and an alternate Git blob creation attempt were both rejected with HTTP 403, **“Resource not accessible by integration.”** Therefore, the baby-step document has **not** been saved in Canaan and no Canaan repository change is claimed. The attempted writes did not alter the repository.
+
+### Project guardrails preserved
+
+- Treat the three homepage iterations as cumulative baby steps; do not replace or flatten the earlier work.
+- Keep the Northcrest brand/source repository separate from the Egypt staging implementation.
+- The current mockup is a concept preview, not a live bank or financial service.
+- Do not alter UPS Express production or imply that Northcrest production has launched.
+- Next progress should be incremental: review the long page at desktop/mobile sizes, accessibility and interaction, then make only targeted refinements.
+
+### Chronicle outcome
+
+This exchange is being added as a paired user/assistant record. The Canaan write is explicitly marked blocked rather than successful; no private credentials or sensitive account data are included.
