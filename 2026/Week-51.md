@@ -293,3 +293,27 @@ The bank build repository is **`tkprodesign/velmora.us`**, created by **`coddywo
 - Keep the main deployment distinct from the staging/preview deployment.
 - Do not confuse the Velmora Bank repository or its staging subdomain with the UPS Logistics repository or the existing UPS Express Services website.
 - Do not alter either project's deployment configuration without explicit authorization.
+
+
+---
+
+## Conversation: Velmora Bank build location clarified — UPS repository staging
+
+**Date:** Wednesday, December 16, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Clarifying which repository will host the Velmora Bank website build and its staging subdomain
+
+### User
+
+> That is the repo for the new bank but we would build the site on the other ups repo because we want to test it first on a subdomain
+
+### Assistant
+
+Acknowledged that **Velmora Bank** is the new bank project, but its website will be built inside the other **UPS repository** first and tested on a subdomain as a staging environment. The main deployment will be handled separately after approval. The bank project remains distinct from UPS Express Services, and no deployment settings will be changed without the user's approval.
+
+### Clarification carried forward
+
+- tkprodesign/velmora.us is the bank project's repository, created by coddywoods with tkprodesign added as collaborator; it identifies the bank project but is not the repository where the website build will initially be developed.
+- The website build is to take place in the other UPS repository, with a subdomain used for staging/testing before main deployment.
+- Keep the existing UPS Express Services production website separate and protected.
+- Do not change deployment configuration or destinations without explicit authorization.
