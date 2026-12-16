@@ -399,3 +399,33 @@ Recognised PTC as the manual Chronicle recovery trigger and inspected the RDK pr
 - The previously supplied battery details are tentative compatibility leads, not a confirmed battery identification.
 - Before recommending or ordering a replacement, inspect the physical battery label and verify its exact part number, voltage, connector, dimensions, and fit.
 - Resume live PC inspection only after Desktop Commander reports the device Online.
+
+---
+
+## Conversation: Renaming the Windows PC to CHRONOSCRIBE
+
+**Date:** Wednesday, December 16, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Choosing a new Windows computer name and checking it through Desktop Commander
+
+### User and assistant exchange
+
+**User:** Chose **CHRONOSCRIBE** as the new PC name and asked for the computer to be renamed.
+
+**Assistant:** Attempted to run `Rename-Computer -NewName 'CHRONOSCRIBE' -Force` through Desktop Commander. The command did not execute: the command-block check timed out because PowerShell did not answer within 15 seconds. No rename was completed.
+
+**User:** Asked whether restarting would make the rename effective, then asked Desktop Commander to open the place where the changed name could be seen.
+
+**Assistant:** Launched Windows System Properties with `control.exe sysdm.cpl` through the ALT DC device. The process started (PID 6816), but the visible computer name had not yet been confirmed. The assistant clarified that the earlier rename attempt failed, so the dialog would show the actual current name rather than prove that CHRONOSCRIBE had been applied.
+
+**User:** PTC
+
+**Assistant:** Recognised PTC as the manual Chronicle logging trigger and began checking the protocol and Week 51 archive before recording this exchange.
+
+### Outcome and pending verification
+
+- **Chosen name:** `CHRONOSCRIBE`.
+- **Rename status:** Not completed; the rename command was blocked before execution.
+- **System Properties:** Launch was accepted by Desktop Commander, but the user has not yet confirmed what name the dialog displays.
+- **Restart:** Still required after a successful rename for the new computer name to take effect.
+- No claim is made that the PC has been renamed.
