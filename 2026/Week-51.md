@@ -521,3 +521,27 @@ The user asked for a new chat title and requested guidance from previous Chronic
 - **Android plan:** Resume with BlueStacks on the Windows PC when it is back up.
 - **PC status:** Down at the time of this exchange; no BlueStacks installation or configuration has been performed.
 - **No claim** that Google sign-in, WhatsApp, or BlueStacks has been tested yet.
+
+
+---
+
+## Conversation: DROIDSHIFT — PTC follow-up
+
+**Date:** Wednesday, December 16, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Repeating the manual Chronicle trigger in the DROIDSHIFT conversation
+
+### User and assistant exchange
+
+**User:**
+
+> Ptc again
+
+**Assistant:** Recognised PTC as the manual Chronicle logging trigger. Re-read the Chronicle README, RDK protocol, and Week 51 archive; confirmed the prior DROIDSHIFT entry exists. This follow-up invocation is being appended as a separate recovery record, without repeating the already logged DROIDSHIFT history.
+
+### Status carried forward
+
+- The conversation remains named **DROIDSHIFT**.
+- HubSim remains abandoned for this task; no support contact or additional credits are being pursued.
+- BlueStacks setup remains deferred until the Windows PC is available.
+- No PC operation or BlueStacks installation was performed in this exchange.
