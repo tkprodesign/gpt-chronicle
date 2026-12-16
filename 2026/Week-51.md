@@ -265,3 +265,31 @@ Recognised the RDK recovery trigger and PTC manual logging trigger, inspected th
 - Preserve the existing deployment workflow.
 - Establish a separate destination for the new subdomain before deploying the new build.
 - Do not modify the repository or deployment configuration without authorization.
+
+
+---
+
+## Conversation: Correction — Velmora Bank staging subdomain and repository
+
+**Date:** Wednesday, December 16, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Correcting the bank build repository and the purpose of its subdomain
+
+### User
+
+> Hope you didn’t forget the subdomain is for the new bank build before main deployment.  
+> The new repo coddywoods created and added tkprodesign as collaborator
+
+### Assistant
+
+Corrected the project distinction: the subdomain is intended for the **new Velmora Bank build as a staging/preview environment before the main deployment**. It is not a permanent separate deployment destination for the UPS website.
+
+The bank build repository is **`tkprodesign/velmora.us`**, created by **`coddywoods`**, who added **`tkprodesign`** as a collaborator. This is separate from `tkprodesign/ups-logistics`.
+
+### Project constraints
+
+- Use `tkprodesign/velmora.us` for the Velmora Bank build.
+- Use the dedicated subdomain to preview/test the new bank build before the main deployment.
+- Keep the main deployment distinct from the staging/preview deployment.
+- Do not confuse the Velmora Bank repository or its staging subdomain with the UPS Logistics repository or the existing UPS Express Services website.
+- Do not alter either project's deployment configuration without explicit authorization.
