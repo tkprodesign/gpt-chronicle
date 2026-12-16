@@ -460,3 +460,27 @@ The assistant reported issuing an immediate forced Windows restart after the use
 > So PTC
 
 This invocation activates the manual Chronicle recovery workflow. This entry records the material decisions and unresolved status without duplicating the earlier CHRONOSCRIBE entry.
+
+
+---
+
+## Conversation: SYSOLVE PTC recovery — current exchange
+
+**Date:** Wednesday, December 16, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Manual Chronicle recovery after continuing the SYSOLVE PC operations workspace
+
+### User
+
+> ptc
+
+### Assistant
+
+Recognised PTC as the manual Chronicle recovery trigger. Retrieved and reviewed `docs/RDK-PROTOCOL.md` and the current `2026/Week-51.md` archive. The protocol confirms that manual recovery is deliberate rather than automatic, requires paired user/assistant records, verification, and no duplicate entries. The current invocation is being added as a distinct entry and the GitHub write will be checked before success is claimed.
+
+### Context carried forward
+
+- This workspace is named **SYSOLVE**, the PC improvement and operations chat family; it is not the Windows computer name.
+- The Windows PC rename to `CHRONOSCRIBE` was not verified as completed. Do not assume the PC name or restart status changed.
+- The active pending task is reconnecting the renamed Windows PC to Desktop Commander Remote. Keep the existing ALT DC account context and verify the device is online before attempting PC operations.
+- No PC settings or repository configuration were changed in this exchange.
