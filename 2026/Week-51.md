@@ -641,10 +641,57 @@ This exchange is being added as a paired user/assistant record. The Canaan write
 
 - The repository was created through the user's Git sync action; the user reports that it was automatically created.
 - Repository URL: https://github.com/tkprodesign/greensphere-company-hub
-- The recent project work involved cloning the Greensphere Technologies Lovable project into the user's own Lovable workspace, publishing the clone, and connecting the custom domain through Cloudflare.
+- The recent project work involved moving the Greensphere Technologies Lovable project into the user's own Lovable workspace and connecting the custom domain through Cloudflare. The user's current official project is the **production project**; the previous Pepple-owned project is the **former project**. Do not call the production project a clone or the former project the original.
 - The apex DNS records supplied by Lovable had previously been added to Cloudflare and verified. This exchange did not modify DNS, Lovable settings, or GitHub source files.
 - The new repository is a useful source-control connection for the user's Greensphere project. Do not assume the Git sync itself proves that every project asset or external document was transferred; inspect the actual tree when completeness matters.
 
 ### Chronicle recovery
 
 The current exchange was checked against the existing Week 51 archive. No matching Greensphere Git-sync entry was present, so this distinct exchange is being appended once. No credentials, DNS verification tokens, or private account data are included.
+
+
+---
+
+## Conversation: Greensphere — production project naming, PDF transfer, and GitHub service incident
+
+**Date:** Wednesday, December 16, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Clarifying GitHub errors, confirming the two PDF uploads, and correcting the official project terminology
+
+### User and assistant exchange
+
+**User:** Reported that pages/sites other than GitHub.com were producing an error page, and supplied a transcription of the GitHub error screen.
+
+**Assistant:** Explained that the error did not by itself indicate a problem with the user's GitHub account and suggested checking GitHub Status, a private tab, and another network.
+
+**User:** Supplied the GitHub Status page transcription showing an active incident titled **“Disruption with some GitHub services due to Docker outage”**, with updates at 21:05 and 21:10 UTC on December 16, 2026. The incident described Docker download errors on Actions runners and impacted performance for some GitHub services.
+
+**Assistant:** Explained that the reported incident was a plausible cause of the GitHub errors and advised against changing account, DNS, repository, or Lovable settings solely because of the incident. The later live-status check did not independently confirm the incident remained active, so no current resolution status was claimed.
+
+**User:**  
+> Never mind that. Another additional thing is i successfully just uploaded the 2 pdf found in files of 1st project to files of clone project  
+> Ptc
+
+**Assistant:** Acknowledged that the two PDFs had been transferred from the former project's Files area into the current project's Files area.
+
+**User:**  
+> Clone project don’t sound right, it’s currently the official project so it is production project and the former should no longer be called original  
+> Project
+
+**Assistant:** Confirmed the terminology correction:
+- **Production project / official project:** the current official Greensphere Company Hub project, ID `c65d6be5-be8f-4063-8f04-0855965c9b82`.
+- **Former project:** the previous Pepple-owned project, ID `2034e347-f420-4101-8d5f-d4157f50b098`.
+
+The production project must not be called the clone project, and the former project must not be called the original project.
+
+### Verified progress and carry-forward rules
+
+- The user reports successfully uploading **two PDFs** from the former project's Files area into the production project's Files area. This is user-confirmed; no independent file-content inspection was performed in this exchange.
+- Treat the current project as the official **production project**.
+- Refer to the previous Pepple-owned project only as the **former project**.
+- Do not repeat the PDF upload or describe it as pending.
+- No GitHub source files, Lovable project settings, Cloudflare DNS records, or account settings were changed during this exchange.
+
+### Chronicle recovery
+
+The user invoked **Rdk ptc** to request this recovery/logging pass. The Week 51 archive was checked before writing; this exchange was not already present. The existing Greensphere summary's terminology was also corrected to use **production project** and **former project** consistently.
