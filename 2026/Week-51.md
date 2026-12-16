@@ -123,3 +123,18 @@ Acknowledged that the PC was shut down and that work must wait until Desktop Com
 ### Assistant
 
 Recognised PTC as the manual Chronicle recovery trigger and is appending this missing exchange to Week 51, then verifying the GitHub update.
+
+---
+
+## Conversation: Chat limit and transition to a new chat
+
+**Date:** Wednesday, December 16, 2026  
+**Topic:** User was forced to start a new chat after the previous conversation reached its limit
+
+### User
+
+> PTC , chat reached limit and I was forced to click new chat
+
+### Assistant
+
+Recognised PTC as the manual Chronicle logging trigger. This new conversation continues the Chronicle workflow after the previous chat reached its message limit; the exchange is being added to Week 51 and checked for duplication.
