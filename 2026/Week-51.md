@@ -317,3 +317,55 @@ Acknowledged that **Velmora Bank** is the new bank project, but its website will
 - The website build is to take place in the other UPS repository, with a subdomain used for staging/testing before main deployment.
 - Keep the existing UPS Express Services production website separate and protected.
 - Do not change deployment configuration or destinations without explicit authorization.
+
+
+---
+
+## Conversation: Pending tasks recap while Desktop Commander reconnects
+
+**Date:** Wednesday, December 16, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Reviewing unfinished work across recent conversations
+
+### User
+
+> gimme launch code
+
+> dc is loading, what are our pending tasks down this thread of chats?
+
+### Assistant
+
+Provided the Desktop Commander launch command:
+
+```bash
+npx @wonderwhy-er/desktop-commander@latest remote
+```
+
+Summarised the pending work:
+
+1. **Desktop Commander / Windows PC**
+   - Inspect Intel Dual Band Wireless-AC 3165 Wi-Fi stability, driver, power management, and reconnection behaviour.
+   - Apply only safe, evidence-based changes and avoid disconnecting DC without warning.
+   - Confirm whether the earlier PC performance cleanup was completed. Opera memory use, Windows Search indexing, and Windows Media Player Network Sharing had been identified for review; preserve essential services and active work processes.
+
+2. **Android cloud phone — v-droid**
+   - Confirm whether the v-droid-light Android 13 instance finishes booting and remains online.
+   - Resolve the conflicting offline/online status display.
+   - Test Google sign-in, WhatsApp installation and use, persistence, and free-tier limits.
+   - Investigate native HubSim-to-ChatGPT integration, with a custom MCP connector only as a fallback after verifying the required API operations.
+
+3. **PC startup and shutdown**
+   - Verify actual boot, shutdown, and restart performance after the next restart; do not assume the earlier attempt solved the issue.
+
+4. **Older PC task**
+   - Retrieve the installed-app list sorted by newest installation date, then by name; the previous attempt timed out.
+
+The assistant recommended confirming that DC is genuinely online before resuming PC work, then inspecting Wi-Fi and cleanup, and returning to v-droid afterward. No changes were claimed as completed.
+
+### User
+
+> ptc
+
+### Assistant
+
+Recognised PTC as the manual Chronicle recovery trigger and inspected the RDK protocol, README, and current Week 51 archive. The current exchange is being appended and verified. The repository is still public, so this entry is limited to a work-summary record and contains no credentials or private account data.
