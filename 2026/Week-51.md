@@ -545,3 +545,38 @@ The user asked for a new chat title and requested guidance from previous Chronic
 - HubSim remains abandoned for this task; no support contact or additional credits are being pursued.
 - BlueStacks setup remains deferred until the Windows PC is available.
 - No PC operation or BlueStacks installation was performed in this exchange.
+
+
+---
+
+## Conversation: DROIDSHIFT — Opera passwords CSV retrieval from Google Drive
+
+**Date:** Wednesday, December 16, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Retrieving the user's exported Opera passwords CSV from Google Drive for manual use on iPhone 8
+
+### User and assistant exchange
+
+**User:** Asked to locate the `Opera Passwords.csv` file previously exported from desktop Opera to the root of Google Drive, then open it manually. Clarified that the device is an iPhone 8 running iOS 16.7.16 and Google apps cannot be installed because of the older iOS version.
+
+**Assistant:** Identified that the file must be located in Google Drive and that Safari can open Drive and Google Sheets without installing Google apps. A Google browser sign-in connection was initiated through TinyFish. The first setup link expired.
+
+**User:**  
+> The setup link has expired
+
+**Assistant:** Generated a fresh Google connection session and explained that the user should use the Continue card in the chat, sign in through Safari, and save the connection. No Google account password was requested in chat.
+
+**User:**  
+> Rdk ptc oga just gimme link of the csv file to download and gimme.link to.use online google sheets
+
+**Assistant:** The direct CSV download URL cannot be generated until the file is located and its Google Drive file ID is available. The Google connection is not yet confirmed. The user wants the direct CSV download link and an online Google Sheets link, without installing Google apps.
+
+### Status and constraints
+
+- The target file is `Opera Passwords.csv`, expected in the root of the user's Google Drive.
+- Google sign-in has not yet been confirmed; the newly generated setup card is awaiting the user's action.
+- No direct file URL or Drive file ID has been retrieved, so do not invent a download link.
+- Google Sheets can be opened in Safari at https://sheets.google.com/; no app installation is required.
+- Treat the CSV as highly sensitive: do not expose, quote, or reproduce saved passwords in chat.
+- Once Google is connected, locate the file and provide its actual direct download URL.
+
