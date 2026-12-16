@@ -617,3 +617,34 @@ A direct GitHub file-creation attempt in Canaan and an alternate Git blob creati
 ### Chronicle outcome
 
 This exchange is being added as a paired user/assistant record. The Canaan write is explicitly marked blocked rather than successful; no private credentials or sensitive account data are included.
+
+
+---
+
+## Conversation: Greensphere Technologies — Git sync and repository recovery
+
+**Date:** Wednesday, December 16, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Confirming the automatically created Lovable-connected GitHub repository and running RDK recovery
+
+### User and assistant exchange
+
+**User:**
+
+> Just synced with git and it auto created this repo  
+> https://github.com/tkprodesign/greensphere-company-hub.git  
+> Rdk ptc
+
+**Assistant:** Recognised RDK as the manual Chronicle recovery trigger, retrieved the RDK protocol and Week 51 archive, and inspected both the new Greensphere repository and the Chronicle repository. Confirmed that `tkprodesign/greensphere-company-hub` exists, is private, uses the `main` branch, and contains a populated project tree including `.lovable`, `public`, and `src` files. Its commit history includes Lovable/GPT Engineer bot commits dated December 16, 2026. The repository is not empty despite the repository metadata response reporting a zero size value. No project files were changed during this inspection.
+
+### Greensphere project context and outcome
+
+- The repository was created through the user's Git sync action; the user reports that it was automatically created.
+- Repository URL: https://github.com/tkprodesign/greensphere-company-hub
+- The recent project work involved cloning the Greensphere Technologies Lovable project into the user's own Lovable workspace, publishing the clone, and connecting the custom domain through Cloudflare.
+- The apex DNS records supplied by Lovable had previously been added to Cloudflare and verified. This exchange did not modify DNS, Lovable settings, or GitHub source files.
+- The new repository is a useful source-control connection for the user's Greensphere project. Do not assume the Git sync itself proves that every project asset or external document was transferred; inspect the actual tree when completeness matters.
+
+### Chronicle recovery
+
+The current exchange was checked against the existing Week 51 archive. No matching Greensphere Git-sync entry was present, so this distinct exchange is being appended once. No credentials, DNS verification tokens, or private account data are included.
