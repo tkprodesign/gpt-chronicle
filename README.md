@@ -7,6 +7,8 @@ A chronological archive of ChatGPT conversations, organised by ISO year and week
 ```text
 gpt-chronicle/
 ├── README.md
+├── docs/
+│   └── RDK-PROTOCOL.md
 └── 2026/
     └── Week-51.md
 ```
@@ -20,6 +22,12 @@ gpt-chronicle/
 - Do not invent timestamps. Use a date when an exact time is unavailable.
 - Avoid duplicate entries when adding later updates.
 - Preserve wording faithfully; only add headings and formatting needed for readability.
+
+## RDK (Riddick)
+
+RDK is the intended conversation-wide correspondence protocol. Its specification and the critical ChatGPT platform limitations are documented in [docs/RDK-PROTOCOL.md](docs/RDK-PROTOCOL.md).
+
+**Implementation status:** Protocol specification drafted; automatic capture and response-delivery gating are not deployed. A normal ChatGPT chat does not expose a supported hook for an external service to intercept every message and hold each response until logging succeeds. Only conversations routed through an explicitly integrated RDK interface can be covered by an external controller.
 
 ## Capture status and privacy
 
