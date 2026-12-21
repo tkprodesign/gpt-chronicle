@@ -113,3 +113,27 @@ Wait for the owner's additional answers. Use them to complete brand discovery an
 ---
 
 *This document is a living project record. Update it as owner-confirmed information and design decisions are received. Preserve the distinction between confirmed facts, exploratory ideas and approved decisions.*
+
+
+## 10. Concept 1 — Integrated NB Monogram (proposed)
+
+**Route:** NB monogram  
+**Status:** First concept presented for review; not approved and not yet rendered as final artwork.
+
+### Concept rationale
+Develop a custom NB monogram as one unified symbol, rather than placing two standard letters beside each other. The N provides the main structural framework; the B is integrated into that framework through deliberate negative space and controlled geometry. Both initials should remain recognisable without making the mark complicated.
+
+### Intended character
+The symbol should communicate precision, stability, intelligence and contemporary professionalism. It should be suitable for a company operating across technology products and support, business software, security systems, IT infrastructure, energy solutions and contracting—without suggesting that the business belongs to only one of those categories.
+
+### Lockup
+Place the full company name, **NOVABYTE TECH AND ENERGY NIGERIA LIMITED**, beneath the monogram in a restrained, carefully spaced typographic treatment. The NB symbol must also function independently across business cards, uniforms, equipment labels, websites and social profiles.
+
+### Design constraints
+- Let the N and B themselves carry the identity.
+- Do not add computers, plugs, lightning bolts, circuit traces or other service-specific icons.
+- Avoid decorative effects, unnecessary symbols and forced visual tricks.
+- Prioritise clear letter recognition, balanced proportions, clean geometry and reproduction at small sizes.
+- Test the mark in one colour before introducing the exploratory blue/charcoal palette.
+
+This is a strategic concept direction, not a completed logo drawing or a final design approval. The construction, proportions, typography and visual execution remain to be developed and reviewed.
