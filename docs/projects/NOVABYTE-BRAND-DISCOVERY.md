@@ -137,3 +137,94 @@ Place the full company name, **NOVABYTE TECH AND ENERGY NIGERIA LIMITED**, benea
 - Test the mark in one colour before introducing the exploratory blue/charcoal palette.
 
 This is a strategic concept direction, not a completed logo drawing or a final design approval. The construction, proportions, typography and visual execution remain to be developed and reviewed.
+
+
+## 11. Concept 2 — The Continuous NB (proposed)
+
+**Route:** NB monogram  
+**Status:** Second concept presented for review; not approved and not yet rendered as final artwork.
+
+### Concept rationale
+Construct N and B as one continuous structure. The N establishes the left side and central movement, then transitions into the B on the right. The intention is a single deliberately constructed symbol—not two letters simply joined together.
+
+### Strategic idea
+The continuous construction can suggest connection, integration and dependable delivery across the company's technology, energy and infrastructure services.
+
+### Intended character and constraints
+- Minimal, geometric, balanced and recognisable.
+- The N-to-B transition must feel intentional and natural.
+- Avoid a knot-like or overly abstract form that makes either initial difficult to recognise.
+- Keep the mark effective in monochrome and at small sizes.
+- Pair the symbol with **NOVABYTE** and the smaller descriptor **TECH AND ENERGY NIGERIA LIMITED**.
+
+### Difference from Concept 1
+Concept 1 explores integration: the B is incorporated into the N's framework. Concept 2 explores continuity: the N transitions into the B through a shared structure.
+
+This remains a proposed direction, not a final logo or approval.
+
+## 12. Concept 3 — The Counterform NB (proposed)
+
+**Route:** NB monogram  
+**Status:** Third concept presented for review; not approved and not yet rendered as final artwork.
+
+### Concept rationale
+Explore a compact NB symbol in which the relationship between solid shape and negative space helps reveal both letters. Rather than drawing two conventional initials, the outer structure and internal spaces are carefully designed to make N and B readable together.
+
+### Intended character
+Quietly intelligent, architectural and restrained. The mark should feel like a deliberate piece of graphic design, not a puzzle or an abstract symbol that needs explaining.
+
+### Design constraints
+- Both N and B must be recognisable quickly, without explanation.
+- Use only the negative space necessary to clarify the letters.
+- Avoid unusual cuts, excessive geometry, visual tricks or a silhouette that feels strange.
+- Keep the silhouette balanced, legible and reproducible at small sizes.
+- Test in one colour before considering any palette.
+
+### Difference from earlier concepts
+Concept 1 focuses on incorporating B into N. Concept 2 focuses on a continuous N-to-B construction. Concept 3 focuses on the controlled use of positive and negative space to reveal both initials.
+
+This remains a proposed direction, not a final logo or approval.
+
+## 13. Concept 4 — The Proprietary Wordmark (proposed)
+
+**Route:** NovaByte wordmark  
+**Status:** Fourth concept presented for review; not approved and not yet rendered as final artwork.
+
+### Concept rationale
+Make **NOVABYTE** itself the primary logo. Instead of forcing the NB initials into a symbol, develop a carefully customised wordmark with considered letter proportions, spacing and a restrained typographic signature.
+
+### Strategic and commercial rationale
+The company name is directly visible wherever the identity appears. A distinctive, legible wordmark can help build name recognition and consistent recall across signage, uniforms, equipment, vehicles, documents, websites and social platforms. This is a strategic opportunity, not a guarantee of increased sales: commercial impact will also depend on service quality, customer experience, visibility, reputation and consistent brand use.
+
+### Intended construction
+- Treat NOVABYTE as one coherent, memorable word.
+- Give particular attention to the N and B so the lettering has a considered, ownable character.
+- Use one restrained typographic detail only if it genuinely improves recognition.
+- Place **TECH AND ENERGY NIGERIA LIMITED** beneath in smaller, well-spaced lettering.
+- Do not add a separate decorative icon or service illustration.
+
+### Design constraints
+- The name must be immediately readable.
+- Distinction must come from the quality of the lettering, not visual gimmicks.
+- Avoid generic off-the-shelf-looking typography, but also avoid strange or overworked letterforms.
+- If custom lettering does not improve on a strong professional typeface, do not force customisation.
+- The wordmark must work in monochrome and remain clear at both small and large sizes.
+
+This remains a proposed direction, not a final logo or approval.
+
+## 14. Client feedback and quality bar for all concepts
+
+The client explicitly cautioned against designs that look **weird, generic, or as though they are trying too hard**. This feedback is now a governing constraint for every concept and subsequent execution.
+
+### Non-negotiable design test
+- **Not weird:** no awkward letter collisions, forced negative-space tricks, confusing abstractions or distorted proportions.
+- **Not generic:** avoid default technology-logo clichés and interchangeable symbols that could belong to any ICT company.
+- **Not overworked:** remove every element that does not improve recognition, legibility or meaning.
+- **Not service-literal:** do not cram computers, CCTV cameras, plugs, lightning bolts, networks or solar panels into the core logo.
+- **Commercially useful:** prioritise memorability, clarity, credibility, versatility and consistent reproduction over novelty for its own sake.
+
+### Market and sales perspective
+The logo should support the wider brand's ability to earn attention, communicate credibility and build recognition. It cannot independently guarantee market influence or sales growth. Any future identity should therefore be assessed in realistic customer-facing applications and, where possible, against customer feedback and brand-performance measures—not merely judged as an attractive isolated graphic.
+
+### Current concept status
+Concepts 1–4 are exploratory directions only. None has been selected or approved. The next stage is to evaluate the concepts against the company's positioning and the quality tests above, then develop only the strongest direction(s) into carefully executed visual studies.
