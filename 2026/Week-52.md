@@ -340,3 +340,52 @@ The user requested a short list of all phases/stages from the start of the North
 ### Archive handling
 
 The user invoked **PCT**, interpreted according to the Chronicle convention as **PTC (PROTOCOL)**. This entry records the current exchange once as a concise, non-sensitive summary. The repository is public; no credentials or private account data are included. This manual update does not establish automatic RDK capture or response-delivery gating.
+
+---
+
+## Conversation: CYW Mail — independent email hosting vision and grand roadmap
+
+**Date:** Tuesday, December 22, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Clarifying that CYW is intended to operate its own multi-tenant email hosting service for external website owners, with a future paid subscription model.
+
+### User's clarified product vision
+
+The user clarified that the objective is not merely to improve CYW's existing customer email interface or connect more third-party mail providers. The actual goal is to establish **CYW Mail**, an email hosting platform operated by CYW that other website owners can connect to and eventually pay to use.
+
+The intended customer experience is for a website owner to connect a domain they own (for example, `theirbusiness.com`), create mailboxes such as `hello@theirbusiness.com`, send and receive email, and manage mailboxes through CYW. The platform must support multiple unrelated customers, domains and independently isolated mailboxes.
+
+### Existing foundation versus target service
+
+The Phase 0 audit found existing CYW mailbox UI, customer email records, outbound sending through Resend, and inbound integrations involving Zoho and Resend. These are useful foundations, but they do **not** constitute a complete CYW-owned independent-domain email hosting service.
+
+Stalwart Mail Server was discussed as a candidate for the core mail-server role, not as a final technology decision. Supporting infrastructure, storage, DNS, security, deliverability, operations and costs still require evaluation during architecture design.
+
+### Canonical grand roadmap
+
+The user confirmed this 10-phase structure as the canonical CYW Mail project roadmap:
+
+0. **Existing System Audit** — completed; understand current features, infrastructure, database, integrations and reusable components.
+1. **Architecture & Technology Design** — design multi-tenant hosting, select server software, storage, security and supporting services.
+2. **Core Email Server Setup** — deploy and configure the mail server, SMTP, IMAP, DNS, TLS and deliverability foundations.
+3. **Multi-Tenant & Domain Management** — domain ownership verification, customer separation and mailbox provisioning.
+4. **Mailbox & Webmail Development** — inbox, sent, drafts, attachments, contacts, search and mailbox management.
+5. **CYW Platform Integration** — connect CYW accounts, website-owner dashboards, domain management, notifications and administration.
+6. **Security, Reliability & Deliverability** — spam and abuse controls, tenant isolation, backups, monitoring, recovery and sender reputation.
+7. **Testing & Pilot Launch** — validate sending, receiving, security, performance and recovery with CYW-owned domains and selected website owners.
+8. **Billing & Subscription System** — plans, mailbox limits, storage quotas, usage tracking, payments and subscription management.
+9. **Public Launch & Continuous Operations** — customer onboarding, monitoring, support and ongoing service improvement.
+
+### Current status and boundaries
+
+- Phase 0 is marked **completed**.
+- Phase 1 is the next phase.
+- The roadmap is a plan, not evidence that the server or supporting infrastructure has been deployed.
+- No production infrastructure, DNS, database, code, server or Lovable changes were authorized or made as part of this roadmap discussion.
+- Existing email functionality should be preserved where useful; the audit should be completed only far enough to inform safe architecture and migration decisions.
+- Future subscription pricing and service guarantees must be based on validated operating costs, capacity, deliverability and support readiness.
+
+### Archive handling
+
+This is a concise, non-sensitive project summary for the public Chronicle repository, not a verbatim transcript. The user invoked **PCT**, interpreted according to the documented rule as the transposition of **PTC (PROTOCOL)**. The current Week 52 archive was inspected and contained no prior entry for this CYW Mail roadmap exchange; this entry is added once. No automatic RDK capture or response-delivery gate is implied.
+
