@@ -127,3 +127,36 @@ Consequently, the following remain **not inspected / not verified** in this run:
 This was a **partial, blocked inspection**, not a completed audit. No code, configuration, process or session was modified or restarted. Do not describe the controller as working or broken based on this evidence. Resume with a lightweight read-only inspection when Oz's remote PowerShell/command execution is responsive; inspect the source and launcher before attempting any UI behaviour tests. Preserve the user's requirement to report findings before proposing or making fixes.
 
 ---
+
+## Conversation: Full DC Remote Tray Controller inspection
+
+**Date:** Tuesday, December 22, 2026  
+**Topic:** Full read-only inspection of controller source, launcher, builds, process state, logs, controls and recovery behaviour.
+
+### Inspection completed
+
+The controller project on Oz was accessible through Desktop Commander's direct file tools. The complete source files (`Program.cs`, `RemoteWorker.cs`, `TrayApplicationContext.cs`), project file, README, VBS launcher, packaged runtime manifests and project tree were inspected. The VBS launches `app\\DCTrayController.exe` hidden. The source is a .NET 8 Windows Forms tray app.
+
+### Principal findings
+
+- The installed design differs from the requested workflow: the tray app starts DC Remote only after the user clicks Start; it does not automatically launch Git Bash/DC Remote from the VBS.
+- **Existing-session adoption is absent.** Start checks only this controller instance's worker field. The mintty window detector is not DC Remote session detection and does not inspect process command lines.
+- There is no global single-instance lock, so separate controller instances or an already-running independent DC Remote session are not protected against duplicate launch.
+- The tray menu has Start, Stop, a Git Bash Hide/Restore toggle, Open log folder and Exit. It has no Restart item and no dedicated Maximize action. Hide/Restore is implemented with window hide/show calls, not a standard minimize-to-tray/maximize pair.
+- The worker launches hidden `bash.exe` directly, while the window toggle searches for `mintty.exe`; therefore the toggle may target a separate interactive Git Bash window rather than the controller's own hidden worker.
+- Exit refuses to close while its own worker is running, but the Exit path and disposal path do not log a controller-exit event before shutdown. Logging failures are silently swallowed.
+- No crash recovery, orphan-worker reconciliation, parent-death handling or durable session ownership record exists. Windows Run-key registration relaunches the tray app at sign-in; it does not recover DC Remote.
+
+### Runtime and log evidence
+
+- The live process command-line query found a Bash launch chain invoking `npx @wonderwhy-er/desktop-commander@latest remote`, while no `DCTrayController.exe` process was present. The active DC Remote chain was not owned or adopted by the tray controller.
+- Desktop Commander's managed terminal-session list returned no active managed sessions; this does not negate the independently observed Bash/npx DC Remote command line.
+- The persistent log contained 621 lines and was about 7.56 MB, last modified December 16, 2026. Historical entries record Start reaching a DC Remote ready/connected state and Hide, Restore and Stop events. These are historical records, not fresh UI tests.
+- A targeted search found no manual controller-exit event. The source confirms that no such event is written before Exit shutdown.
+- The tray icon is created and made visible in source, but no live controller instance was running, so the icon and menu were not freshly exercised.
+
+### Outcome and boundary
+
+This was a **completed source/configuration/log audit with limited live-process evidence**, not a full interactive acceptance test. No source, executable, registry entry, process or session was changed or started/stopped. The controller is materially incomplete relative to the requested design. Full findings and the control-by-control matrix are in the [full DC Tray Controller audit](../docs/projects/DC-REMOTE-TRAY-CONTROLLER-AUDIT.md).
+
+---
