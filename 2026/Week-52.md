@@ -305,3 +305,38 @@ The assistant supplied a proposed algorithm and staged implementation/testing pl
 ### RDK/PTC recovery and archive handling
 
 The user invoked **RDK PCT**. Per the governing protocol, PCT is interpreted as the documented **PTC** trigger: perform the broader RDK correspondence/recovery checks and the PTC manual archive catch-up. The README, RDK protocol and current Week 52 archive were reviewed. This concise entry captures the new-PC DC launch test, Wi-Fi recovery context and tray-controller requirements without reproducing private transcript details. The repository is public; no credentials or passwords are included. This manual update does not mean automatic paired-message capture or response-delivery gating is deployed.
+
+
+---
+
+## Conversation: Northcrest signup/KYC — end-to-end delivery phases
+
+**Date:** Tuesday, December 22, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Confirming the complete sequence from database audit through production release.
+
+### User request and response
+
+The user requested a short list of all phases/stages from the start of the Northcrest signup/KYC project to completion. The assistant supplied this ten-phase sequence:
+
+1. **Database Audit** — inspect the live database and confirm existing tables.
+2. **Database Preparation** — finalize and create the additive KYC migration.
+3. **Account Registration** — build signup, login credentials and email verification.
+4. **Five-Stage KYC Form** — Personal, Employment, Address, Next of Kin and Documents.
+5. **Autosave & Resume** — persist progress and allow users to continue later.
+6. **Submission & Confirmation** — review details and submit the application.
+7. **Admin Review** — provide the review queue and approval/rejection process.
+8. **User Status & Corrections** — show application status and support requested corrections.
+9. **Account Opening** — create the banking account only after approval.
+10. **Testing & Deployment** — test security, validation, responsiveness and the complete journey before release.
+
+### Constraints carried forward
+
+- The existing signup system is to be set aside for the Northcrest KYC redesign, not deleted or overwritten.
+- Keep Northcrest's UUID-based schema and VLG's separate signup/login system isolated.
+- The actual live database inventory remains pending; no migration has been applied.
+- No production changes or deployment are authorized by this phase list.
+
+### Archive handling
+
+The user invoked **PCT**, interpreted according to the Chronicle convention as **PTC (PROTOCOL)**. This entry records the current exchange once as a concise, non-sensitive summary. The repository is public; no credentials or private account data are included. This manual update does not establish automatic RDK capture or response-delivery gating.
