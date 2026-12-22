@@ -457,3 +457,33 @@ A verified database backup and a demonstrated restore path are still required be
 
 This is a concise, non-sensitive operational summary, not a verbatim transcript. It records the latest deployment status and remaining gate without credentials or private account data. Manual PTC logging does not imply automatic RDK capture or response-delivery gating is operational.
 
+
+---
+
+## Conversation: CYW Mail — correcting the initial operating model and returning to product intent
+
+**Date:** Tuesday, December 22, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Clarifying the initial free, controlled-scale email service and the future paid expansion model.
+
+### User's clarification
+
+The user restated the intended operating model: establish a **free email server initially** to house CYW's own operational email and its clients' email systems at a controlled scale. In the future, introduce paid plans for clients so the service can scale as demand and capacity requirements increase.
+
+This is the product and commercial direction being discussed—not a decision that any particular server software, hosting provider, infrastructure architecture or deployment method has already been finalized. The assistant should listen to the user's direction rather than repeatedly introducing unsolicited implementation routes.
+
+### Conversation correction
+
+The assistant had drifted into local Windows tooling, Podman/Docker installation and remote-execution details, distracting from the product objective. The user explicitly asked to return to the drawing board and to listen without suggestions. The assistant acknowledged that instruction. The user then clarified that **PCT** is the Chronicle manual recovery trigger, not a casual acknowledgement.
+
+### Current position
+
+- Product intent: CYW-operated email hosting for CYW operations and client domains.
+- Initial operating model: free infrastructure/service at a controlled scale.
+- Future commercial model: paid client plans to support growth and scaling.
+- No new implementation decision, deployment, production change or infrastructure purchase was made in this exchange.
+- Continue listening to the user's requirements before proposing or selecting implementation details.
+
+### Archive handling
+
+This is a concise, non-sensitive project summary for the public Chronicle repository, not a verbatim transcript. No credentials or private account data are included. This manual PTC update does not mean automatic RDK capture or response-delivery gating is deployed.
