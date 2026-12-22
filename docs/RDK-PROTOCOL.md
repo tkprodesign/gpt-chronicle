@@ -76,3 +76,21 @@ A direct OpenAI API integration is a possible way to build an RDK-controlled cha
 - A normal ChatGPT chat outside the RDK interface is explicitly treated as **not covered**.
 
 **Do not describe RDK as guaranteed or fully deployed until these acceptance tests pass in the actual production path.**
+
+
+## DC Remote Tray Controller inspection (2026-12-22)
+
+The user requested a full read-only inspection of the custom Git Bash Tray Controller on Oz before any fixes. The source, project configuration, launcher, packaged runtime files, live process command lines and persistent log were inspected. No files, registry values, processes or sessions were changed.
+
+Key findings:
+- The current VBS launches the tray app hidden; the tray app itself starts DC Remote only after a manual Start action. It does not implement the requested automatic launch flow.
+- Existing DC Remote session adoption and global duplicate prevention are absent. The mintty window detector only locates Git Bash windows; it does not identify the DC Remote command or own its process tree.
+- The menu has Start, Stop, a Hide/Restore toggle, Open log folder and Exit. Restart and dedicated Maximize actions are missing.
+- The worker starts hidden `bash.exe`, while the Hide/Restore feature targets `mintty.exe` windows, so it may act on a separate interactive Git Bash window.
+- The controller Exit path does not log a manual-exit event before shutdown. Both logging helpers silently ignore write failures. Crash/orphan recovery and parent-death handling are absent.
+- Historical log entries record Start reaching a connected/ready state and Hide, Restore and Stop actions. No manual controller-exit event was found. The live process query found an independent Bash/npx DC Remote command chain and no running tray-controller executable.
+- The tray icon is defined in source but could not be freshly exercised because no controller instance was running. No interactive UI acceptance test was performed.
+
+**Audit record:** [DC Remote Tray Controller — Source and Runtime Audit](projects/DC-REMOTE-TRAY-CONTROLLER-AUDIT.md).
+
+Treat the current controller as materially incomplete relative to the requested design. Preserve the existing build and source before any redesign. Do not claim adoption, duplicate protection, Restart, Maximize, write-before-exit logging or orphan recovery until implemented and tested.
