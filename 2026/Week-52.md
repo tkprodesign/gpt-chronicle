@@ -578,3 +578,34 @@ The assistant initially answered as though a physical self-hosted computer were 
 
 This is a concise, non-sensitive project summary for the public Chronicle repository, not a verbatim transcript. No credentials or private account data are included. This manual PTC update does not mean automatic RDK capture or response-delivery gating is deployed.
 
+---
+
+## Conversation: Northcrestbank — backup task closed; next step is KYC migration review
+
+**Date:** Tuesday, December 22, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Closing the database backup work and returning to the prepared Phase 2 migration.
+
+### User's update and decision
+
+The user completed the phpMyAdmin SQL export and produced a third export after making two small export-setting adjustments. Export 3 was inspected as a ZIP archive and confirmed to open, contain the SQL dump, identify the expected database `b4_41126489_nfc`, and include definitions for all 12 existing tables. INSERT statements were present for two tables; the others may be empty.
+
+The user explicitly stated that the database backup part was concluded and asked to move on. The backup task is therefore treated as closed for the current workflow. This record does not claim that a separate-database restore test was performed.
+
+### Agreed next step
+
+Return to **Phase 2 — KYC Database Migration**:
+
+1. Review the final prepared migration SQL and its seven additive KYC tables.
+2. Present the migration for the user's explicit approval.
+3. Only after approval, execute it on Northcrest staging and verify the new tables and foreign-key relationships.
+
+The seven planned tables are `kyc_applications`, `kyc_personal_details`, `kyc_employment_details`, `kyc_addresses`, `kyc_next_of_kin`, `kyc_documents` and `kyc_review_events`.
+
+### Safety and status
+
+- The migration remains prepared; it has **not** been executed.
+- The existing 12 tables and customer records have not been changed by this exchange.
+- No raw SQL backup was committed to the public code repository.
+- The user invoked **PCT**, the manual Chronicle recovery trigger. This entry records the current update once as a concise, non-sensitive summary.
+- This manual archive update does not imply automatic RDK capture or response-delivery gating is deployed.
