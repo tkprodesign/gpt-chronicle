@@ -389,3 +389,36 @@ The user confirmed this 10-phase structure as the canonical CYW Mail project roa
 
 This is a concise, non-sensitive project summary for the public Chronicle repository, not a verbatim transcript. The user invoked **PCT**, interpreted according to the documented rule as the transposition of **PTC (PROTOCOL)**. The current Week 52 archive was inspected and contained no prior entry for this CYW Mail roadmap exchange; this entry is added once. No automatic RDK capture or response-delivery gate is implied.
 
+---
+
+## Conversation: TK PRO DESIGN CUSTOM TASKBAR — faithful parallel clone requirement
+
+**Date:** Tuesday, December 22, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Starting the custom taskbar project by cloning the existing Windows taskbar without replacing it.
+
+### User's instruction
+
+The user clarified that the first deliverable must be a genuine, independent clone of the current Windows taskbar—not a dock or a strip that merely displays temporarily open windows. The clone should behave as a complete taskbar, with the native taskbar's core functionality and interaction model, while the original Windows taskbar remains untouched and visible. The clone must run alongside the original for testing; **do not replace, disable or remove the original at this stage**.
+
+### Project direction
+
+- Project name: **TK PRO DESIGN CUSTOM TASKBAR**.
+- Initial stage: inspect the actual Windows taskbar and desktop environment on **Oz**, then reproduce its taskbar behaviour in a separate companion application.
+- The clone must cover real taskbar functions, including Start access, pinned applications, running-app/task switching behaviour, notification/system tray area, clock/date and relevant taskbar interactions. A visual imitation alone is insufficient.
+- Keep the original Windows taskbar operational throughout development and side-by-side testing. Any eventual replacement decision is explicitly deferred until the clone is proven.
+- The user specifically distinguished actual taskbar cloning from simply cementing or listing temporarily opened windows in a taskbar-like bar.
+
+### Live environment check and limitations
+
+- Desktop Commander device **Oz** was confirmed online under the ALT DC account; the agent configuration eventually returned Windows x64 and Desktop Commander **0.3.9**.
+- A remote PowerShell inspection was attempted to identify the Windows build, display configuration, Explorer process and taskbar registry settings. The first command was malformed by command-string quoting and did not return the intended system information. A second read-only inspection remained slow and did not yield a usable result in this run.
+- No taskbar source, executable, registry setting, Explorer process, Windows taskbar setting or startup configuration was changed. No clone was created or launched.
+
+### Current status
+
+**Requirements captured; environment audit and implementation remain pending.** Continue with a lightweight, read-only inspection of Oz and identify the Windows version, display metrics, native taskbar configuration and available development/runtime options. Then build and test the independent clone alongside the original. Do not treat a static mockup or open-window list as completion, and do not replace the native taskbar without a separate later decision.
+
+### Archive handling
+
+This is a concise, non-sensitive project record for the public Chronicle repository, not a verbatim transcript. No credentials or private account data are included. PTC was invoked as the manual Chronicle recovery trigger; this entry is appended once after checking the existing Week 52 archive.
