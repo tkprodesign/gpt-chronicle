@@ -61,3 +61,35 @@ The assistant recommended comparing both logo routes only after obtaining furthe
 The user requested that the NovaByte work be documented in the GPT Chronicle repository and that the ongoing NovaByte project record be updated. This Week 52 entry and the dedicated project document record the progress to date.
 
 ---
+
+## Conversation: Clarifying RDK and PTC responsibilities; DC Tray Controller inspection scope
+
+**Date:** Tuesday, December 22, 2026  
+**Topic:** Correcting the distinction between the RDK correspondence protocol and the PTC manual Chronicle recovery trigger; preserving the requested DC tray-controller inspection scope.
+
+### User's request and clarification
+
+The user asked whether the assistant understood what RDK and PTC meant after repeatedly invoking the terms. The user then asked for the Chronicle document to be updated so the distinction would be clear.
+
+### Corrected interpretation
+
+- **RDK (Riddick):** The broader conversation-wide correspondence protocol. It defines paired user/assistant capture, verification, chronology, idempotency and recovery. RDK is also a manual recovery trigger.
+- **PTC (PROTOCOL):** The manual Chronicle recovery/logging trigger. It directs the assistant to inspect the current conversation and weekly archive, identify missing exchanges, append them to the correct ISO-week archive without duplication, and verify the GitHub update.
+- The Week 51 archive documents **PROTOCOL/PTC**, **ATTACK/ATK** and **PLAY/PLY** as interchangeable manual Chronicle triggers. **PTC** is the canonical spelling; **PCT** should be understood as a transposition when used in this context.
+- **RDK PTC together** requests both the RDK recovery/correspondence checks and the PTC Chronicle catch-up workflow. Merely acknowledging the keywords is insufficient.
+
+### Related DC Tray Controller requirements retained for the next RDK inspection
+
+The user clarified that the custom Git Bash tray launcher should run the Desktop Commander remote launch command and then send Git Bash to the system tray. It must adopt an already-running Git Bash session that is running the DC launch command rather than creating an unnecessary duplicate. Tray controls must support Stop, Restart, Maximize, Minimize back to tray and Exit. All actions and state changes must be logged, including manual exit, with the exit event written before shutdown.
+
+The user separately instructed that the next RDK run must begin with a full inspection of the existing DC Tray Controller: project files and source, executable and launcher, running processes, tray behaviour, existing-session adoption, every tray control and logging. Verify actual behaviour where possible, distinguish confirmed functionality from unverified behaviour, and report findings before making changes. This is an inspection-first instruction; it does not authorize premature modifications.
+
+### Assistant correction
+
+The assistant acknowledged that it had previously conflated RDK and PTC. The Chronicle documentation is being corrected to keep their responsibilities distinct.
+
+### Archive handling
+
+This public repository entry is a concise work summary, not a verbatim transcript. No credentials or private account data are included. The protocol and README updates must be re-read after writing, and the weekly entry must be checked for correct placement and duplication.
+
+---
