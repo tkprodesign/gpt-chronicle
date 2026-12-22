@@ -528,3 +528,53 @@ Correct DNS authentication is important but cannot guarantee inbox placement. Se
 
 This is a concise, non-sensitive project summary for the public Chronicle repository, not a verbatim transcript. No credentials or private account data are included. Manual PTC logging does not establish automatic RDK capture or response-delivery gating.
 
+---
+
+## Conversation: CYW Mail — four-phase Greensphere pilot setup
+
+**Date:** Tuesday, December 22, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Narrowing the initial CYW Mail build to one Greensphere test domain and separating mail infrastructure from the Lovable dashboard.
+
+### User's clarified scope
+
+The user narrowed the immediate test to **one site only: `greensphere.com.ng`**. The objective at this stage is to establish a complete email server, not to launch multi-customer hosting or build the central management dashboard immediately.
+
+The user wants the setup to be **remote and free**, with no physical server hardware and no paid VPS if a genuinely suitable free option exists. This is a requirement to investigate, not a confirmed hosting solution. A full mail server needs persistent services and working SMTP, IMAP, POP3 and TLS; free hosting availability and provider network restrictions remain unresolved.
+
+### Lovable and infrastructure boundary
+
+The user's original concept placed the server on the CYW Lovable project. The clarified arrangement is:
+
+- **CYW Lovable project:** the future central CYW Mail dashboard.
+- **Separate dedicated mail-server environment:** runs the actual mail services.
+- **API connection:** the CYW dashboard communicates with the mail server through its API.
+
+The actual mail server cannot run inside the normal Lovable-hosted application environment. Lovable remains the intended home of the management application; this does not mean the original dashboard concept has been abandoned.
+
+### Four agreed working phases
+
+1. **Dedicated Mail Server Setup** — establish and configure the actual mail server.
+2. **CYW–Mail Server Connection** — connect the CYW project to the server through its API.
+3. **Connection Testing** — verify that the integration communicates correctly before designing the management interface.
+4. **Central CYW Mail Dashboard** — only after the connection is confirmed, plan and build customer management, mailbox management and administration.
+
+The user explicitly wants the server and its connection established before planning/building the central dashboard. This four-phase sequence is the current working plan for the one-domain Greensphere pilot.
+
+### Technical discussion and unresolved items
+
+- Stalwart Mail Server was proposed as a possible integrated SMTP/IMAP/POP3 server, but **not finally selected**.
+- Stalwart can use its own storage options; a separate Neon or Supabase database is not automatically required for the mail server. CYW's application database remains a separate concern.
+- A remote VPS is not inherently free. The user is seeking a genuinely free remote hosting route capable of supporting a complete mail server.
+- No hosting provider, server software, database, DNS configuration, deployment method or API contract has been finalized.
+- No server, DNS, Lovable project or production email system was changed or deployed.
+- The first milestone is a functioning dedicated mail server; Greensphere domain connection and end-to-end mail tests follow the server setup.
+
+### Interaction correction
+
+The assistant initially answered as though a physical self-hosted computer were intended, then corrected course after the user clarified the desired remote/free setup. The user asked for concise, direct responses and requested that the assistant demonstrate understanding of the current stage rather than over-expand the plan.
+
+### Archive handling
+
+This is a concise, non-sensitive project summary for the public Chronicle repository, not a verbatim transcript. No credentials or private account data are included. This manual PTC update does not mean automatic RDK capture or response-delivery gating is deployed.
+
