@@ -93,3 +93,37 @@ The assistant acknowledged that it had previously conflated RDK and PTC. The Chr
 This public repository entry is a concise work summary, not a verbatim transcript. No credentials or private account data are included. The protocol and README updates must be re-read after writing, and the weekly entry must be checked for correct placement and duplication.
 
 ---
+
+## Conversation: RDK inspection run — DC Tray Controller live audit attempt
+
+**Date:** Tuesday, December 22, 2026  
+**Topic:** User requested one complete RDK run to inspect the existing DC Git Bash Tray Controller, then update Chronicle with the findings.
+
+### Scope requested
+
+The requested inspection covers the complete project tree and source, launcher and executable, live process/session ownership, existing-session adoption and duplicate prevention, system-tray behaviour, Stop/Restart/Maximize/Minimize/Exit controls, logging (especially write-before-exit), error handling and recovery. The instruction is inspection-first: report evidence and gaps before changing the controller.
+
+### Confirmed live findings on Oz
+
+- The intended device **Oz** was online in the selected ALT DC account; Desktop Commander reported version **0.3.9** and Windows x64.
+- Desktop Commander reported **no active managed terminal sessions** at the time of the check.
+- A process inventory did show Git Bash-related processes (`git-bash.exe`, `mintty.exe`, multiple `bash.exe` processes) and several Node processes. Their actual command lines and parent-child relationships were not obtained, so it is **not confirmed** which, if any, is the controller-managed DC Remote session.
+- The initial process inventory alone cannot establish whether the tray controller is running, whether its icon is present, or whether any tray action works.
+
+### Blocker and unverified areas
+
+The project-tree listing, launcher read, executable metadata lookup and a read-only PowerShell inventory were started but did not return. A subsequent remote tool operation reported that its PowerShell blocked-command check could not get a response within 15 seconds and therefore **nothing was run**. No controller files were changed.
+
+Consequently, the following remain **not inspected / not verified** in this run:
+- Complete project file tree, source code, configuration, dependencies and build scripts.
+- Launcher contents and executable metadata/behaviour.
+- Exact Git Bash/DC Remote process command lines, ownership and adoption logic.
+- Whether the tray icon appears and whether Stop, Restart, Maximize, Minimize and Exit work.
+- Logging paths, event coverage, error handling, manual-exit detection and write-before-shutdown ordering.
+- Unexpected-termination recovery and orphan/duplicate handling.
+
+### Outcome and next step
+
+This was a **partial, blocked inspection**, not a completed audit. No code, configuration, process or session was modified or restarted. Do not describe the controller as working or broken based on this evidence. Resume with a lightweight read-only inspection when Oz's remote PowerShell/command execution is responsive; inspect the source and launcher before attempting any UI behaviour tests. Preserve the user's requirement to report findings before proposing or making fixes.
+
+---
