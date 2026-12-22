@@ -270,4 +270,38 @@ A reusable authenticated browser profile named **NorthfieldCrest QA Login** was 
 ### RDK/PTC recovery note
 
 The user invoked **RDK PTC** to request the combined correspondence/recovery checks and manual Chronicle catch-up. The current Week 52 archive and governing protocol were reviewed. This entry records the additional short-link and authenticated-profile progress without duplicating the earlier NorthfieldCrest session-recovery entry. The repository is public, so this is a concise operational summary rather than a verbatim transcript. This manual write does not establish that automatic RDK capture or response-delivery gating is deployed.
+---
 
+## Conversation: DC Tray Controller — new-PC launch test and proposed controller workflow
+
+**Date:** Tuesday, December 22, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Testing Desktop Commander Remote from a fresh Git Bash terminal and defining the next tray-controller design.
+
+### New-PC DC launch test
+
+The user stopped the prior terminal, closed it, opened a fresh Git Bash terminal and ran the exact command:
+
+`npx.cmd --yes @wonderwhy-er/desktop-commander@latest remote`
+
+The command launched successfully from Git Bash under the Windows account folder `C:\\Users\\Other Users` on device `Atajit-38Q0EU4`. The displayed output confirmed that the Desktop Commander package started and was connecting to the local Desktop Commander MCP. The captured output ended before the remote connection confirmation, so the transcript alone establishes a successful launch/startup attempt, not final remote-connected status.
+
+### Wi-Fi recovery context
+
+The Wi-Fi adapter and available networks were visible through `netsh wlan show interfaces` and `netsh wlan show networks mode=bssid`, while the Windows Wi-Fi tray failed to open. The user wanted command-line connection to an already-saved, available network. The suggested commands were `netsh wlan show profiles` followed by `netsh wlan connect name="NETWORK_NAME"`, with `netsh wlan show interfaces` to verify connection. A power outage then shut down the weak-battery PC; the user deferred the Wi-Fi task.
+
+### Requested DC Tray Controller behaviour
+
+The user proposed a Windows tray program with this startup and management behaviour:
+- On launch, detect existing terminal windows/processes and determine whether the exact DC Remote launch command is already running in Git Bash, PowerShell or CMD.
+- If a DC session exists, adopt and manage the existing session rather than launching a duplicate; if no DC session exists, launch specifically Git Bash and run the tested command.
+- Confirm the DC run is active before sending the relevant terminal window to the system tray.
+- Allow the user to restore the terminal to the taskbar or send it back to the tray on demand.
+- Provide controls to stop/end a DC run, close its managed terminal, restart the run and exit the controller, while distinguishing controller exit from stopping DC.
+- Provide a desktop shortcut/icon and reliable status/logging, including safe handling of sessions that predate the controller.
+
+The assistant supplied a proposed algorithm and staged implementation/testing plan. No code, process, terminal session, registry entry or PC configuration was changed in this conversation. The user has not yet approved implementation; the next step is to inspect the current PC's environment and agree the detailed design before building.
+
+### RDK/PTC recovery and archive handling
+
+The user invoked **RDK PCT**. Per the governing protocol, PCT is interpreted as the documented **PTC** trigger: perform the broader RDK correspondence/recovery checks and the PTC manual archive catch-up. The README, RDK protocol and current Week 52 archive were reviewed. This concise entry captures the new-PC DC launch test, Wi-Fi recovery context and tray-controller requirements without reproducing private transcript details. The repository is public; no credentials or passwords are included. This manual update does not mean automatic paired-message capture or response-delivery gating is deployed.
