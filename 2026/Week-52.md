@@ -609,3 +609,58 @@ The seven planned tables are `kyc_applications`, `kyc_personal_details`, `kyc_em
 - No raw SQL backup was committed to the public code repository.
 - The user invoked **PCT**, the manual Chronicle recovery trigger. This entry records the current update once as a concise, non-sensitive summary.
 - This manual archive update does not imply automatic RDK capture or response-delivery gating is deployed.
+
+
+---
+
+## Conversation: CYW Mail — selecting Oracle Always Free + Stalwart for Greensphere pilot
+
+**Date:** Tuesday, December 22, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Comparing real-world $0 mail-server deployments, resolving SMTP port restrictions, and selecting the initial hosting/software combination.
+
+### Discussion and decisions
+
+The user asked whether Oracle's default outbound SMTP port 25 restriction could be bypassed by using another port. The assistant explained that ports 465/587 can be used for authenticated client/application submission, but they do not replace port 25 for normal server-to-server SMTP delivery. A complete directly connected mail server still needs inbound port 25 and a working outbound delivery route; an external SMTP relay is a possible fallback for outbound traffic.
+
+The user corrected the discussion when the assistant prematurely treated Oracle as already selected. The user wanted real-world use cases, deployment examples and user testimonies compared before choosing a provider.
+
+### Real-world examples reviewed
+
+The assistant presented community reports and deployment write-ups covering:
+- Oracle Always Free with Stalwart, including a user's report of successful mail-flow testing.
+- Oracle free-tier Stalwart clustering, with a user report of successful inbound/outbound testing after deployment.
+- Oracle-hosted Stalwart with an external relay, as a way to retain self-hosted mailboxes while routing outbound delivery separately.
+- Other paid VPS or home-lab examples were discussed for comparison, but they were not $0 remote-hosting matches.
+
+Relevant sources reviewed:
+- [Stalwart on Oracle free tier — deployment discussion](https://www.reddit.com/r/stalwartlabs/comments/1jem1ub/)
+- [Free, high-availability Stalwart on Oracle — user guide and discussion](https://www.reddit.com/r/stalwartlabs/comments/1p4rpis/)
+- [Oracle Always Free mail-server deployment write-up](https://www.ivanmelnyk.com/free-mail-server-on-oci-oracle-cloud-account/)
+- [Oracle Always Free resource limits](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm)
+
+These are individual reports and provider documentation, not independent guarantees of deliverability, uptime or future free-tier availability.
+
+### User's selection
+
+After reviewing the $0 candidates, the user explicitly selected:
+
+- **Hosting:** Oracle Cloud Always Free.
+- **Mail-server software:** Stalwart Mail Server.
+- **Pilot domain:** `greensphere.com.ng`.
+- **Target cost:** $0, subject to staying within Always Free resource limits.
+- **Required services:** SMTP, IMAP, POP3 and TLS, with mailbox storage and administration.
+
+This is the selected architecture for the one-domain Greensphere pilot. It supersedes the earlier open question of which provider/software combination to investigate.
+
+### Important qualification and next step
+
+Oracle's official Always Free documentation confirms eligible compute, storage and networking resources, and states that outbound TCP port 25 is blocked by default for Free Tier tenancies unless an exemption is requested. A community deployment report indicates that at least one user succeeded with an Oracle free-tier Stalwart setup, but this does not guarantee the same port access or capacity for this tenancy.
+
+The selection is **not** evidence that an Oracle account, VM, IP address, mail server or DNS configuration has been created. No infrastructure, account, firewall, DNS or production mail setting was changed.
+
+Before installation, verify account eligibility and available Always Free capacity, reserved public IP, inbound TCP 25, outbound TCP 25 exemption, configurable reverse DNS/PTR, required listener ports, and persistent storage. If outbound port 25 cannot be enabled, evaluate an external SMTP relay without confusing that fallback with direct server-to-server delivery.
+
+### Archive handling
+
+The user invoked **PCT**, interpreted as the documented transposition of **PTC (PROTOCOL)**. The existing Week 52 archive was fetched and checked before appending this non-sensitive summary. No credentials or private account data are included. This manual archive update does not imply automatic RDK capture or response-delivery gating is deployed.
