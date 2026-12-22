@@ -1,11 +1,14 @@
-# RDK (Riddick) — Correspondence Protocol
+# RDK (Riddick) and PTC (PROTOCOL) — Correspondence and Recovery
 
-**Status:** Specification drafted; automatic capture is not yet implemented.
+**Status:** Protocol specification drafted; automatic capture is not yet implemented.
 
-RDK is the conversation-wide correspondence protocol. The word **RDK** is a manual recovery trigger, not the normal activation method. The intended state is that every enrolled chat recognises the protocol at the beginning without requiring the user to type the trigger.
+## Keep the two responsibilities distinct
 
-## Required behaviour
+### RDK — Riddick
 
+RDK is the conversation-wide correspondence protocol. It defines how an enrolled conversation should be captured and verified as paired user and assistant messages. **RDK** is also a manual recovery trigger when the protocol needs to be invoked or recovered; it is not the normal activation method. The intended state is that every enrolled chat recognises the protocol at the beginning without requiring the user to type the trigger.
+
+RDK's required capture behaviour is:
 1. **Recognition:** An enrolled conversation recognises RDK at its start.
 2. **First-reply acknowledgement:** The first assistant reply ends with a concise acknowledgement that RDK is recognised and that the conversation is subject to the logging protocol.
 3. **Resolve before logging:** The assistant first resolves the user's current request and prepares its complete response.
@@ -16,6 +19,25 @@ RDK is the conversation-wide correspondence protocol. The word **RDK** is a manu
 8. **Idempotency:** Retries must not create duplicate records.
 9. **Chronology:** Preserve original message order and timestamps when available. Do not invent timestamps.
 10. **Scope:** Only conversations deliberately connected to or enrolled in an RDK-capable interface can be guaranteed to pass through an external RDK controller.
+
+### PTC — PROTOCOL (manual Chronicle recovery/logging trigger)
+
+**PTC** is the short form of **PROTOCOL**. It is a manual instruction to perform a Chronicle recovery/logging pass on the current conversation. When invoked, the assistant should:
+1. Inspect the current conversation and the applicable Chronicle protocol and weekly archive.
+2. Identify exchanges or important updates that are missing from the archive.
+3. Append the missing material to the correct ISO-week document, preserving chronology and avoiding duplicates.
+4. Respect repository privacy and avoid publishing sensitive transcript content to a public repository; use a safe work-summary record or stop and report the privacy limitation where necessary.
+5. Re-read the changed document and verify the GitHub update before claiming completion.
+6. Report accurately what was added, already present, or blocked.
+
+The Week 51 archive also records **PROTOCOL/PTC**, **ATTACK/ATK**, and **PLAY/PLY** as interchangeable manual Chronicle logging triggers. **PTC is the documented short form**; if the user types “PCT”, interpret it as an obvious transposition of PTC in this context, but use PTC in documentation.
+
+## How RDK and PTC work together
+
+- **RDK** names the broader correspondence protocol and its paired-message capture/verification requirements.
+- **PTC** explicitly requests a manual archive audit and catch-up pass for the current conversation.
+- When the user invokes **RDK PTC** together, perform the RDK recovery/correspondence checks and the PTC Chronicle catch-up workflow. Do not merely acknowledge the keywords.
+- Neither trigger makes automatic capture operational in an ordinary ChatGPT chat. Be truthful about what was actually persisted and verified.
 
 ## Critical platform boundary
 
