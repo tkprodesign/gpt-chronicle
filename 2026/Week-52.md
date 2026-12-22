@@ -199,3 +199,38 @@ The user requested a distinctive icon for the controller, to be used in the Wind
 
 This is a concise recovery summary, not a verbatim paired-message capture. The ordinary ChatGPT interface did not provide an external delivery gate or automatic paired-message persistence; this manual Chronicle update must not be represented as proof that automatic RDK capture is operational.
 
+
+
+---
+
+## Conversation: NorthfieldCrest — browser-session recovery and login setup
+
+**Date:** Tuesday, December 22, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Recovering the NorthfieldCrest browser workflow after a session was created without persistent browser-profile generation.
+
+### User request and session state
+
+The user wanted a fresh browser session opened on the NorthfieldCrest **login** page and a link to open it. The earlier session was on the signup page. Its ID was `pbs_610884064651081964`; the session link was `https://app.skyvern.com/browser-session/pbs_610884064651081964`.
+
+The browser provider reported that this session had been created with profile generation disabled and that the setting cannot be changed after creation. The account's saved-profile list was empty, so no reusable authenticated profile had been saved.
+
+### Recovery finding
+
+The connected Skyvern session-creation action exposed no profile-generation option. Creating another session through the same action without that option would repeat the known failure. No replacement session was created and no new login link was generated. The old signup link must not be presented as the requested new login session.
+
+No verified NorthfieldCrest account credentials were available. Previously mentioned sample credentials were not verified and must not be represented as working login details. Do not invent credentials or expose passwords through browser automation arguments.
+
+### Recommended next route and user preference
+
+The assistant recommended switching to the user's TK Pro TinyFish account for a dedicated browser context/profile setup: open a setup session, let the user sign in manually, and save the profile before later automation. This was a recommendation only; no TinyFish session or saved profile was created in this exchange.
+
+The established NorthfieldCrest workflow preference is to use a dedicated named browser context profile, have the user manually sign in and save it, then reuse that authenticated profile for future automation. For every new signup attempt, use a fresh unique username and email; never reuse either from an earlier attempt.
+
+### Outcome and privacy
+
+No new browser session, login link, account, or credentials were created or verified. This entry is a concise operational summary for the public Chronicle, not a verbatim transcript. It excludes credentials and private account data. No NorthfieldCrest website data or account settings were changed.
+
+### RDK/PTC recovery note
+
+The user invoked **Rdk ptc** to request the combined RDK recovery checks and PTC archive catch-up. The README, protocol and current Week 52 archive were reviewed. This entry records the missing exchange once; the repository remains public, so only a non-sensitive work summary is included. This manual archive update does not mean automatic RDK capture is deployed.
