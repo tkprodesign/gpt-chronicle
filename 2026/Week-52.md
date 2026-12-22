@@ -160,3 +160,42 @@ The controller project on Oz was accessible through Desktop Commander's direct f
 This was a **completed source/configuration/log audit with limited live-process evidence**, not a full interactive acceptance test. No source, executable, registry entry, process or session was changed or started/stopped. The controller is materially incomplete relative to the requested design. Full findings and the control-by-control matrix are in the [full DC Tray Controller audit](../docs/projects/DC-REMOTE-TRAY-CONTROLLER-AUDIT.md).
 
 ---
+
+---
+
+## Conversation: DC Tray Controller deployment verification and icon direction
+
+**Date:** Tuesday, December 22, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Deploying the corrected DC Remote tray controller on Oz, verifying fail-closed multi-session handling, and defining its application icon.
+
+### Deployment and verification
+
+The user authorized the necessary safe deployment work in one run, with the standing constraint that active Desktop Commander Remote connections must not be interrupted.
+
+- A Release publish completed into the staging directory `app-next\\`.
+- The previous live application was backed up to `app-backup-20261222-050933`.
+- Only the old tray-controller process (PID **10564**) was stopped; the two active DC Remote roots were not stopped.
+- The staged build was copied into the live `app\\` directory and launched as controller PID **6468**.
+- The Windows startup Run entry was updated and read back, pointing to the live `app\\DCTrayController.exe`.
+- The new controller's log recorded startup registration, controller start, and `MULTIPLE_SESSIONS_BLOCKED`.
+- A fresh scan identified two distinct DC Remote roots: `mintty.exe` PID **6932** and `bash.exe` PID **5844**. Because two roots were present, the controller selected neither and disabled destructive session controls. This is the intended fail-closed behaviour.
+- A separate verification process confirmed the live executable, startup entry and log evidence. The deployment was verified; the actual tray Stop/Restart actions and manual Exit menu action were deliberately not exercised against live DC connections.
+
+### Icon request and design brief
+
+The user requested a distinctive icon for the controller, to be used in the Windows system tray and wherever else the application needs an identity. Image generation was unavailable because of the current plan's image-generation usage limit. The assistant supplied a Gemini prompt for a square, symbol-only icon: deep matte black, crisp white geometric mark, one orange accent (`#FF6A00`), minimal industrial-tech styling, strong silhouette at 16×16 through 32×32 pixels, transparent outside the icon shape, and no text, shadows, gradients, glow, bevel, glass, 3D or clutter. The concept combines terminal/command-line language with a subtle remote-connection/control cue; no final icon has yet been generated or approved.
+
+### Current status and safety boundary
+
+- Corrected tray controller is deployed and running on **Oz** as PID **6468**.
+- Startup registration is verified.
+- Two DC Remote roots remain detected; the controller correctly blocks ambiguous session controls rather than choosing one.
+- Previous build backup and staging output remain available.
+- Actual Stop/Restart and manual Exit menu behaviour remain unverified in live operation; do not risk the active DC Remote connections merely to test them.
+- The application icon remains a design task, not an implemented asset.
+
+### RDK/PTC recovery note
+
+This is a concise recovery summary, not a verbatim paired-message capture. The ordinary ChatGPT interface did not provide an external delivery gate or automatic paired-message persistence; this manual Chronicle update must not be represented as proof that automatic RDK capture is operational.
+
