@@ -487,3 +487,44 @@ The assistant had drifted into local Windows tooling, Podman/Docker installation
 ### Archive handling
 
 This is a concise, non-sensitive project summary for the public Chronicle repository, not a verbatim transcript. No credentials or private account data are included. This manual PTC update does not mean automatic RDK capture or response-delivery gating is deployed.
+
+---
+
+## Conversation: CYW Mail — DNS authentication and deliverability discussion
+
+**Date:** Tuesday, December 22, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Discussing how customer-domain DNS records authenticate CYW Mail and improve inbox placement.
+
+### User's question and current concept
+
+The user asked how DNS can give hosted email domains authentication and reduce the likelihood of messages being classified as spam. The discussion remains exploratory; no implementation or architecture decision was finalized.
+
+The user is considering running the initial mail service through the CYW Lovable project and using Neon rather than the project's existing Supabase database. They also raised the possibility that each customer domain could connect to its own Cloudflare account to simplify DNS management. These are proposals under discussion, not approved technical decisions.
+
+### Authentication and DNS concepts explained
+
+- **SPF:** identifies which sending systems are authorized to send for a domain.
+- **DKIM:** lets receiving systems verify a cryptographic signature attached to outgoing messages.
+- **DMARC:** tells receiving systems how to handle messages that fail authentication and provides reporting; alignment with the visible From domain matters.
+- **MX:** directs incoming mail for a domain to its mail service.
+- **A/AAAA:** maps the mail hostname to its server address.
+- **PTR/reverse DNS:** is configured by the IP/network provider and should correspond to the mail hostname, with matching forward DNS.
+
+Cloudflare is not mandatory: customers can publish the required records with their existing DNS provider. If later supported, a customer-authorized Cloudflare connection could automate record creation and verification; otherwise CYW can display the records for manual setup.
+
+### Deliverability qualification
+
+Correct DNS authentication is important but cannot guarantee inbox placement. Sending IP/domain reputation, TLS, gradual sending warm-up, abuse prevention, recipient consent, complaint rates and bounce handling also affect delivery. Gmail and Yahoo publish sender requirements that include authentication and valid DNS; bulk-sender requirements are stricter and include DMARC and alignment, with additional unsubscribe requirements for applicable mail.
+
+### Current position
+
+- DNS authentication concepts have been explained.
+- Neon, Lovable hosting and per-customer Cloudflare connections remain exploratory ideas.
+- No server software, database, hosting topology, DNS automation, or migration decision was approved or implemented.
+- Continue the drawing-board discussion at the user's pace; do not treat this exchange as authorization to build or change the existing CYW email system.
+
+### Archive handling
+
+This is a concise, non-sensitive project summary for the public Chronicle repository, not a verbatim transcript. No credentials or private account data are included. Manual PTC logging does not establish automatic RDK capture or response-delivery gating.
+
