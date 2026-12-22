@@ -234,3 +234,40 @@ No new browser session, login link, account, or credentials were created or veri
 ### RDK/PTC recovery note
 
 The user invoked **Rdk ptc** to request the combined RDK recovery checks and PTC archive catch-up. The README, protocol and current Week 52 archive were reviewed. This entry records the missing exchange once; the repository remains public, so only a non-sensitive work summary is included. This manual archive update does not mean automatic RDK capture is deployed.
+
+---
+
+## Conversation: NorthfieldCrest — short-link recovery and authenticated QA profile
+
+**Date:** Tuesday, December 22, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Recovering the NorthfieldCrest staging short link and completing reusable authenticated browser-profile setup.
+
+### User and assistant exchange
+
+The user clarified that the short link being sought was not the bank's root or login URL. The exact link was supplied by the user:
+
+**https://nfs.22web.org/?i=1**
+
+This is the NorthfieldCrest test/staging short link. Do not substitute the root-domain login URL when the user asks for this short link.
+
+The user had configured Skyvern's Bitwarden integration using credentials entered directly in the provider interface, not in ChatGPT. A configuration check reported the Bitwarden integration as configured and valid. The saved vault item for NorthfieldCrest was located by title and URL; its secret fields were not exposed in the conversation.
+
+A Skyvern login action using the saved Bitwarden item completed and navigated to the authenticated **Verify your Account** dashboard page. The page showed that account verification/KYC remained pending; no verification documents or personal details were submitted.
+
+A reusable authenticated browser profile named **NorthfieldCrest QA Login** was subsequently created successfully. The browser session was closed after profile creation. Future QA sessions should reuse this saved profile where supported, rather than asking the user to disclose credentials in chat.
+
+### Outcome and constraints
+
+- User-confirmed short link: `https://nfs.22web.org/?i=1`.
+- Bitwarden integration: provider check reported configured and valid.
+- Login: automation reported completion; authenticated dashboard/verification page was observed.
+- Reusable authenticated profile: created successfully.
+- Account verification/KYC: still pending; do not imply it was completed.
+- No passwords, API keys, client secrets, or other vault secrets are included in this public archive entry.
+- Do not repeat or expose credentials in future chat messages. Keep secrets inside the user's password manager and provider's secure credential interface.
+
+### RDK/PTC recovery note
+
+The user invoked **RDK PTC** to request the combined correspondence/recovery checks and manual Chronicle catch-up. The current Week 52 archive and governing protocol were reviewed. This entry records the additional short-link and authenticated-profile progress without duplicating the earlier NorthfieldCrest session-recovery entry. The repository is public, so this is a concise operational summary rather than a verbatim transcript. This manual write does not establish that automatic RDK capture or response-delivery gating is deployed.
+
