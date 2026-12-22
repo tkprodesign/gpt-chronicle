@@ -422,3 +422,38 @@ The user clarified that the first deliverable must be a genuine, independent clo
 ### Archive handling
 
 This is a concise, non-sensitive project record for the public Chronicle repository, not a verbatim transcript. No credentials or private account data are included. PTC was invoked as the manual Chronicle recovery trigger; this entry is appended once after checking the existing Week 52 archive.
+
+---
+
+## Conversation: Northcrestbank — Phase 2 database preparation and deployment checkpoint
+
+**Date:** Tuesday, December 22, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Completing the additive KYC migration preparation and confirming the remaining safety gate before execution.
+
+### Work completed
+
+The user asked for the next step after the live database compatibility preflight. The assistant checked the latest staging deployment runs in `tkprodesign/ups-logistics`, branch `staging/northcrest-preview`:
+
+- Run **26** (`51153694128`): explicit `applied_at` timestamp in the KYC migration — **success**.
+- Run **27** (`51153703333`): updated Phase 2 database-preparation report — **success**.
+
+The prepared MySQL-compatible migration creates seven additive KYC tables. The migration and rollback scripts are stored under the protected private migration directory; direct HTTP access to the scripts was previously confirmed blocked. The migration has not been executed.
+
+### Current position
+
+- Phase 1 database audit: complete.
+- Phase 2 migration design, implementation and live compatibility preflight: complete and deployed to staging.
+- Backup creation and restore verification: still outstanding.
+- Live database migration: **not run**; no live tables or customer records were changed.
+
+The live preflight confirmed MariaDB 11.8.10, PHP 8.4.29, the expected Northcrest database identity, and the existing InnoDB/utf8mb4 table structure. The server's default charset is latin1, but the migration explicitly sets utf8mb4 on each new table. The migration marker explicitly supplies its timestamp.
+
+### Required next step and safety boundary
+
+A verified database backup and a demonstrated restore path are still required before any DDL is executed. ByetHost's terms place backup responsibility on the account holder and do not promise free database restores. Do not run the migration or rollback script until backup/restore safety is established and the user explicitly authorizes migration execution.
+
+### Archive handling
+
+This is a concise, non-sensitive operational summary, not a verbatim transcript. It records the latest deployment status and remaining gate without credentials or private account data. Manual PTC logging does not imply automatic RDK capture or response-delivery gating is operational.
+
