@@ -664,3 +664,43 @@ Before installation, verify account eligibility and available Always Free capaci
 ### Archive handling
 
 The user invoked **PCT**, interpreted as the documented transposition of **PTC (PROTOCOL)**. The existing Week 52 archive was fetched and checked before appending this non-sensitive summary. No credentials or private account data are included. This manual archive update does not imply automatic RDK capture or response-delivery gating is deployed.
+
+
+---
+
+## Conversation: Oz — TK PRO DESIGN CUSTOM TASKBAR environment audit, Part 1
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Completing the first read-only environment audit using Desktop Commander without relying on the unresponsive PowerShell route.
+
+### Execution and method
+
+- Oz was confirmed online through the ALT DC account; Desktop Commander version **0.3.9**.
+- The first PowerShell-based inspection did not complete. Desktop Commander reported that its blocked-command check could not get a PowerShell response within 15 seconds; it confirmed that nothing from that command was run.
+- A better method was used: Desktop Commander's direct configuration inspection plus a short read-only CMD query. No duplicate PowerShell command was launched, and no settings or files were changed.
+
+### Verified Part 1 results
+
+- Device name: **Oz**.
+- Operating system: **Windows 10 Enterprise**.
+- Windows version: **10.0.19045**.
+- OS build: **19045.6456**.
+- Architecture: **64-bit / x64**.
+- Display resolution: **1366 × 768**.
+- Display adapter reported by Windows: **Microsoft Basic Display Adapter**.
+- Desktop Commander: **0.3.9**.
+- Node.js available: **24.21.0**.
+- Python available: **3.14.7**.
+
+### Interpretation and limits
+
+The Basic Display Adapter result is a finding to investigate during the hardware/graphics review; it does not by itself establish which physical GPU is installed or whether a vendor driver is available. CPU, physical RAM, disk, and display scaling were not measured in Part 1 and remain for later audit sections.
+
+### Outcome
+
+**Part 1 — Windows environment: complete.** All checks were read-only. The next planned task is Part 2 — hardware capacity, to be performed separately and with clear verified results.
+
+### Archive handling
+
+This is a concise, non-sensitive operational summary, not a verbatim transcript. No credentials or private account data are included. PTC/PCT was invoked as the manual Chronicle catch-up trigger; this entry is appended after checking the current Week 52 archive for duplication.
