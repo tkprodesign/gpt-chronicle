@@ -768,3 +768,54 @@ The follow-up command was approved by the user and ran once on Oz. It completed 
 ### Archive handling
 
 This is a concise, non-sensitive operational summary, not a verbatim transcript. No credentials or private account data are included. The manual PTC update does not imply automatic RDK capture or response-delivery gating is deployed.
+
+---
+
+## Conversation: Oz — TK PRO DESIGN CUSTOM TASKBAR environment audit, Part 4
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Read-only inventory of installed applications, development tools, project utilities and current resource use.
+
+### Verified findings
+
+- Development environment includes **Node.js 24.21.0**, **Python 3.14.7**, .NET SDK folders **6.0.400** and **8.0.423**, Git for Windows, Visual Studio Code and a Visual Studio installation directory. Exact Visual Studio workloads and Git version were not validated.
+- Existing TK utilities include the **DC Remote Tray Controller**, TK Pro Design Launcher, TK Clipboard Companion, TK Gemini Dictation, TK Intelligent OSK, TK OSK Memory Engine and other project utilities.
+- Other installed or present applications include Opera, BlueStacks 5, OneDrive, CorelDRAW, XnView MP, VLC, scrcpy, Vysor and Android-emulator-related entries. Presence in a folder or Start Menu is not proof that every application is currently usable.
+- Antigravity IDE usability was not confirmed; its inspected directory contained only a debug log. LDPlayer-related Start Menu entries were present, but a working installation was not established.
+- A live resource snapshot showed Opera's largest observed process at approximately **541 MB**, three Node.js processes using approximately **275 MB combined**, the TK DC Tray Controller at approximately **50 MB**, and Windows Defender at approximately **249 MB**. These are point-in-time observations, not fixed application requirements.
+
+### Engineering implications
+
+The existing .NET 8 environment supports a native Windows implementation without introducing a browser runtime. Given the 4 GB RAM limit and already-running applications, the taskbar should avoid heavyweight frameworks, unnecessary background processes and continuous polling.
+
+### Outcome and safety
+
+**Part 4 — Apps and development tools: complete.** The inspection was read-only. No applications were installed or removed, and no processes were stopped.
+
+---
+
+## Conversation: Oz — TK PRO DESIGN CUSTOM TASKBAR environment audit, Part 5
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Completing the five-part read-only audit and assessing implementation readiness.
+
+### Readiness assessment
+
+- Oz runs Windows 10 Enterprise x64 and has .NET SDK **8.0.423** available, making a native Windows application a practical implementation route.
+- The machine is constrained by its Intel Celeron N3060 dual-core CPU, 4 GB RAM and mechanical HDD. Lightweight architecture and incremental testing are important.
+- The project directory review found existing TK utilities and tray-controller code, but no dedicated custom-taskbar project under the inspected Projects directory. This is a scoped directory finding, not proof that no related files exist anywhere on the device.
+- The native Windows Explorer shell remains active. The custom taskbar is to be developed and tested as an independent application alongside it; replacing or disabling Explorer is not authorized.
+
+### Recommended technical direction
+
+The assistant recommended **C# + .NET 8 + WinForms with native Windows API integration** as a lightweight starting point. The proposed feature areas are the taskbar shell, Start access, pinned applications, live running-window detection and switching, system-tray integration, clock/date, settings and recovery handling. These are proposed architecture and scope, not implemented or tested functionality.
+
+### Outcome and boundary
+
+**Part 5 — Implementation readiness: complete. The five-part environment audit is complete.** The recommendation is to proceed with architecture definition and a minimal native prototype, then add features incrementally. No implementation files were created or modified, no software was installed, and no Windows settings or native taskbar configuration were changed during the audit.
+
+### Archive handling
+
+This is a concise, non-sensitive operational summary, not a verbatim transcript. It records the completed Part 4 and Part 5 findings once. Manual PTC catch-up does not establish automatic RDK capture or response-delivery gating.
