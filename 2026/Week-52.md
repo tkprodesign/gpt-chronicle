@@ -1146,3 +1146,47 @@ Responsive styles for the introduction are present in `src/routes/homepage.css`,
 
 This is a concise, non-sensitive work summary, not a verbatim transcript.
 
+---
+
+## Conversation: CYW — Commercial package reconciliation and return to the patch-only direction
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Recording the user's commercial entitlement decisions and reaffirming the existing-product, targeted-patch boundary.
+
+### Production package audit context
+
+A read-only audit compared the active Starter, Standard, Business and Corporate package records with the pricing component, claim journey, delivery policy, migration records and User Agreement. It found that package prices, page ranges, domains, revision allowances and installment totals were broadly consistent, but email, hosting, SEO and priority-production wording needed clearer alignment. No production records or code were changed by that audit.
+
+### User's commercial decisions and clarifications
+
+- **Business email mailbox limits:** Starter 2, Standard 5, Business 10, Corporate 20. These are mailbox/account counts, not storage allowances per mailbox. Storage, renewal pricing and over-allocation handling still need definition.
+- **Hosting:** The user clarified that hosting must be understood through CYW's three service models, rather than being treated as universally optional or as an unconditional package benefit:
+  - **Claim & Own:** include a defined initial hosting period; charge for renewal thereafter.
+  - **Claim & Subscribe:** hosting is included while the subscription remains active.
+  - **Claim & Grow:** hosting is included while the subscription remains active.
+  - Distinguish hosting from optional monthly maintenance, additional support and ongoing care.
+- **SEO:** Starter has no dedicated SEO package; Standard receives foundational SEO essentials; Business receives basic SEO setup; Corporate receives broader SEO setup.
+- **Other distinctions:** Claim & Own remains the standard one-time ownership journey across the four website packages; Claim & Subscribe and Claim & Grow are separate ongoing service arrangements. Business Solutions and Custom Build remain separate, separately scoped offerings rather than automatic inclusions in every package.
+
+### Proposed next commercial step — not yet approved as a final policy
+
+The assistant proposed consolidating package scope and service-model entitlements into one **CYW Commercial Entitlements Policy**, then aligning package data, pricing, checkout, User Agreement, homepage and customer dashboard to that source of truth. This is a proposed coordination method, not an approved production change. The full monthly-service entitlement audit and precise email storage/renewal terms remain unresolved.
+
+### Reaffirmed product direction and implementation boundary
+
+The user explained that CYW's admin processes and client experience had accumulated too much clutter and complexity, and that the developer area must also remain usable. The product objective remains: **a complex product, not a complicated one** — sophisticated capability underneath, straightforward experience across client, admin and developer workspaces.
+
+The user explicitly rejected repeating redesigns, architectural resets or previously completed planning exercises. The standing instruction remains:
+
+**Patch, don't rebuild. Fix, don't reinvent.**
+
+Preserve the existing architecture, working features, production data and established workflows. For each specific issue: inspect the current implementation, identify the actual friction, make the smallest effective change, test and verify it, then proceed to the next issue. Do not broaden scope, repeat completed exercises or remove working functionality merely to make an area look simpler.
+
+The user is deliberately guiding the conversation back through the earlier decisions to maintain a clear track and avoid losing the original direction. Follow the user's sequence and wait for their next instruction; do not independently restart planning or make changes.
+
+### Status and boundary
+
+This entry records decisions and discussion only. No CYW production code, package records, database data, customer accounts, payment records, settings or deployments were changed in this exchange. The commercial policy has not yet been finalised or approved for implementation.
+
+This is a concise, non-sensitive work summary, not a verbatim transcript.
