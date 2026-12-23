@@ -995,3 +995,31 @@ The user rejected repeating product redesigns, architecture resets and planning 
 ### Status and boundary
 
 This exchange records an agreed product/operational direction only. No CYW code, database records, customer accounts, payment records, settings or deployments were changed or authorized by this discussion. This is a concise, non-sensitive summary, not a verbatim transcript.
+
+
+---
+
+## Conversation: CYW — Group A implementation approach
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Explaining how the agreed Group A business-model and customer-experience improvements will be implemented in the existing CYW production project.
+
+### Implementation sequence explained
+
+The assistant proposed a controlled, patch-only sequence:
+1. **Package foundation:** verify the actual Starter, Standard, Business and Corporate deliverables; position Business Solutions from Business through Corporate; define Custom Build as quotation-based for requirements beyond standard offerings; clarify optional email and monthly maintenance; correct misleading price displays.
+2. **Customer-facing pages:** update the existing shared pricing/package components and then the Homepage, Sales, Pricing, Website Details, Custom Build and How It Works pages so they communicate one consistent offer.
+3. **Claim and legal alignment:** adjust Claim Website descriptions and the User Agreement only where required, preserving existing registration, claim and payment functionality.
+4. **Supporting areas:** inspect the customer dashboard, Admin, developer invoice preview and Sales Review, changing only demonstrably outdated or confusing information.
+5. **Verification:** test desktop/mobile presentation, package prices and descriptions, Custom Build quotation requests, Claim & Own, optional services, and existing payment/customer workflows.
+
+### Control and approval boundaries
+
+The assistant recommended completing the package foundation before changing multiple pages, because all customer-facing explanations must derive from one accurate definition of package scope and pricing. Work is to proceed in small batches: inspect first, make the smallest targeted patch, test it, report the exact changes and results, and seek approval before production deployment. Preserve existing architecture, customer data and working features; do not unnecessarily alter the claims, payments or backend systems.
+
+### Status
+
+This was an implementation explanation and sequencing recommendation only. No CYW source code, database records, customer accounts, settings, payment records or deployments were changed. Group A implementation has not started, and the proposed sequence is not blanket authorization for production changes.
+
+This is a concise, non-sensitive work summary, not a verbatim transcript.
