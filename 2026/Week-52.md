@@ -1106,3 +1106,43 @@ The previous GitHub verification workflow reported TypeScript errors involving `
 **Section status: COMPLETE by user acceptance.** The latest changes are pushed to GitHub `main` and synced to Lovable. **Production publication was not performed.** Do not describe the section as newly published or live on production.
 
 This is a concise work summary, not a verbatim transcript. It records the accepted mobile behaviour and verification boundaries; it does not authorize unrelated changes.
+
+---
+
+## Conversation: CYW — Custom Build homepage introduction verified
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** User approved a concise Custom Build introduction on the homepage, with the full service details remaining on the dedicated page.
+
+### User direction
+
+The user clarified that the homepage should not contain the content of an entire service page. The homepage section should introduce Custom Build, show a few examples and direct interested visitors to the dedicated page for full details.
+
+### Repository inspection and finding
+
+Before making another change, the current CYW source was inspected. The requested compact section was already implemented in the homepage at `src/routes/homepage.tsx`:
+
+- Headline: **“Your idea doesn't have to fit a package.”**
+- Brief explanation of tailored websites, portals, dashboards and connected business workflows.
+- Three concise examples: tailored websites; portals and dashboards; business workflows.
+- Clear scope and quotation-based pricing notes.
+- **Explore Custom Build** CTA linking to `/custom-build`.
+
+The dedicated `src/routes/custom-build.tsx` remains the detailed request page, including the scope explanation, quotation boundary, sign-in requirement and request form. The homepage does not duplicate that full page.
+
+Responsive styles for the introduction are present in `src/routes/homepage.css`, including a single-column layout at narrower widths.
+
+### Commit and sync verification
+
+- The Lovable project `Claimyourwebsite` (ID `4b728a52-31b7-4ef7-a0cc-214f95b9473f`) reports latest commit `ebf19cf1757d25da9f6542677170b5fbb8fa33b3`.
+- GitHub identifies that commit as **`style(cyw): add responsive custom build homepage intro`**.
+- The current GitHub `main` homepage source contains the Custom Build section and its `/custom-build` link.
+- Lovable source contains the responsive section styling.
+
+### Outcome and limits
+
+**Custom Build homepage introduction: already implemented and verified in source.** No additional code change was necessary, so no duplicate section or unnecessary commit was created. The full dedicated Custom Build page and its request flow were left untouched. This verification does not establish successful full browser/device QA or a new production publication.
+
+This is a concise, non-sensitive work summary, not a verbatim transcript.
+
