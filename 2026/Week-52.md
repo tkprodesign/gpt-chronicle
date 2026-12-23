@@ -698,7 +698,6 @@ The user invoked **PCT**, interpreted as the documented transposition of **PTC (
 The Basic Display Adapter result is a finding to investigate during the hardware/graphics review; it does not by itself establish which physical GPU is installed or whether a vendor driver is available. CPU, physical RAM, disk, and display scaling were not measured in Part 1 and remain for later audit sections.
 
 ### Outcome
-
 **Part 1 — Windows environment: complete.** All checks were read-only. The next planned task is Part 2 — hardware capacity, to be performed separately and with clear verified results.
 
 ### Archive handling
@@ -1397,8 +1396,7 @@ This is a concise, non-sensitive operational summary, not a verbatim transcript.
 The user supplied the read-only Phase 1.1 audit comparing active production package records with the pricing component, claim journey, delivery policy, migration records and User Agreement. The four active package prices and most core features were consistent:
 
 - Starter: ₦50,000; 1 page; .com.ng; 1 revision; 3-working-day target; ₦25,000 + ₦25,000.
-- Standard: ₦70,000; 3–4 pages; .com.ng; 2 revisions; 5-working-day target; ₦30,000 + ₦20,000 + ₦20,000.
-- Business: ₦100,000; 5–6 pages; .com; 2 revisions; ₦40,000 + ₦30,000 + ₦30,000.
+- Standard: ₦70,000; 3–4 pages; .com.ng; 2 revisions; 5-working-day target; ₦30,000 + ₦20,000 + ₦20,000.- Business: ₦100,000; 5–6 pages; .com; 2 revisions; ₦40,000 + ₦30,000 + ₦30,000.
 - Corporate: ₦150,000; 7+ pages; .com; 3 revisions; ₦50,000 + ₦50,000 + ₦50,000.
 - Custom Build remains quotation-based.
 
@@ -1633,3 +1631,46 @@ In the preceding clarification, Claim & Subscribe and Claim & Grow were identifi
 **Open commercial item:** The user previously identified an oversight concerning customer-supplied domains versus domains registered by CYW and said they have a solution, but had not yet shared it. Do not infer or finalise that solution. The repository currently does not define a different package price or discount for customers who bring their own domain.
 
 No CYW source, database, customer records, payment flow, settings or production pages were changed or authorised in this discussion. This is a concise operational summary, not a verbatim transcript.
+
+---
+
+## Conversation: CYW — Claim & Own hosting and domain renewal explained from both perspectives
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Explaining the existing Claim & Own renewal structure first as a CYW commercial arrangement, then as a customer's experience.
+
+### 1. Commercial structure — how CYW currently lays it out
+
+Claim & Own is the one-time website ownership purchase, not a monthly subscription. The customer pays the selected website package upfront or through its permitted instalments.
+
+The package currently has two distinct first-year provisions:
+
+- **Hosting:** The first year of website hosting is included. After that, the customer may continue hosting through a paid annual renewal. The renewal price and complete renewal terms have not been finalised.
+- **Domain:** One package domain (.com.ng or .com, according to the package), subject to availability, has its first-year cost covered. It is registered in the customer's name or organisation. After the first year, domain renewal is billed annually. A customer may instead connect a domain they already own.
+
+Hosting and domain are separate services and separate renewal costs. Renewing one does not automatically renew the other.
+
+### 2. Customer perspective — how the arrangement plays out
+
+A customer purchasing Starter, for example, pays the ₦50,000 package price and receives the one-page website, the package's agreed revisions and delivery terms, first-year hosting, and the first-year domain cost covered subject to availability. They may connect an existing domain instead.
+
+During the first year, the website is hosted and the domain is active under those included provisions.
+
+At the end of the first year, the customer faces two separate continuation decisions:
+
+1. **Hosting:** Pay CYW's annual hosting renewal fee to keep the website hosted with CYW.
+2. **Domain:** Pay the domain's annual renewal fee to keep the domain registered and active.
+
+If hosting is not renewed, CYW's hosting service is not extended. The exact suspension process, grace period, backup arrangements and post-expiry handling still need to be defined. Website ownership itself is distinct from the continued provision of hosting.
+
+### Commercial details still open
+
+- Annual hosting renewal price and full terms.
+- Domain renewal pricing and whether it is passed through at registrar cost or includes a service charge.
+- Renewal reminders, due dates and grace periods.
+- Website suspension, files/backups and handling when hosting is not renewed.
+
+This explanation describes the current wording and identifies gaps; it does not finalise the open terms or authorise implementation. The user's previously mentioned solution concerning customer-supplied domains versus CYW-registered domains remains undisclosed and must not be inferred. No CYW source, database, customer records, payment flow, settings or production pages were changed.
+
+This is a concise operational summary, not a verbatim transcript.
