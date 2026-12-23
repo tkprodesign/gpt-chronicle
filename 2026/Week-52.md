@@ -1023,3 +1023,48 @@ The assistant recommended completing the package foundation before changing mult
 This was an implementation explanation and sequencing recommendation only. No CYW source code, database records, customer accounts, settings, payment records or deployments were changed. Group A implementation has not started, and the proposed sequence is not blanket authorization for production changes.
 
 This is a concise, non-sensitive work summary, not a verbatim transcript.
+
+---
+
+## Conversation: CYW — Business Solutions as website-integrated business tools
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Clarifying how CYW should offer business-management capabilities inside clients' websites and how these capabilities should be positioned across website tiers.
+
+### Corrected service interpretation
+
+The user clarified that CYW can offer the following as functional systems integrated directly into a client's website—not merely assess them as abstract ideas or present them as external standalone products:
+
+1. Invoicing and billing.
+2. Sales and transaction management.
+3. Income and expense tracking.
+4. Inventory and stock management.
+5. Financial reporting and business insights.
+
+The intended model is a client-facing website with a secure, private Business Management Dashboard for the business owner and authorised staff. The website can therefore serve both public-facing customer needs and internal business operations.
+
+### Agreed tier-positioning direction
+
+The user approved the proposed progressive positioning, subject to accurate scope and delivery confirmation:
+
+- **Starter:** Standard website functionality; no business-management module by default.
+- **Standard:** Basic enquiry, order or transaction-management capabilities where relevant.
+- **Business:** Highlight invoicing, sales management, and income/expense tracking.
+- **Corporate:** Highlight broader business management, inventory, and financial reporting.
+- **Custom Build:** Tailored combinations, integrations and advanced workflows.
+
+These are capabilities CYW can develop and integrate, not automatic inclusions in every package. A capability should only be advertised as included in a specific package when its implementation scope and delivery are confirmed. The positioning should give clients a credible upgrade path without implying that every module is already built or included by default.
+
+### Agreed positioning message
+
+**“Choose a website that can grow into a business-management platform as your needs evolve.”**
+
+The service proposition is that CYW can build business-management functionality into the client's own website, rather than only offering a website or a separate generic management product.
+
+### Status and boundary
+
+The user agreed with this tier-positioning direction. This is a product-positioning decision for the CYW package foundation; it does not confirm that all five modules are currently implemented or authorize changes to production pages, code, database records or deployments. Existing architecture and working functionality remain protected. Implementation must continue through the previously agreed inspect-first, small-patch, test-and-verify process.
+
+This is a concise, non-sensitive work summary, not a verbatim transcript.
+
