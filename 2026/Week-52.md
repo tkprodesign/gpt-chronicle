@@ -1688,3 +1688,41 @@ The discussion distinguished a **registrant** (the person or organisation holdin
 The user explicitly deferred this subject for later. No registrar/reseller route, pricing model, customer-domain policy or implementation decision was made. Do not continue this work or treat any suggested route as approved unless the user reopens the topic.
 
 The user invoked **PCT**, interpreted under the Chronicle convention as **PTC**, to request this archive catch-up. This is a concise operational summary, not a verbatim transcript. No CYW code, database, customer records, payment flow or production settings were changed.
+
+---
+
+## Conversation: CYW — Claim & Own domain registration and customer handover
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Establishing a low-friction domain registration and ownership handover process for Claim & Own customers.
+
+### User's direction
+
+The user rejected pursuing a registrar partnership or becoming a registrar for now. The earlier deferral of registrar/reseller capability remains in place; the current discussion is limited to using existing registrar accounts and handing domains to customers.
+
+The user proposed this workflow:
+
+- CYW initially registers the customer's domain through its own existing registrar account.
+- After the website setup, CYW asks the customer to create a free account with the same provider.
+- CYW transfers domain ownership/account control to the customer's account without charging a transfer fee.
+- CYW repeatedly reminds the customer until the handover is completed.
+- Once completed and verified, the domain is off CYW's account and ongoing management responsibility.
+
+The reason is central to the **Claim & Own** promise: the customer should ultimately claim and own the domain, rather than leave it held indefinitely in CYW's account. The user considers this simpler than requiring customers to create registrar accounts before the initial registration or share private login credentials with CYW.
+
+### Provider-specific routes under consideration
+
+- **.com:** Use CYW's existing Spaceship account for initial registration, then use Spaceship's internal ownership-transfer process to move the domain to the customer's free Spaceship account. This is the proposed route, subject to verifying the exact current workflow and customer acceptance requirements.
+- **.com.ng:** CYW already has a domain registered through Smartweb. The user asked whether Smartweb supports free account-to-account ownership transfers to another Smartweb user. Public information reviewed did not confirm this specific operation; advertised free .com.ng transfers may refer to transfers into Smartweb from another registrar. The user prepared a support enquiry asking whether an internal account push is supported, whether it is free, what the customer must do, whether registrant details can be updated, and whether expiry/DNS are affected. **Smartweb's answer is still pending; do not treat the capability as confirmed.**
+
+### Important boundaries and open points
+
+- Do not ask customers to share registrar passwords, email passwords or verification codes with CYW.
+- Customer must be the intended registrant/owner; the handover must result in the domain being in the customer's own account.
+- CYW remains responsible for keeping the domain active until the ownership handover is confirmed; reminders alone do not remove that interim responsibility.
+- Confirm whether Spaceship supports every required .com extension and whether Smartweb supports internal .com.ng account-to-account transfer before finalising the provider workflow.
+- Define the reminder cadence and the process for customers who never complete the handover.
+- No registrar partnership, direct registrar accreditation, source-code, database, customer-record, payment or production changes were authorised or made.
+
+This entry records the current direction and unresolved provider checks; it does not claim that either provider's full handover workflow has been tested end-to-end. The user invoked **PCT**, interpreted under the Chronicle convention as **PTC**, for this archive catch-up. This is a concise, non-sensitive operational summary, not a verbatim transcript.
