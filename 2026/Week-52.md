@@ -1866,3 +1866,68 @@ The agreed operational direction remains: CYW initially registers the domain thr
 **Still separate:** The .com route through Spaceship has not been verified and remains open. The registrar-selection form/database/admin-display feature discussed separately remains a proposed product change requiring inspection of the existing implementation before any code or schema changes. This policy clarification does not itself authorise implementation.
 
 No CYW source code, database, customer records, payment flow or production settings were changed in this exchange. This is a concise, non-sensitive operational summary.
+
+
+---
+
+## Conversation: CYW — Original business direction and commercial-model audit initiated
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Starting an evidence-based audit of CYW's original business direction before making further commercial or product decisions.
+
+### User's objective
+
+The user wants to audit what the original owner/client had established before the user joined as the onboarding developer. The purpose is to determine whether the client had a coherent business direction, whether the product and commercial model were clearly defined, or whether an ambitious and ambiguous set of offerings had accumulated and become overwhelming. The audit should identify what to retain, what to clarify, and where stronger or bolder new directions may be appropriate. No redesign or implementation is authorised by this audit request.
+
+### Preliminary documentary evidence reviewed
+
+The current production repository `tkprodesign/claim-custom-launch` was reviewed at the known baseline commit `f10bfdae9ebe0b8340e5c3a17b9d25e421b2ae63`, including its original `README.md` specification and project-notes documentation, notably the onboarding/evolution log and reconciliation records.
+
+The original README describes CYW as a digital website marketplace and production platform: customers browse ready-to-customise website concepts, claim a website, provide business information/assets, receive customisation, review and approve the result, and launch/connect a domain. It also describes Profile-to-Website conversion, customer/admin workspaces, domain management and a future AI-assisted production pipeline.
+
+The original specification deliberately allows an MVP with human-assisted/manual domain registration and deployment, and mocked or stubbed AI services where integrations are not yet available. Therefore, the breadth of the vision does not by itself mean every capability was expected to be live at launch.
+
+The December 7 evolution log records that the relationship between the four website packages and the three Claim arrangements needed clarification. It also records open questions about the scope of Subscribe and Grow, ongoing management obligations, ownership, hosting renewals, business-management feature boundaries and the custom-request lifecycle. This is evidence that important commercial definitions were still unsettled during the new-era onboarding.
+
+The reconciliation ledger also distinguishes current production from Pioneer and warns that its recorded comparison is not an exhaustive history of all changes. It should not be treated as proof of the original owner's complete decisions or personal authorship.
+
+### Preliminary assessment — not a final verdict
+
+There was a recognisable strategic direction: make professional websites easier to acquire through a catalogue and managed production process. The original specification was technically ambitious but allowed staged delivery.
+
+However, the commercial model appears less mature than the product vision. Several service lines and ongoing obligations were named before their exact entitlements, boundaries, pricing and fulfilment rules were fully defined. The key audit question is whether the business model was sufficiently settled to guide the platform, or whether the platform and its many proposed services became the place where the business model was still being invented.
+
+### Hosting, domain and package distinction discussed during this exchange
+
+The user asked to formalise four separate policy concepts:
+
+- **Website package:** what the customer purchases for website development and ownership.
+- **Hosting entitlement:** the period of hosting included with the service.
+- **Domain entitlement:** the domain-registration benefit included in an eligible package.
+- **Renewal:** for Claim & Own, the subsequent hosting-only renewal payment, separate from buying the website package again.
+
+The discussion clarified the proposed timing distinction between payment, project commencement and service activation. Payment triggers CYW's fulfilment obligation and prioritisation, but the service activation date need not automatically be the payment date. The working recommendation was to align the included hosting period and domain registration with the agreed activation/launch date, with customer-delay and exceptional-case rules to be defined. The 12-month initial Claim & Own hosting period remains a working direction, not a fully finalised term.
+
+The current working commercial distinction remains:
+- Claim & Own includes an initial hosting entitlement, followed by a separately priced hosting-only renewal; the customer does not repurchase the website package merely to continue hosting.
+- Claim & Subscribe and Claim & Grow include hosting while their respective subscriptions remain active, subject to final service terms.
+
+The annual hosting-only renewal price, detailed renewal terms and final activation rules remain unresolved. These points are recommendations/working direction, not final approved policy.
+
+### Audit method and next scope
+
+The audit is to proceed without changing the product, database or commercial terms. It should compare:
+1. Original business vision and owner decisions.
+2. Commercial structure: packages, prices, subscriptions, ownership, hosting, domains, renewals, maintenance and growth services.
+3. Actual implementation: customer journeys, database, payments, projects, admin and operational tooling.
+4. Customer-facing promises against actual delivery capability.
+5. Recommendations: retain, simplify, redefine, discontinue or develop.
+
+Each finding must be classified as established, intended, ambiguous, unverified or recommended. The next evidence pass should examine original package/pricing records, agreements, commercial policy, claim journey and payment-to-project lifecycle together.
+
+### Change boundary
+
+This was a documentary review and audit-planning discussion only. No CYW source code, database, customer records, payment flow, production settings or commercial policy were changed. No new commercial decision was approved by the audit itself.
+
+The user invoked **PCT**, interpreted under the Chronicle convention as **PTC**, to request this archive catch-up. This is a concise operational summary, not a verbatim transcript.
