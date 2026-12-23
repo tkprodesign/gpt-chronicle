@@ -741,3 +741,30 @@ Oz is a constrained target: a dual-core Celeron, 4 GB RAM and a mechanical HDD. 
 
 This is a concise, non-sensitive operational summary, not a verbatim transcript. No credentials or private account data are included. This PTC update records the Part 2 findings once; it does not imply automatic RDK capture or response-delivery gating is deployed.
 
+---
+
+## Conversation: Oz — TK PRO DESIGN CUSTOM TASKBAR environment audit, Part 3
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Completing the read-only inspection of the existing Windows shell, Explorer and taskbar configuration.
+
+### Verified findings
+
+- The active Windows shell is **Explorer**; the Winlogon `Shell` value is `explorer.exe`.
+- The live `explorer.exe` process was PID **9500**, using **138,128 KB** of memory at the time of the check.
+- The Desktop Window Manager (`dwm.exe`) was also running.
+- The current-user Explorer taskbar configuration key `StuckRects3` exists.
+- The queried values `TaskbarGlomLevel` and `ShowTaskViewButton` were not found. The earlier `TaskbarAl` query also returned no value. These absent values are recorded as unconfirmed/default-managed settings, not interpreted as particular taskbar behaviours.
+
+### Execution and safety
+
+The follow-up command was approved by the user and ran once on Oz. It completed with exit code 1 because the two optional registry-value lookups returned “unable to find the specified registry key or value”; the Explorer process and Winlogon shell checks succeeded. The inspection was read-only. No settings, files, processes, taskbar configuration or active Desktop Commander sessions were changed.
+
+### Outcome
+
+**Part 3 — Existing Taskbar and Explorer: complete.** The native Explorer shell remains active, supporting development of the custom taskbar as a separate application alongside the Windows taskbar. Parts 1–3 of the five-part environment audit are now complete. Part 4 — Apps and development tools — remains pending the user's instruction.
+
+### Archive handling
+
+This is a concise, non-sensitive operational summary, not a verbatim transcript. No credentials or private account data are included. The manual PTC update does not imply automatic RDK capture or response-delivery gating is deployed.
