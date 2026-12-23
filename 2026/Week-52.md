@@ -959,3 +959,39 @@ The audit recommends **simplifying the existing product, not rebuilding CYW**. R
 The audit was read-only. No code, database records, payment attempts, settings, customer accounts or deployments were changed. No removal or production implementation was authorized by the audit request. The next step is a page-by-page **Keep / Simplify / Merge / Remove** blueprint, followed by review before any production changes.
 
 This is a concise, non-sensitive work summary, not a verbatim transcript. Do not treat the audit recommendations as approved implementation instructions.
+
+
+---
+
+## Conversation: CYW — refined operating direction and patch-only agreement
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Refining the CYW simplification recommendations into two connected workstreams and explicitly rejecting another redesign or rebuild.
+
+### Agreed direction
+
+The user accepted a grouped direction for the existing CYW product:
+
+**A. Business model & customer experience**
+1. Position Business Solutions from the Business tier through Corporate, with Custom Build for requirements beyond standard offerings. Removing Business Solutions from the main sales journey does **not** mean deleting the service.
+2. Keep Custom Build as the specialised service for unique requirements.
+3. Keep Claim & Own as the standard customer journey, guiding customers through Starter, Standard, Business and Corporate. Claim & Own is not a separate paid plan.
+4. Clarify package pricing, deliverables and expectations.
+5. Keep email and monthly maintenance optional, with clearly defined scope and costs.
+
+**B. Platform experience & operational reliability**
+6. Reduce clutter across the homepage, client, admin and developer areas while preserving useful functionality.
+7. Patch confusing workflows, payment reconciliation and security weaknesses without disrupting working systems.
+
+### Explicit implementation approach
+
+The user rejected repeating product redesigns, architecture resets and planning exercises already completed. The instruction is to **patch the existing CYW**, not rebuild or restart it. Preserve the current architecture, working features, production data and established workflows. Inspect the specific issue, make the smallest effective change, test it, and proceed in small verified batches. Avoid scope creep and do not remove working functionality merely to simplify the interface.
+
+### Guiding principle
+
+**Sophisticated capabilities, straightforward experiences. Preserve what works, simplify what overwhelms, and patch what causes friction.** The seven-point direction is a working guide for targeted improvements, not blanket authorization to remove systems or make production changes.
+
+### Status and boundary
+
+This exchange records an agreed product/operational direction only. No CYW code, database records, customer accounts, payment records, settings or deployments were changed or authorized by this discussion. This is a concise, non-sensitive summary, not a verbatim transcript.
