@@ -1771,3 +1771,34 @@ Multi-mailbox offers may still be presented as optional promotions or special of
 This clarification remains subject to the existing email entitlement rules: additional mailboxes are available only as an upgrade attached to the customer's active CYW website package; they follow that package's validity and end with it. The 5 GB per-mailbox cap remains unchanged. No standalone email entitlement or independent renewal is introduced.
 
 No CYW source, database, customer records, payment flow or production settings were changed or authorised. This is a concise operational record, not a verbatim transcript.
+
+
+---
+
+## Conversation: CYW — CYWMail package library and renewal-linked free entitlement
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Replacing the earlier mailbox-quantity-upgrade model with independent CYWMail packages and package-library activation.
+
+### User's clarified commercial direction
+
+The user replaced the previous model of email as a mailbox-quantity upgrade tied exclusively to a website package. CYWMail is to operate as a distinct add-on product with purchasable packages, following the general package-library pattern the user referenced from Spaceship.
+
+- CYWMail has four named package tiers, provisionally aligned with the four Claim & Own website package levels. The user also specified a **single-mailbox** offer. This is a standalone one-mailbox product, not a tier and should not be displayed as one.
+- There are no upgrades or tier-overrides. A customer purchasing a CYWMail package receives a separate entitlement added to their package library; it does not replace, modify or override any other free or paid package.
+- A separately purchased CYWMail package remains dormant in the customer's library until first connection. Its validity countdown begins when the customer first connects it, not when it is purchased.
+- CYWMail packages are to be purchasable monthly or annually. The annual price is calculated as ten monthly payments (two months' worth discounted): monthly price × 10.
+
+### Free CYWMail included with Claim & Own
+
+- At the start of a Claim & Own website package, the corresponding free CYWMail package is automatically added and connected to that project.
+- Its validity countdown starts at the same time as the website package, and its initial lifespan matches the website package's active period.
+- If the customer renews the Claim & Own project package for one or more additional years, the free CYWMail entitlement is extended by the same paid duration **from the moment the renewal payment is made**, even if the existing project period has not yet expired.
+- This continuing free CYWMail benefit is distinct from the domain benefit. The domain's first-year cost is covered from a portion of the website package fee; the user intends that domain subsidy to apply only to the first year, not to continue automatically with project renewals.
+
+### Still to define
+
+The four CYWMail tier names/specifications and mailbox quantities, monthly prices, annual prices in currency terms, exact validity and first-connection handling details, and any package-specific limits/features remain to be settled. Do not carry forward the earlier 2/5/10/20 mailbox mapping or 5 GB limit as final CYWMail package specifications without the user's confirmation.
+
+This clarification supersedes the earlier rule that email is available only with a website package, as well as the earlier model of additional mailbox quantities as upgrades attached to the active website package. The user has explicitly ruled out upgrades; independently purchased packages are separate library entitlements. No CYW source, database, customer records, payment flow or production settings were changed or authorised. This is a concise operational summary, not a verbatim transcript.
