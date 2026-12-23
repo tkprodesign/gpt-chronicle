@@ -1498,3 +1498,39 @@ Next closure action: inspect the affected admin code and its surrounding types, 
 ### PTC archive action
 
 The user invoked **PCT**, understood under the established Chronicle convention as **PTC** (the manual Chronicle catch-up trigger). This exchange and the exact CI outcome are recorded in the Week 52 archive. This is a concise operational record, not a verbatim transcript.
+
+
+---
+
+## Conversation: CYW — GitHub Actions verification trigger correction
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Correcting the CYW verification workflow so the existing checks run on every push to main.
+
+### Root cause
+
+The existing `.github/workflows/cyw-account-auth-verification.yml` workflow used a restrictive `push.paths` allowlist. The previous TypeScript fix changed `src/routes/_authenticated/admin.tsx`, which was not included in that allowlist, so GitHub did not start a verification run for that commit. The absence of a run was caused by workflow filtering, not by evidence that the TypeScript fix had failed.
+
+### Change made
+
+Updated the existing workflow only; no duplicate workflow was created.
+
+- Removed the restrictive file-path filters.
+- Configured the workflow to run on every push to `main`.
+- Added `workflow_dispatch` so a manual verification run can be started when needed.
+- Preserved the existing verification steps: frozen-lockfile dependency installation, account/signup/transactional-email tests, website build and `bunx tsc --noEmit`.
+- Kept read-only repository permissions.
+
+### GitHub result
+
+- Commit: `f10bfdae9ebe0b8340e5c3a17b9d25e421b2ae63`
+- Message: `Run CYW verification on every main push`
+- GitHub Actions run: `51270250428`
+- The new run was confirmed against the exact workflow commit and entered **queued** status at the time of this record. No test, build or TypeScript result is claimed yet.
+
+### Status and boundary
+
+The trigger correction is committed. Automatic verification is now configured for every push to `main`, with a manual dispatch option. The current run still needs to complete and its job results must be inspected before declaring verification green. No application source, database, customer data or production deployment was changed by this workflow correction.
+
+This is a concise operational record, not a verbatim transcript. PTC archive catch-up is recorded once; it does not imply that the queued verification has passed.
