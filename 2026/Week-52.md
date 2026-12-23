@@ -1449,3 +1449,52 @@ The user invoked **PCT** to archive this exchange. The package/service-model sep
 No CYW production records, source code, settings, customer data, payment workflows or live pages were changed in this discussion. Continue Phase 1.1 from the actual existing system, preserve the three service models and working functionality, and obtain approval before coordinated production updates.
 
 This is a concise operational summary, not a verbatim transcript. No credentials or private customer data are included.
+
+
+---
+
+## Conversation: CYW Priority 1 checkpoint recovery — automated verification result and PTC archive
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Confirming whether the immediate GitHub checkpoint recovery is concluded, inspecting the final CI result, and recording the exchange through PTC.
+
+### Checkpoint recovery already completed
+
+The targeted User Agreement reconciliation was committed to `tkprodesign/claim-custom-launch` on `main`:
+
+- Commit: `9330214076df2803db7614f19ba565cfddefbdbd`
+- Agreement version advanced from `2026-12-v6` to `2026-12-v7`.
+- The Agreement now consumes the shared `SERVICE_MODELS` definitions for Claim & Own, Claim & Subscribe and Claim & Grow.
+- The commercial policy remained intact; no unrelated file was changed in that targeted correction.
+- Lovable's reported latest commit SHA matched the GitHub commit exactly, confirming repository-to-Lovable synchronization.
+
+### Final automated verification
+
+GitHub Actions run **51268553142** (`CYW application verification`) completed with an overall **failure**.
+
+Successful steps:
+- Dependency installation.
+- Test account welcome and signup.
+- Website compilation.
+
+Failed step:
+- Static TypeScript checks (`bunx tsc --noEmit`).
+
+The workflow reported four TypeScript diagnostics, all in `src/routes/_authenticated/admin.tsx`:
+- Line 498, column 38: `selectedGroup` may be undefined (TS18048).
+- Line 504, column 53: an object access may be undefined (TS2532).
+- Line 516, column 37: `selectedGroup` may be undefined (TS18048).
+- Line 517, column 20: `selectedGroup` may be undefined (TS18048).
+
+These diagnostics were not yet investigated or fixed in this exchange. They are in the admin route, not in the targeted Agreement file, but their origin and relationship to prior code have not yet been established.
+
+### Accurate conclusion
+
+**The code correction, GitHub commit and Lovable synchronization are complete. The immediate checkpoint recovery is not fully closed because the automated verification gate is still failing on the four TypeScript diagnostics above.** Signup tests and compilation passed. Do not report the entire workflow as green.
+
+Next closure action: inspect the affected admin code and its surrounding types, make only a justified targeted correction if appropriate, rerun the checks, and verify the resulting GitHub/Lovable state. Preserve unrelated work.
+
+### PTC archive action
+
+The user invoked **PCT**, understood under the established Chronicle convention as **PTC** (the manual Chronicle catch-up trigger). This exchange and the exact CI outcome are recorded in the Week 52 archive. This is a concise operational record, not a verbatim transcript.
