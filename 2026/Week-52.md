@@ -1567,3 +1567,26 @@ This confirms the working process, not approval of every proposed commercial ter
 
 The user invoked **PCT**, interpreted under the Chronicle convention as **PTC**, to request this archive catch-up. This is a concise operational summary, not a verbatim transcript.
 
+---
+
+## Conversation: CYW — Mailbox entitlement commercial rule agreed
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Confirming mailbox counts, storage allowance, entitlement duration and paid add-ons.
+
+The user agreed to adopt the following commercial rule:
+
+- Starter includes 2 mailboxes.
+- Standard includes 5 mailboxes.
+- Business includes 10 mailboxes.
+- Corporate includes 20 mailboxes.
+- Each mailbox has a starting storage allowance of 5 GB.
+- Included mailboxes remain available for the duration of the customer's active email entitlement.
+- Additional mailboxes are paid add-ons and do not automatically upgrade the customer's package.
+- Mailbox renewal and additional-mailbox prices are separate commercial items and must be communicated before purchase.
+
+**Still open:** The actual renewal and additional-mailbox prices have not yet been decided. This agreement defines the commercial rule only; it does not authorise implementation or changes to the live CYW system. Continue settling the remaining commercial terms before preparing approved system changes.
+
+This is a concise, non-sensitive operational summary, not a verbatim transcript.
+
