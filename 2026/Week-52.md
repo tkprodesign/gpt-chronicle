@@ -1286,3 +1286,37 @@ The user objected when a Lovable agent run was used for inspection despite the r
 **Group A: implementation saved in GitHub; verification pending.** Do not describe it as fully tested or production-published. The next safe step is focused source/build/test verification without another Lovable run. Group B (platform clutter, workflow, payment reconciliation and security review) has not been started by this work.
 
 This is a concise operational summary, not a verbatim transcript. It records the actual commits and verification boundary without including credentials or private account data.
+
+---
+
+## Conversation: CYW — User clarifies Business Solutions tier discussion is still open
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Preserve the earlier Group A audit and correct the status of the Business Solutions tier proposal.
+
+### Earlier audit context supplied by the user
+
+The user brought forward an earlier read-only Group A audit of the CYW Lovable project and production Supabase package records. That audit identified the main public pages and supporting areas potentially affected, including Homepage, Sales, Pricing, Custom Build, How It Works, Website Details, Claim Website and User Agreement, plus selected dashboard/admin/developer surfaces.
+
+The audit highlighted existing inconsistencies: Business Solutions wording versus package records; business email appearing as package promises; monthly-care descriptions across pages; quote-only Custom Build being displayed from a zero stored price; and limited read-only Admin package information. Its recommended approach was targeted shared-component and page patches, protecting claims, payments, quotations, package records and working workflows. The audit was read-only and reported no changes.
+
+The user then clarified the core Business Solutions concept: CYW can build business-management functionality directly into a client's website, including invoicing/billing, sales/transactions, income/expenses, inventory/stock and financial reporting/insights. The intended product can combine a public-facing website with a secure private dashboard for the owner and authorised staff.
+
+### Important correction: tier proposal is not final
+
+A progressive tier mapping was discussed as an initial way to explore the concept:
+
+- Starter: standard website functionality.
+- Standard: basic enquiry/order/transaction capabilities where relevant.
+- Business: invoicing, sales and income/expense capabilities.
+- Corporate: broader business management, inventory and reporting.
+- Custom Build: tailored combinations and advanced workflows.
+
+**The user explicitly corrected the status of this mapping: it is not a final adjustment or final commercial decision.** They are still walking through and refining the concept. Do not treat the proposed tier allocation, module inclusions, package promises or implementation details as approved or settled. Do not rush to implement this mapping or repeat the earlier audit as though it authorises changes.
+
+### Working instruction
+
+Continue the discussion step by step with the user. Listen to the next clarification before drawing conclusions. Keep the existing CYW architecture and functionality protected; no redesign, code edits, database changes or production changes are authorised by this clarification. The user's instruction is to keep working through the concept together, not to finalise it prematurely.
+
+This is a concise correction and context record, not a verbatim transcript.
