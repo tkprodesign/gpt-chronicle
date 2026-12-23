@@ -1802,3 +1802,41 @@ The user replaced the previous model of email as a mailbox-quantity upgrade tied
 The four CYWMail tier names/specifications and mailbox quantities, monthly prices, annual prices in currency terms, exact validity and first-connection handling details, and any package-specific limits/features remain to be settled. Do not carry forward the earlier 2/5/10/20 mailbox mapping or 5 GB limit as final CYWMail package specifications without the user's confirmation.
 
 This clarification supersedes the earlier rule that email is available only with a website package, as well as the earlier model of additional mailbox quantities as upgrades attached to the active website package. The user has explicitly ruled out upgrades; independently purchased packages are separate library entitlements. No CYW source, database, customer records, payment flow or production settings were changed or authorised. This is a concise operational summary, not a verbatim transcript.
+
+---
+
+## Conversation: CYW — Smartweb handover confirmed and registrar selection proposed for domain registration
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Recording Smartweb's confirmed .com.ng handover process, clarifying CYWMail's hosting boundary, and proposing registrar selection in the CYW domain-registration form.
+
+### Smartweb .com.ng ownership handover — provider checks resolved
+
+The user received a reply from Smartweb Support confirming the outstanding operational details for an internal account-to-account domain ownership push:
+
+- Internal account-to-account push is supported.
+- The transfer is free.
+- The customer must first create their own Smartweb account.
+- Registrant details can be updated to the customer's details during the process.
+- The existing domain expiry date is preserved.
+- Existing DNS configuration is unaffected.
+
+This supersedes the earlier Week 52 entry stating that Smartweb's response was pending. The Smartweb-side requirements are now confirmed; CYW should still verify the actual handover for each domain before treating it as completed. The intended Claim & Own workflow remains: CYW initially registers the domain, asks the customer to create their own provider account, pushes the domain to that account, updates registrant details, and verifies the customer's ownership. No registrar passwords or verification codes should be shared. The .com route through Spaceship remains a separate provider workflow and is not confirmed by this Smartweb response.
+
+### CYWMail — clarify domain ownership versus hosting eligibility
+
+The user corrected wording that described external domains as simply allowed. The governing distinction is that Claim & Own customers ultimately own their domains under CYW's handover policy, but CYWMail is tied to websites hosted through CYW. A customer may connect a domain registered with another provider to a CYW-hosted website; CYW can provide DNS guidance and perform permitted connection/configuration steps. A domain connected to a website hosted elsewhere is not eligible for CYWMail. External domain ownership does not remove the CYW hosting requirement for CYWMail.
+
+### Proposed registrar selection in the domain-registration form
+
+The user proposed adding registrar selection to the existing customer domain-registration flow:
+
+- If the selected website package restricts registration to **.com.ng**, Smartweb should be automatically selected and locked as the registrar. The customer should see Smartweb branding/logo; Spaceship should not be displayed as an option.
+- For packages without that extension restriction, both Smartweb and Spaceship should be displayed, with an active customer-controlled toggle between the two registrars.
+- The selected registrar should be saved with the domain-registration form submission in the database.
+- The selected registrar should also be displayed live in the admin panel, consistent with the existing live application-data presentation there.
+
+This is a proposed feature addition, not an implementation approval or a claim that the existing schema has been inspected. Before making changes, inspect the current form, package extension rules, database schema/migrations, submission handling and admin display so the change fits the existing architecture. No source code, database, customer records, payment flow or production settings were changed or authorised in this discussion.
+
+The user invoked **PCT**, interpreted under the Chronicle convention as **PTC**, to request this archive catch-up. This is a concise operational summary, not a verbatim transcript.
