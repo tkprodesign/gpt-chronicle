@@ -1840,3 +1840,29 @@ The user proposed adding registrar selection to the existing customer domain-reg
 This is a proposed feature addition, not an implementation approval or a claim that the existing schema has been inspected. Before making changes, inspect the current form, package extension rules, database schema/migrations, submission handling and admin display so the change fits the existing architecture. No source code, database, customer records, payment flow or production settings were changed or authorised in this discussion.
 
 The user invoked **PCT**, interpreted under the Chronicle convention as **PTC**, to request this archive catch-up. This is a concise operational summary, not a verbatim transcript.
+
+
+---
+
+## Conversation: CYW — Smartweb .com.ng handover dependency closed
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Closing the previously pending Smartweb verification item in the Claim & Own domain handover policy.
+
+The user returned to the domain-handover item that had deliberately remained pending while awaiting Smartweb Support. The user confirmed that Smartweb answered **yes to all outstanding questions**. Together with the explicit confirmation that the transfer is free, the Smartweb .com.ng internal account-to-account handover requirements are now resolved:
+
+- Smartweb supports an internal account-to-account domain push.
+- The push is free.
+- The customer must create their own Smartweb account first.
+- Registrant details can be updated to the customer's details during the process.
+- The existing expiry date is preserved.
+- Existing DNS configuration is unaffected.
+
+**Status correction:** The earlier Week 52 statement that the Smartweb response was pending is superseded. The Smartweb-specific verification dependency is closed, and the .com.ng handover route may now be incorporated into the Claim & Own domain handover policy. For each customer domain, CYW must still complete and verify the actual transfer before marking that individual handover complete.
+
+The agreed operational direction remains: CYW initially registers the domain through its Smartweb account, asks the customer to create their own account, pushes the domain to that account, updates the registrant details, and verifies the customer's control. No passwords or verification codes are to be shared.
+
+**Still separate:** The .com route through Spaceship has not been verified and remains open. The registrar-selection form/database/admin-display feature discussed separately remains a proposed product change requiring inspection of the existing implementation before any code or schema changes. This policy clarification does not itself authorise implementation.
+
+No CYW source code, database, customer records, payment flow or production settings were changed in this exchange. This is a concise, non-sensitive operational summary.
