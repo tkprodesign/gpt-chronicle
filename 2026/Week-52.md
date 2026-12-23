@@ -1552,3 +1552,18 @@ All steps passed:
 This confirms the TypeScript fixes and the configured verification workflow passed on commit `f10bfdae`. The workflow is configured for every push to `main`. Run details: https://github.com/tkprodesign/claim-custom-launch/actions/runs/51270250428
 
 No production deployment or database change was performed by this verification run.
+
+---
+
+## Conversation: CYW — Priority 2 commercial definitions — policy-first working process
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Confirming the policy-first approach for completing CYW commercial definitions.
+
+The user accepted the recommended process: use one **CYW Commercial Entitlements Policy** as the single source of truth for package benefits, service-model benefits and related commercial terms. Work through unresolved definitions step by step, then apply only the terms the user explicitly approves to the existing CYW system.
+
+This confirms the working process, not approval of every proposed commercial term or tier allocation. No source-code, database, customer-data, payment, publication or production changes were authorised or made in this exchange.
+
+The user invoked **PCT**, interpreted under the Chronicle convention as **PTC**, to request this archive catch-up. This is a concise operational summary, not a verbatim transcript.
+
