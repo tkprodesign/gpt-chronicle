@@ -1615,3 +1615,21 @@ The user clarified and confirmed the following rules, which **supersede the earl
 The user explicitly confirmed that this corrected interpretation is the governing commercial rule. Actual pricing and the precise quantity-upgrade structure remain to be settled. No CYW source, database, customer records, payment flow or production settings were changed or authorised in this discussion.
 
 This entry corrects the earlier mailbox-entitlement summary in this file; the earlier reference to separately priced mailbox renewal must not be treated as current policy. This is a concise, non-sensitive operational record, not a verbatim transcript.
+
+---
+
+## Conversation: CYW — Claim & Own renewal clarification and service-model distinction
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Confirming whether Claim & Own customers can continue beyond the initial year and distinguishing annual renewals from monthly service models.
+
+The user asked whether Claim & Own provides a way for customers to extend beyond one year. The assistant clarified that the current CYW commercial wording provides an initial covered hosting period followed by paid annual hosting renewal, so customers are not limited to the first year. The exact hosting renewal price and full renewal terms remain undecided.
+
+The assistant also distinguished the domain from hosting: the domain has its own annual renewal after the first covered year, and the two renewal costs should be treated separately. No renewal prices or final terms were established in this exchange.
+
+In the preceding clarification, Claim & Subscribe and Claim & Grow were identified as the ongoing monthly service models, with hosting included while the subscription remains active. Claim & Own is the one-time ownership package route; any instalment schedule for its package price does not make it a monthly subscription.
+
+**Open commercial item:** The user previously identified an oversight concerning customer-supplied domains versus domains registered by CYW and said they have a solution, but had not yet shared it. Do not infer or finalise that solution. The repository currently does not define a different package price or discount for customers who bring their own domain.
+
+No CYW source, database, customer records, payment flow, settings or production pages were changed or authorised in this discussion. This is a concise operational summary, not a verbatim transcript.
