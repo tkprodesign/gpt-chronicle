@@ -819,3 +819,47 @@ The assistant recommended **C# + .NET 8 + WinForms with native Windows API integ
 ### Archive handling
 
 This is a concise, non-sensitive operational summary, not a verbatim transcript. It records the completed Part 4 and Part 5 findings once. Manual PTC catch-up does not establish automatic RDK capture or response-delivery gating.
+
+
+---
+
+## Conversation: CYW Mail — GratisVPS selected as the current free-hosting candidate
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Replacing the earlier Oracle-first direction with a strictly $0 hosting search and selecting GratisVPS as the current candidate.
+
+### User's requirements and decision
+
+The user reiterated that hosting must remain completely free: no monthly subscription, paid trial, or mandatory bank-card details. After comparing Oracle and other VPS options, the user selected **GratisVPS** as the current candidate for the Greensphere CYW Mail pilot.
+
+This is a provider selection for further validation, not confirmation that GratisVPS is suitable for production or that an account/server has been created. The earlier Oracle Always Free + Stalwart selection is superseded as the current hosting direction. Stalwart remains the intended mail-server software; the pilot domain remains `greensphere.com.ng`.
+
+### Capacity, expiry and portability discussion
+
+- A 512 MB VPS may be inadequate for a 100-mailbox production service; mailbox count alone does not determine RAM needs. Storage depends on the per-mailbox quota and actual message volume.
+- GratisVPS was discussed as advertising a free one-year VPS tier with 2 vCPU, 2 GB RAM and 40 GB NVMe, while its free tier has a shared IPv4 address and stated restrictions on bulk email. The post-year paid continuation price and exact expiry/deletion terms require verification against the provider's current official terms before registration.
+- The user wants to be able to take a complete backup before the free period ends and migrate to another provider without clients noticing any mailbox-content loss.
+- The intended portability requirement includes messages, attachments, folders, read/unread state and flags, accounts, quotas, domain/server configuration and required keys. Migration should combine verified Stalwart backups with mailbox synchronisation, DNS/MX cutover and a final delta sync.
+- The user asked whether card details are mandatory. GratisVPS advertises registration without a card, but the exact signup and verification flow has not yet been tested.
+
+### Critical validation before registration or production use
+
+GratisVPS's shared-IP arrangement and mail/bulk-email restrictions may make it unsuitable for operating a real independent email-hosting service. Before creating an account or deploying anything, verify in the provider's current terms and support response:
+1. Whether hosting a full mail server for third-party customer domains and mailboxes is explicitly permitted.
+2. Whether inbound and outbound TCP port 25 are available.
+3. Whether a dedicated public IPv4 address can be assigned.
+4. Whether reverse DNS/PTR can be configured.
+5. Whether the advertised one-year free plan is renewable, what happens at expiry, and whether data is deleted immediately.
+6. Whether backups can be exported independently and stored elsewhere.
+
+Do not treat a shared-IP VPS or a general prohibition on bulk email as approval for multi-customer mail hosting. If the provider does not explicitly permit the intended use and provide the necessary network controls, do not put client mailboxes there.
+
+### Status and safety boundary
+
+- Current candidate: GratisVPS; target cost: **$0**; card-free registration is preferred.
+- Mail software: Stalwart; pilot domain: `greensphere.com.ng`.
+- No GratisVPS account, VPS, Stalwart installation, DNS record, mailbox or production data has been created or changed.
+- No final production-hosting approval has been established. Provider policy, SMTP reachability, IP/PTR capability, capacity and expiry/backup terms remain unverified.
+- The user wants portability designed in from the beginning: provider infrastructure must be replaceable, while client mailbox data remains intact.
+- This is a concise, non-sensitive project summary. No credentials or private account details are included. Manual PTC logging does not imply automatic RDK capture or response-delivery gating is deployed.
