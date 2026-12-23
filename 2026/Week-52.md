@@ -704,3 +704,40 @@ The Basic Display Adapter result is a finding to investigate during the hardware
 ### Archive handling
 
 This is a concise, non-sensitive operational summary, not a verbatim transcript. No credentials or private account data are included. PTC/PCT was invoked as the manual Chronicle catch-up trigger; this entry is appended after checking the current Week 52 archive for duplication.
+
+---
+
+## Conversation: Oz — TK PRO DESIGN CUSTOM TASKBAR environment audit, Part 2
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Completing the second read-only audit section: Oz hardware capacity for the independent TK PRO DESIGN CUSTOM TASKBAR.
+
+### Execution
+
+- Confirmed **Oz** online through the ALT DC account; Desktop Commander **0.3.9**.
+- Checked that there were no active managed terminal sessions before running the inventory.
+- Used short, read-only CMD/WMIC queries rather than PowerShell. Both queries completed successfully.
+- No files, settings, drivers, applications, processes or taskbar configuration were changed.
+
+### Verified hardware findings
+
+- **CPU:** Intel Celeron N3060 @ 1.60 GHz; 2 cores / 2 logical processors.
+- **RAM:** 4 GB Samsung memory module, part number M471B5273DH0-CK0, rated at 1600 MHz.
+- **Available physical memory at the time of the check:** 853,316 KB (approximately 0.81 GiB); total visible memory reported as 4,039,024 KB.
+- **Storage:** WDC WD3200BEVT-22ZCT0, 320,070,320,640 bytes (approximately 320 GB), fixed hard disk, IDE interface.
+- **C: volume:** 320,071,782,400 bytes total; 99,593,056,256 bytes free (approximately 99.6 GB).
+- **Display device:** Windows reports Microsoft Basic Display Adapter. Its PnP hardware ID is `PCI\\VEN_8086&DEV_22B1&SUBSYS_81F1103C&REV_35`, indicating an Intel graphics device; the vendor driver/model is not confirmed. WMIC reports adapter RAM as 0, which is not a reliable measurement of shared/integrated graphics memory.
+
+### Engineering implications
+
+Oz is a constrained target: a dual-core Celeron, 4 GB RAM and a mechanical HDD. The custom taskbar should be a lightweight native Windows application, with minimal background work, low memory use, restrained animation and no unnecessary browser runtime. The native Windows taskbar must remain operational during development and testing.
+
+### Outcome and remaining work
+
+**Part 2 — Hardware capacity: complete.** The CPU, RAM module, current available memory, HDD and C: free space were verified directly. The exact Intel graphics model and a working Intel display driver remain unverified. Proceed to **Part 3 — Existing Taskbar and Windows Explorer** only as a separate read-only audit.
+
+### Archive handling
+
+This is a concise, non-sensitive operational summary, not a verbatim transcript. No credentials or private account data are included. This PTC update records the Part 2 findings once; it does not imply automatic RDK capture or response-delivery gating is deployed.
+
