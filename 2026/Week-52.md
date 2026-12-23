@@ -1320,3 +1320,66 @@ A progressive tier mapping was discussed as an initial way to explore the concep
 Continue the discussion step by step with the user. Listen to the next clarification before drawing conclusions. Keep the existing CYW architecture and functionality protected; no redesign, code edits, database changes or production changes are authorised by this clarification. The user's instruction is to keep working through the concept together, not to finalise it prematurely.
 
 This is a concise correction and context record, not a verbatim transcript.
+
+---
+
+## Conversation: CYW — Phase 1 foundation audit begins; first production findings recorded
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Beginning the agreed Phase 1 foundation audit against the existing published CYW production project, using read-only inspection.
+
+### Starting point and audit boundary
+
+The user confirmed that the existing CYW production project is published, its latest recorded source revision for this audit is `8c07e9bb`, and its Supabase database is enabled. The project was ready for inspection. The user explicitly stated that no changes had been made.
+
+The audit is intended to verify the actual package definitions, homepage components, Convert My Profile journey and Custom Build handoff against that existing revision. This is an evidence-gathering step, not another planning exercise. No source, database, customer records, package settings, payment processes or live pages were changed during the reported inspection.
+
+### First source and production-data findings
+
+**Homepage:** The existing homepage has 11 content sections and does not yet match the approved 13-section sequence. It contains a manifesto section, website-matching tool and existing journey section, alongside profile conversion and package cards. Business Solutions is not currently a dedicated homepage section. Existing useful elements should be retained and reorganised/refined rather than discarded. The repository also contains an earlier Custom Build handoff implementation plan, but the inspected revision does not contain the actual handoff code; implementation status must not be inferred from the plan alone.
+
+**Production packages table:**
+
+| Package | Current price | Scope |
+| --- | ---: | --- |
+| Starter | ₦50,000 | 1 page |
+| Standard | ₦70,000 | 3–4 pages |
+| Business | ₦100,000 | 5–6 pages |
+| Corporate | ₦150,000 | 7+ pages |
+| Custom Build | Quotation | Custom scope |
+
+The four standard packages are active. The former standalone Claim & Own package is inactive; Claim & Own is correctly represented in the shared pricing component as the standard ownership journey, not a separate package tier.
+
+### Confirmed issues requiring reconciliation
+
+- Business email is still listed in three package records, conflicting with the working decision to make email optional.
+- Custom Build has a zero-value database sentinel. It must never be displayed as a customer-facing price.
+- Website Details currently displays **“Starting from ₦0”** for Custom Build; this is a confirmed defect for a later approved patch.
+- The Custom Build claim-wizard handoff exists as a repository plan, but the handoff code is absent from the inspected revision.
+- The Business Solutions demonstration uses browser-local sample data; it is not an operational business-management system.
+
+### Convert My Profile findings
+
+The existing journey is more developed than a basic upload form. It already includes authentication before starting, business-information collection and document upload, previous submission history, duplicate-document detection using a file fingerprint, suggested website structure, design selection and project creation.
+
+It still needs the guided intermediate-level experience described in the working scope. The production database currently reports zero profile-conversion records. This is only an observation about that table and does not prove that the feature has never been used elsewhere.
+
+### Business Solutions findings
+
+The five proposed capabilities already appear on the Sales page: invoicing and billing; sales and transaction records; income and expense records; inventory management; and business reporting. The demonstration correctly identifies itself as sample-only and states that it does not save records or connect to a customer's business data. Preserve that distinction; do not present the demonstration as a functioning client system.
+
+### Immediate Phase 1 work remaining
+
+1. Reconcile actual package features and entitlements.
+2. Resolve the email-inclusion versus optional-service conflict.
+3. Define precisely what Claim & Subscribe and Claim & Grow promise.
+4. Finalise the progressive Business Solutions capability matrix.
+5. Complete the customer-journey and Custom Build handoff requirements.
+6. Consolidate the foundation for Phase 2.
+
+### Status and safeguards
+
+**Phase 1 is underway; these are first audit results, not a completed foundation audit.** The homepage sequence and other previously agreed scope remain the working direction. No production changes were made. Continue from the actual system and verified evidence; do not turn audit findings into implementation without the appropriate approval. Preserve customer data, payment and claim workflows, existing useful features and the patch-only approach.
+
+This is a concise, non-sensitive operational summary, not a verbatim transcript. No credentials or private customer data are recorded.
