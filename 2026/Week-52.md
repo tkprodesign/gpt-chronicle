@@ -1674,3 +1674,17 @@ If hosting is not renewed, CYW's hosting service is not extended. The exact susp
 This explanation describes the current wording and identifies gaps; it does not finalise the open terms or authorise implementation. The user's previously mentioned solution concerning customer-supplied domains versus CYW-registered domains remains undisclosed and must not be inferred. No CYW source, database, customer records, payment flow, settings or production pages were changed.
 
 This is a concise operational summary, not a verbatim transcript.
+
+---
+
+## Conversation: CYW — Domain registration capability discussion deferred
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Clarifying whether CYW should eventually provide domain registration services directly or through a registrar partner.
+
+The discussion distinguished a **registrant** (the person or organisation holding the domain registration) from a **registrar** (the accredited provider authorised to register and manage domain names). The assistant outlined possible future routes for CYW, including operating as a reseller through an accredited registrar or pursuing direct accreditation where applicable.
+
+The user explicitly deferred this subject for later. No registrar/reseller route, pricing model, customer-domain policy or implementation decision was made. Do not continue this work or treat any suggested route as approved unless the user reopens the topic.
+
+The user invoked **PCT**, interpreted under the Chronicle convention as **PTC**, to request this archive catch-up. This is a concise operational summary, not a verbatim transcript. No CYW code, database, customer records, payment flow or production settings were changed.
