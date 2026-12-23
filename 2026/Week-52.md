@@ -1232,3 +1232,57 @@ The concise guiding principle used with the grouped list is: **“Sophisticated 
 ### Status and boundary
 
 This is the user's confirmed working direction, not a request to start implementation in this exchange. Preserve the wording and grouping as the current reference. Continue following the user's sequence and wait for the next instruction; do not independently restart planning, redesign CYW or make production changes.
+
+---
+
+## Conversation: CYW — Group A source implementation saved; verification pending
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Recording the targeted GitHub implementation of the agreed Group A business-model and customer-experience changes.
+
+### Work completed in the existing repository
+
+The user asked to complete **Group A (items 1–5)** without restarting the CYW project or redesigning its architecture. The existing GitHub repository `tkprodesign/claim-custom-launch` was used as the source of truth because it is synced with Lovable.
+
+The existing implementation was reviewed and the following changes were saved:
+
+- Positioned Business Solutions from the Business tier through Corporate, with specialised requirements directed to Custom Build. The existing Business Solutions service and page content were preserved.
+- Kept Custom Build as the specialised, quotation-based service; no invented starting price was introduced.
+- Clarified Claim & Own as the standard one-time customer journey across Starter, Standard, Business and Corporate. Claim & Subscribe and Claim & Grow remain distinct ongoing service models.
+- Aligned package descriptions with the agreed hosting, SEO and email terms.
+- Kept monthly maintenance/care optional and separate from hosting and package purchase.
+- Added the agreed business-email mailbox counts: Starter 2, Standard 5, Business 10 and Corporate 20. These are mailbox counts, not storage allowances.
+- Clarified hosting: Claim & Own includes 12 months initially, followed by paid renewal; Claim & Subscribe and Claim & Grow include hosting while the respective arrangement remains active.
+- Clarified SEO progression: no dedicated SEO package for Starter; foundational essentials for Standard; basic setup for Business; broader setup for Corporate.
+- Corrected package-feature normalisation so legacy hosting/email/SEO/priority-production lines do not create duplicate or contradictory feature descriptions.
+- Added the normalised package deliverables to the existing Claim selection screen.
+
+### GitHub commits
+
+The earlier source checkpoint was `9e7e50363c4b0d6e461c6230d4d91024dbdec7bc`. Three additional targeted commits were then saved to `main`:
+
+1. `c8f4f0a5e0d50a715a985bae44ec22d711f62c02` — commercial feature normalisation.
+2. `b13ecc755378273f983a83d0de9ae4e94fc0f6fb` — regression test added for duplicate/legacy feature removal.
+3. `c92a5183331d292407560bb884559cb348c4d0e2` — package deliverables displayed in the Claim selection journey.
+
+The latest verified `main` head is `c92a5183331d292407560bb884559cb348c4d0e2`. GitHub comparison confirmed three commits ahead of the earlier checkpoint, zero behind, with exactly three additional files changed.
+
+### Verification limits and unresolved commercial details
+
+- A regression test was added but has **not yet been executed**.
+- No successful typecheck, test run or production build is claimed. No corresponding CI run was available for the latest commit.
+- The source implementation is saved, but full verification remains pending.
+- Commercial details still requiring confirmation include hosting renewal price, mailbox storage and renewal/extra-mailbox pricing, monthly maintenance scope and price, and confirmation of the public monthly rates for Subscribe and Grow.
+- Business Solutions module entitlements and delivery limits must be confirmed before any module is represented as automatically included in a package.
+- No database changes, production deployment or publication were performed.
+
+### Process correction
+
+The user objected when a Lovable agent run was used for inspection despite the repository already being synced, consuming credits without completing verification. The assistant acknowledged the mistake. For future CYW work, inspect and work from GitHub first; use Lovable only when there is a specific reason. Do not spend Lovable credits merely to inspect or audit source.
+
+### Current status
+
+**Group A: implementation saved in GitHub; verification pending.** Do not describe it as fully tested or production-published. The next safe step is focused source/build/test verification without another Lovable run. Group B (platform clutter, workflow, payment reconciliation and security review) has not been started by this work.
+
+This is a concise operational summary, not a verbatim transcript. It records the actual commits and verification boundary without including credentials or private account data.
