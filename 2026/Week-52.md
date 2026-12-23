@@ -863,3 +863,99 @@ Do not treat a shared-IP VPS or a general prohibition on bulk email as approval 
 - No final production-hosting approval has been established. Provider policy, SMTP reachability, IP/PTR capability, capacity and expiry/backup terms remain unverified.
 - The user wants portability designed in from the beginning: provider infrastructure must be replaceable, while client mailbox data remains intact.
 - This is a concise, non-sensitive project summary. No credentials or private account details are included. Manual PTC logging does not imply automatic RDK capture or response-delivery gating is deployed.
+
+
+---
+
+## Conversation: Claim Your Website (CYW) — full product, operational and technical audit
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** User requested a full audit of CYW to identify unnecessary complexity and simplify the product before making changes.
+
+### Agreed product definition
+
+The audit's recommended core positioning is:
+
+**Claim Your Website helps businesses get professional websites without starting from scratch. Customers choose an existing website concept or request a custom build; CYW personalizes, develops, tests and launches the website.**
+
+CYW should be presented primarily as a managed website-development service supported by a website catalogue and customer portal, not as a fully automated website builder or a general business-management SaaS product.
+
+The simplified primary customer journey is:
+1. Browse a website concept or request a custom build.
+2. Choose a package and submit essential business details.
+3. Agree on payment and complete checkout.
+4. Work with CYW through customization and review.
+5. Approve and launch the website.
+
+### Main simplification findings
+
+- The **Business Solutions** interactive sample covers invoicing, sales, expenses, stock and reporting, but it uses local browser state rather than live business records. It risks positioning CYW as an accounting/inventory platform. Recommendation: move it out of the primary sales journey and present it as an example of bespoke systems available through Custom Build.
+- **Claim & Subscribe** and **Claim & Grow** are presented as monthly packages, but online subscription checkout is unavailable and the service scope is not sufficiently defined. Retain optional website care only after clarifying deliverables, boundaries and renewal terms.
+- Pricing advertises 2, 5 or 10 business email addresses, while the user agreement says scope, duration and renewal costs must be confirmed separately. The inspected customer-mailbox implementation provisions CYW-domain addresses; the audit did not establish that it fulfils the advertised customer-domain email promise. Reconcile the offer before continuing to advertise those quantities.
+- The profile-conversion route is an assisted intake/review service, not automatic document conversion. Uploaded files are stored for team review; the current analysis engine uses entered form details and does not extract document contents. Simplify the public explanation and avoid implying automated document parsing.
+- Homepage and Sales page have overlapping content. Keep the Sales page as a focused campaign landing page and reduce duplication.
+- The catalogue exposes many filters (category, industry, style, features, availability, price and sorting). Reduce the initial visible filter set.
+- Remove the duplicate FAQ navigation item (it points to the FAQ section on How It Works); move Blog to secondary/footer navigation if it is not actively maintained.
+- Keep the customer dashboard's Projects, Payments, Quote Requests, Mailbox, Account and Support areas. Keep CYW Mail as a separate service boundary rather than deleting its functionality.
+- Keep the core admin operations, but reduce the prominence of infrequently used workspaces and hide disabled archive controls until hosted-login enforcement is complete.
+- The main customer-facing proposition should focus on website selection, customization and launch. Custom development and profile-based intake remain secondary routes.
+
+### Production data and operational findings
+
+Read-only snapshot of the connected CYW production database:
+- 4 registered auth accounts.
+- 14 claims.
+- 11 projects, all at 'claim_submitted'.
+- 22 saved claim drafts.
+- 4 custom quotation requests.
+- 0 profile conversions.
+- No recorded project domains, deployments, assets or revision requests.
+- 11 payment records were pending and 11 invoices were overdue at the time of the audit.
+- All 11 invoices had generated PDF paths and PDF-generation timestamps; the PDF jobs/retry records showed successful completion. Only one invoice email-delivery job was recorded as sent. Full email delivery was not verified.
+- 10 Paystack payment attempts remained 'initiated' from November 19–20, 2026; one older attempt was marked abandoned. The launch campaign had 10 reservations and reported 90 places remaining, with no successful first payments in the queried records.
+- The application checks old attempts against Paystack during a subsequent checkout, but the audit did not find a scheduled reconciliation process for all stale attempts.
+
+These records may include test activity. Their status and ownership must be reconciled against Paystack and operational records before changing, releasing, cancelling or deleting anything. Do not assume they are genuine customer orders or test data based only on age/status.
+
+### Public site and analytics findings
+
+- The live sitemap contained 46 URLs; the catalogue listed 34 website concepts across nine categories.
+- /home-demo-1 returned 404 despite appearing in analytics with five pageviews; correct the old link or add an appropriate redirect.
+- The Sales page is separate from the homepage and can serve campaign traffic.
+- Contact currently exposes email addresses but no visible phone/WhatsApp channel.
+- Last-30-day analytics snapshot: 118 visitors, 159 pageviews, 72% bounce rate and 19-second average session duration. Traffic was recorded as direct; internal dashboard/admin activity may be included, so this is not a clean customer-acquisition/conversion baseline.
+- Visitor split was 61 mobile and 57 desktop. Interactive cross-device acceptance testing was not completed.
+
+### Technical and security findings
+
+- 38 public database tables had Row Level Security enabled.
+- All three inspected storage buckets were private.
+- 15 active Edge Functions were listed.
+- Inspected customer-data policies generally restricted records to their owner, with appropriate admin/production access where configured. This was a focused inspection, not a penetration test.
+- Supabase leaked-password protection was disabled.
+- Archive functionality was disabled pending hosted-login enforcement; no archived users were found.
+- Supabase advisors reported 93 RLS initialization-plan warnings, seven unindexed foreign keys and two overlapping-policy warnings. Ten indexes were flagged as unused; do not remove them without query/workload review.
+- The is_user_archived security-definer function accepts an arbitrary user ID and returns archive status; review its access boundary.
+- One deployed Zoho test endpoint was admin-protected but not tracked in the repository; bring it under source control or retire it after testing.
+- Developer invoice-preview functions were present in production and restricted by an approved developer-email allowlist.
+- No automated GitHub Actions workflow/status checks were attached to the latest inspected commit; package scripts did not expose a test or type-check command.
+
+### Recommended work order
+
+1. Reconcile stale Paystack attempts, campaign reservations, pending payments and overdue invoices before altering any customer/financial records.
+2. Correct business-email and monthly-care package promises.
+3. Move Business Solutions out of the main sales journey.
+4. Simplify homepage, navigation, catalogue filters and duplicated Sales content.
+5. Simplify profile conversion messaging and the claim intake experience.
+6. Hide or complete disabled archive functionality.
+7. Address password security, RLS/index performance and automated test coverage.
+8. Perform full interactive desktop/mobile QA before deployment.
+
+### Outcome, decision boundary and status
+
+The audit recommends **simplifying the existing product, not rebuilding CYW**. Retain the website catalogue, packages, claims, project tracking, Paystack, invoices and admin operations. Move secondary or unfinished concepts away from the main customer journey.
+
+The audit was read-only. No code, database records, payment attempts, settings, customer accounts or deployments were changed. No removal or production implementation was authorized by the audit request. The next step is a page-by-page **Keep / Simplify / Merge / Remove** blueprint, followed by review before any production changes.
+
+This is a concise, non-sensitive work summary, not a verbatim transcript. Do not treat the audit recommendations as approved implementation instructions.
