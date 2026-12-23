@@ -1726,3 +1726,32 @@ The reason is central to the **Claim & Own** promise: the customer should ultima
 - No registrar partnership, direct registrar accreditation, source-code, database, customer-record, payment or production changes were authorised or made.
 
 This entry records the current direction and unresolved provider checks; it does not claim that either provider's full handover workflow has been tested end-to-end. The user invoked **PCT**, interpreted under the Chronicle convention as **PTC**, for this archive catch-up. This is a concise, non-sensitive operational summary, not a verbatim transcript.
+
+---
+
+## Conversation: CYW — Domain handover policy paused; mailbox quantity upgrade pricing next
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Keeping the Claim & Own domain-transfer policy pending while awaiting Smartweb support, and moving to the next commercial-policy item.
+
+### User instruction and current status
+
+The user instructed that the domain-transfer setup policy remain **pending** until Smartweb responds to the question about free internal account-to-account ownership transfers for `.com.ng` domains. Do not finalise, implement or treat the Smartweb handover route as confirmed before receiving and reviewing that response. The previously discussed Claim & Own handover direction remains recorded as a proposal, not a completed policy.
+
+The user also asked to move on to the next item rather than continue discussing domain transfers. The next commercial-policy item identified is **pricing for additional mailbox quantities**.
+
+### Existing email rules retained
+
+- Email is available only with an active CYW website package.
+- Included mailbox quantities remain Starter 2, Standard 5, Business 10 and Corporate 20.
+- Each mailbox has a strict 5 GB cap; storage upgrades are not permitted.
+- The only permitted email-related upgrade is an increase in mailbox quantity.
+- Additional mailbox quantity is attached to the active website package, follows its validity and ends when that package ends.
+- There is no standalone email product, independent email renewal or separate upgrade validity period.
+
+### Next discussion
+
+Define the pricing basis for additional mailbox quantities. No amount, pricing formula or upgrade increment has yet been approved. This remains policy discussion only; no CYW code, database, customer records, payment flow or production settings were changed or authorised.
+
+This is a concise operational summary, not a verbatim transcript. The user invoked **PCT**, interpreted under the Chronicle convention as **PTC**, for this archive catch-up.
