@@ -1383,3 +1383,69 @@ The five proposed capabilities already appear on the Sales page: invoicing and b
 **Phase 1 is underway; these are first audit results, not a completed foundation audit.** The homepage sequence and other previously agreed scope remain the working direction. No production changes were made. Continue from the actual system and verified evidence; do not turn audit findings into implementation without the appropriate approval. Preserve customer data, payment and claim workflows, existing useful features and the patch-only approach.
 
 This is a concise, non-sensitive operational summary, not a verbatim transcript. No credentials or private customer data are recorded.
+
+---
+
+## Conversation: CYW — Phase 1.1 package entitlements and service-model reconciliation
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Reconciling package-level benefits with the three customer service models, and simplifying the commercial rules before any production changes.
+
+### Audit baseline
+
+The user supplied the read-only Phase 1.1 audit comparing active production package records with the pricing component, claim journey, delivery policy, migration records and User Agreement. The four active package prices and most core features were consistent:
+
+- Starter: ₦50,000; 1 page; .com.ng; 1 revision; 3-working-day target; ₦25,000 + ₦25,000.
+- Standard: ₦70,000; 3–4 pages; .com.ng; 2 revisions; 5-working-day target; ₦30,000 + ₦20,000 + ₦20,000.
+- Business: ₦100,000; 5–6 pages; .com; 2 revisions; ₦40,000 + ₦30,000 + ₦30,000.
+- Corporate: ₦150,000; 7+ pages; .com; 3 revisions; ₦50,000 + ₦50,000 + ₦50,000.
+- Custom Build remains quotation-based.
+
+All four installment schedules add to their respective package prices. The audit identified unresolved or contradictory wording around business email, hosting, SEO and Corporate priority production. Custom Build's zero-value database sentinel must not be exposed as a customer-facing price. No production records or code were changed.
+
+### User's commercial input and clarifications
+
+**Business email allocation:** The user rejected making email wholly optional as the default package position and asked for progressive mailbox limits, starting with two for Starter. The assistant recommended the following tier progression, which the user has not separately disputed:
+
+| Package | Mailbox accounts |
+| --- | ---: |
+| Starter | 2 |
+| Standard | 5 |
+| Business | 10 |
+| Corporate | 20 |
+
+These are mailbox/account counts, not storage per mailbox. Storage allowance, renewal pricing and treatment of extra mailboxes remain to be defined.
+
+**Hosting:** The user challenged the interpretation that hosting is optional, explaining that Claim & Own is the default one-time build-and-claim route and that two other service models exist. The discussion clarified the distinction:
+
+- **Claim & Own:** hosting included for a defined initial period (the existing working direction is 12 months), with paid renewal thereafter.
+- **Claim & Subscribe:** hosting included while the subscription remains active.
+- **Claim & Grow:** hosting included while the subscription remains active.
+
+The User Agreement's references to optional hosting should therefore not be removed indiscriminately. The actual issue is to explain the different hosting arrangements across the three models and distinguish hosting from optional maintenance, additional support and ongoing care. The package database not explicitly recording hosting does not, by itself, prove hosting is excluded from the customer journey.
+
+**SEO:** The user explicitly agreed with the proposed progression:
+- Starter: no dedicated SEO package.
+- Standard: foundational SEO essentials.
+- Business: basic SEO setup.
+- Corporate: broader SEO setup.
+
+The exact deliverables at each level still need definition. Corporate priority production also needs a concrete operational meaning before it is advertised; no specific faster delivery promise has been approved.
+
+### Simplifying the commercial structure
+
+To reduce confusion, the assistant recommended separating two concepts that had been mixed together:
+
+1. **Packages define what CYW builds:** website scope, page range, features, mailbox allocation, domain, SEO level, revisions and initial hosting entitlement.
+2. **Service models define how the customer pays and receives ongoing services:** Claim & Own, Claim & Subscribe and Claim & Grow, including how hosting continues under each model.
+
+The proposed unified source of truth is a **CYW Commercial Entitlements Policy** covering package benefits, service-model benefits, hosting duration/renewal, mailbox limits/storage/renewal, optional maintenance and support, SEO deliverables, payment stages, delivery expectations and separately quoted work. The recommendation is to align the existing database, pricing components, checkout, User Agreement, homepage and customer dashboard to this policy after it is finalised.
+
+### Status, approval boundary and next work
+
+The user invoked **PCT** to archive this exchange. The package/service-model separation and consolidated policy are the assistant's recommended solution; this exchange does not record an explicit final approval to implement or publish a policy. The exact email storage and renewal terms, SEO deliverables, hosting renewal details and priority-production definition remain open for reconciliation.
+
+No CYW production records, source code, settings, customer data, payment workflows or live pages were changed in this discussion. Continue Phase 1.1 from the actual existing system, preserve the three service models and working functionality, and obtain approval before coordinated production updates.
+
+This is a concise operational summary, not a verbatim transcript. No credentials or private customer data are included.
