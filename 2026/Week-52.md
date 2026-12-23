@@ -1190,3 +1190,45 @@ The user is deliberately guiding the conversation back through the earlier decis
 This entry records decisions and discussion only. No CYW production code, package records, database data, customer accounts, payment records, settings or deployments were changed in this exchange. The commercial policy has not yet been finalised or approved for implementation.
 
 This is a concise, non-sensitive work summary, not a verbatim transcript.
+
+---
+
+## Conversation: CYW — Confirmed working direction grouped into two areas
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Preserve the user's corrected seven-point CYW direction and its agreed A/B grouping.
+
+### Confirmed working direction
+
+The user supplied the following revised direction as the working list going forward:
+
+**A. Business model & customer experience**
+
+1. **Position Business Solutions correctly:** Start at Business tier, expand through Corporate, with Custom Build for requirements beyond standard offerings.
+2. **Keep Custom Build as the specialised service** for clients with unique requirements.
+3. **Make Claim & Own the standard customer journey**, guiding customers through Starter, Standard, Business and Corporate.
+4. **Clarify pricing and deliverables** across packages so customers know exactly what they are buying.
+5. **Keep email and monthly maintenance optional**, with clearly defined scope and costs.
+
+**B. Platform experience & operational reliability**
+
+6. **Reduce interface clutter** across the homepage, client, admin and developer areas without removing useful functionality.
+7. **Preserve existing working systems** while patching confusing workflows, payment reconciliation and security weaknesses.
+
+**Guiding principle:** **CYW should offer sophisticated services through a straightforward experience.**
+
+The user explicitly clarified that CYW is not changing its business into something else. The purpose is to make the existing business easier to understand, operate and deliver.
+
+### Grouping clarification
+
+The user requested that points 1–5 be grouped together and points 6–7 grouped together because they are related items. The resulting headings are:
+
+- **A. Business model & customer experience** — points 1–5.
+- **B. Platform experience & operational reliability** — points 6–7.
+
+The concise guiding principle used with the grouped list is: **“Sophisticated capabilities, straightforward experiences. Preserve what works, simplify what overwhelms, and patch what causes friction.”**
+
+### Status and boundary
+
+This is the user's confirmed working direction, not a request to start implementation in this exchange. Preserve the wording and grouping as the current reference. Continue following the user's sequence and wait for the next instruction; do not independently restart planning, redesign CYW or make production changes.
