@@ -1590,3 +1590,28 @@ The user agreed to adopt the following commercial rule:
 
 This is a concise, non-sensitive operational summary, not a verbatim transcript.
 
+
+---
+
+## Conversation: CYW — Corrected email entitlement and package-linked mailbox upgrades
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Correcting the email commercial rule so email is inseparable from the customer's active website package.
+
+### User's definitive clarification
+
+The user clarified and confirmed the following rules, which **supersede the earlier Week 52 entry suggesting independent mailbox renewal or email entitlement**:
+
+- A customer cannot obtain CYW email without purchasing a CYW website package.
+- Email is included with the package in its stated limited mailbox quantity: Starter 2, Standard 5, Business 10 and Corporate 20.
+- Every mailbox has a strict 5 GB storage cap. There is no mailbox-size/storage upgrade.
+- The only email-related upgrade permitted is an increase in mailbox quantity.
+- Any mailbox-quantity increase is attached to the customer's currently active website package. It is not a standalone product, subscription or entitlement.
+- The quantity upgrade follows the underlying package's validity and has no separate timeframe or renewal.
+- When the website package ends, both the included mailboxes and any additional mailbox quantity granted through an upgrade end.
+- **Independent email renewal is entirely removed.** There is no standalone email renewal, separate email subscription period or independent email entitlement.
+
+The user explicitly confirmed that this corrected interpretation is the governing commercial rule. Actual pricing and the precise quantity-upgrade structure remain to be settled. No CYW source, database, customer records, payment flow or production settings were changed or authorised in this discussion.
+
+This entry corrects the earlier mailbox-entitlement summary in this file; the earlier reference to separately priced mailbox renewal must not be treated as current policy. This is a concise, non-sensitive operational record, not a verbatim transcript.
