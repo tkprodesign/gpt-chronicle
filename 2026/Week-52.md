@@ -1068,3 +1068,41 @@ The user agreed with this tier-positioning direction. This is a product-position
 
 This is a concise, non-sensitive work summary, not a verbatim transcript.
 
+
+
+---
+
+## Conversation: CYW — Built Around Your Business Needs section completed
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Building the new homepage journey section with distinctive but performance-conscious scroll reveals.
+
+### User direction
+
+The user asked to build the approved **Built Around Your Business Needs** homepage section. The presentation should feel alive and conceptually woven into the journey of the cards, rather than using generic scroll effects. Mobile performance was an explicit requirement: avoid animation techniques that could freeze or burden visitors' phones.
+
+### Implementation recorded
+
+In the existing `tkprodesign/claim-custom-launch` repository, the section was added to the homepage immediately after the hero. It presents six customer journeys, each with tailored copy and a relevant next-step link. The visual treatment uses an alternating card layout, a central timeline thread, and staggered reveals.
+
+The reveal implementation uses the browser's native `IntersectionObserver` and CSS transitions, with each card unobserved after it enters view. No animation library or continuous scroll-position listener was introduced. A follow-up correction fixed the card layout and enabled the reveal's initial hidden state. Reduced-motion preferences are respected, and browsers without IntersectionObserver receive visible cards as a fallback.
+
+### Mobile behaviour and decision
+
+On mobile, the layout becomes a vertical timeline with individually revealed cards. The motion is intentionally simplified to a fade and slight upward movement; the richer desktop choreography and a travelling progress indicator are not included. The user reviewed this distinction and explicitly accepted the simplified mobile treatment, instructing that the section be marked done.
+
+### Commits and sync verification
+
+- Initial section implementation and homepage integration were committed directly to `main` in the active repository.
+- Layout correction: `4b80e4e61e63f5355278557a9929bcc236613b47`.
+- Scroll-reveal correction: `553fa6e77e9140c07732c50e805a60c9a879643a` (`fix(cyw): enable journey card scroll reveals`).
+- Lovable project `Claimyourwebsite` (ID `4b728a52-31b7-4ef7-a0cc-214f95b9473f`) subsequently reported the same latest commit SHA and status `ready`.
+
+### Verification limits and status
+
+The previous GitHub verification workflow reported TypeScript errors involving `selectedGroup` in the existing `src/routes/_authenticated/admin.tsx`; these were unrelated to the new homepage section. A preview visual inspection could not be completed because the preview required login. No successful full browser/device QA or production build is claimed.
+
+**Section status: COMPLETE by user acceptance.** The latest changes are pushed to GitHub `main` and synced to Lovable. **Production publication was not performed.** Do not describe the section as newly published or live on production.
+
+This is a concise work summary, not a verbatim transcript. It records the accepted mobile behaviour and verification boundaries; it does not authorize unrelated changes.
