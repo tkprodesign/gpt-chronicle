@@ -1755,3 +1755,19 @@ The user also asked to move on to the next item rather than continue discussing 
 Define the pricing basis for additional mailbox quantities. No amount, pricing formula or upgrade increment has yet been approved. This remains policy discussion only; no CYW code, database, customer records, payment flow or production settings were changed or authorised.
 
 This is a concise operational summary, not a verbatim transcript. The user invoked **PCT**, interpreted under the Chronicle convention as **PTC**, for this archive catch-up.
+
+---
+
+## Conversation: CYW — Additional mailbox pricing basis clarified
+
+**Date:** Wednesday, December 23, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Clarifying how customers pay when they need more mailboxes than their package includes.
+
+The user clarified that the normal additional-mailbox charge should be calculated **per mailbox**: a customer who needs extra mailbox capacity pays for each additional mailbox required, rather than being forced into a multi-mailbox bundle.
+
+Multi-mailbox offers may still be presented as optional promotions or special offers, but they should not replace the straightforward per-mailbox pricing basis. The actual per-mailbox price, any promotional bundle terms and the method for calculating charges against the remaining active package term are not yet defined.
+
+This clarification remains subject to the existing email entitlement rules: additional mailboxes are available only as an upgrade attached to the customer's active CYW website package; they follow that package's validity and end with it. The 5 GB per-mailbox cap remains unchanged. No standalone email entitlement or independent renewal is introduced.
+
+No CYW source, database, customer records, payment flow or production settings were changed or authorised. This is a concise operational record, not a verbatim transcript.
