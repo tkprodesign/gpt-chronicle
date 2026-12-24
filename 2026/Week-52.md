@@ -1931,3 +1931,65 @@ Each finding must be classified as established, intended, ambiguous, unverified 
 This was a documentary review and audit-planning discussion only. No CYW source code, database, customer records, payment flow, production settings or commercial policy were changed. No new commercial decision was approved by the audit itself.
 
 The user invoked **PCT**, interpreted under the Chronicle convention as **PTC**, to request this archive catch-up. This is a concise operational summary, not a verbatim transcript.
+
+
+---
+
+## Conversation: CYW — Website package and commercial-policy audit
+
+**Date:** Thursday, December 24, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Auditing the four website packages and the commercial policies governing payments, activation, hosting, domains, email, support and cancellation.
+
+### User instruction
+
+The user explicitly requested that the audit of (1) Starter, Standard, Business and Corporate website packages and (2) CYW's commercial policies be completed in one run, without stopping before both areas were examined. The task was documentary and analytical only; no production changes were authorised.
+
+### Evidence and package findings recorded
+
+The audit used the production repository's recorded baseline `f10bfdae9ebe0b8340e5c3a17b9d25e421b2ae63` and its package definitions, pricing and claim flow, policy helpers, agreement, migrations and project-direction records.
+
+Recorded package figures:
+- **Starter:** ₦50,000 launch price; ₦120,000 original reference price; one page; .com.ng; one revision round; three-working-day target; instalments ₦25,000 + ₦25,000.
+- **Standard:** ₦70,000 launch price; ₦200,000 original reference price; 3–4 pages; .com.ng; two revision rounds; five-working-day target; instalments ₦30,000 + ₦20,000 + ₦20,000.
+- **Business:** ₦100,000 launch price; ₦300,000 original reference price; 5–6 pages; .com; two revision rounds; no fixed delivery target; instalments ₦40,000 + ₦30,000 + ₦30,000.
+- **Corporate:** ₦150,000 launch price; ₦450,000 original reference price; seven or more pages; .com; three revision rounds; no fixed delivery target; instalments ₦50,000 + ₦50,000 + ₦50,000.
+
+The audit also recorded the package feature progression: Starter as a basic online presence; Standard as a fuller multi-page business website with gallery/booking or order interaction and foundational SEO; Business as a larger business site with portfolio, testimonials, FAQ, forms and basic on-site SEO; Corporate as a larger organisational site with blog/news, projects/case studies, careers and broader on-site SEO. The repository's older helper still expresses mailbox quantities as 2/5/10/20, but that model conflicts with the later CYWMail package-library direction and must not be treated as final.
+
+Business and Corporate customers are described as eligible for separately scoped Business Solutions; the audit found that eligibility does not mean those tools are automatically included or activated. Business and Corporate delivery timeframes require scope agreement rather than a fixed published target. SEO is on-site setup/support, not a ranking or traffic guarantee.
+
+### Commercial-policy findings
+
+- Payment structure records full payment and instalments, Paystack checkout, server-side verification, payment tracking, invoices and a launch-after-first-confirmed-instalment arrangement subject to completion, approval, testing and deployment. Remaining instalments remain payable after launch.
+- Development commencement depends on required payment, complete customer content/assets, confirmed scope and required approvals/access. Delivery targets exclude weekends and Nigerian public holidays; customer delays and third-party dependencies can affect delivery.
+- Payment date, development start, completion, activation/launch, domain registration and hosting commencement are distinct events. The working direction discussed is to align domain registration and the included hosting period with the agreed activation/launch date, not automatically with payment date.
+- Claim & Own has a 12-month initial hosting period as the current working direction, followed by a separately priced hosting-only renewal. Claim & Subscribe and Claim & Grow include hosting while the respective subscription remains active. Hosting renewal is distinct from domain renewal. Renewal price, notice cadence, grace period, suspension and restoration rules remain unresolved.
+- Starter/Standard are recorded with .com.ng and Business/Corporate with .com. One first-year domain benefit is recorded, with subsequent renewals separate. Smartweb's .com.ng account-to-account push is confirmed free, with customer account creation, registrant-detail update, expiry preservation and DNS preservation. Spaceship's .com handover route remains unverified. Agreement wording needs a clearer distinction between registrant details, account control and completed handover.
+- The older 2/5/10/20 mailbox policy in production conflicts with the later CYWMail package-library model. The newer direction includes four named tiers provisionally aligned with website levels plus a separate single-mailbox offer; no upgrades/tier overrides; dormant purchased entitlements activated on first connection; monthly and annual purchase with annual price equal to ten monthly payments; and a corresponding free CYWMail entitlement with Claim & Own during the website package period. Exact specifications and prices remain to be defined. CYWMail requires the website to be hosted through CYW, although the domain itself may be externally owned.
+- Claim & Own maintenance is optional/separately purchased; Subscribe and Grow are ongoing management/growth arrangements. Exact tasks, limits, response times, support channels, cancellation and recurring billing terms remain insufficiently defined. The agreement contains refund rules, but partial-work, disputed-scope and exception handling need clarification. Recurring subscription checkout was recorded as unavailable, so the monthly offers are not yet equivalent to fully self-service subscriptions.
+
+### User clarification: Claim & Own access to Grow-type services
+
+The user challenged whether maintenance and growth benefits should be treated as exclusive to Subscribe/Grow when a Claim & Own customer owns the website. The assistant clarified the distinction:
+- Claim & Own customers can access the same kinds of services offered through Claim & Grow, but purchase them separately/as needed rather than receiving them as an ongoing monthly subscription.
+- Claim & Subscribe packages ongoing hosting and maintenance.
+- Claim & Grow packages ongoing hosting, maintenance and growth support.
+- The distinction is principally packaging, payment and delivery cadence, not an absolute restriction on what services Claim & Own customers may buy.
+- Individual one-off availability, prices and delivery terms must be defined before promising every Grow benefit as an à-la-carte service.
+
+This is a clarified service-model direction from the discussion; it does not itself define the service catalogue or approve production changes.
+
+### Overall assessment
+
+The four package tiers have a recognisable progression, but differentiation is still heavily page-count/feature driven and the value proposition between tiers needs strengthening. CYW had a coherent central concept—making professional websites easier to acquire through a catalogue and managed delivery—but commercial obligations across website development, hosting/domains, email, maintenance, business solutions and growth services were not all fully defined.
+
+The audit classified findings as established, intended, ambiguous, unverified or conflicting and recommended retaining the four tiers and instalment model while clarifying Business Solutions boundaries, activation/hosting/domain timing, hosting renewal rules, CYWMail, maintenance/support and subscription obligations.
+
+### Next audit area
+
+The next major audit is the actual customer journey and operational capability: whether claim submission, payment, project creation, domain, hosting, email and admin workflows can fulfil the documented commercial promises. Continue inspection-first; do not redesign or make broad changes.
+
+### Change boundary
+
+The audit and this clarification were discussion/document review only. No CYW source code, database, customer records, payment flow, commercial policy or production settings were changed. This is a concise operational summary, not a verbatim transcript.
