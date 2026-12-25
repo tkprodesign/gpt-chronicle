@@ -2179,3 +2179,38 @@ The user-visible document creation did not change CYW production files, data, co
 ### Archive/change boundary
 
 This entry records the completed assessment and document workflow without reproducing the full assessment verbatim. No CYW production code, database, customer records, payment flow, commercial policy, production setting or deployment was changed. No Google Drive/Docs write occurred because the connector is disabled by the platform administrator.
+
+---
+
+## Conversation: Oz — Apple Devices compatibility check and USB tethering support
+
+**Date:** Friday, December 25, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Checking Oz's Windows compatibility for Apple's USB device software, then opening the official Apple Devices listing in Opera through Desktop Commander and checking the installation attempt.
+
+### User request and device inspection
+
+The user asked to verify Apple Devices compatibility with Oz before downloading it, then explicitly directed the assistant to use Desktop Commander (DC) on Oz rather than the Opera browser connector.
+
+DC confirmed that **Oz** was online under the ALT DC account (Desktop Commander 0.3.9). Read-only system inspection returned:
+
+- Windows 10 Enterprise
+- Version 10.0.19045 (22H2), build 19045
+- 64-bit operating system and x64-based PC
+
+The device therefore meets the Windows 10 64-bit compatibility requirements for the Apple Devices Microsoft Store app.
+
+### Official listing and installation attempt
+
+- WinGet was present (version 1.29.380).
+- The Microsoft Store catalogue query resolved **Apple Devices**, product ID `9NP83LWLPZ9K`, publisher **Apple Inc.**, free, distributed through Microsoft Store.
+- A WinGet installation was initiated on Oz. It did not return a confirmed installation result during this check.
+- A subsequent read-only check found no installed Apple Devices AppX package and still showed a `winget` process running. Therefore installation/download completion is **not confirmed**; do not report the app as installed.
+- At the user's explicit direction, DC launched the official Apple Devices Microsoft Store listing in a new Opera tab on Oz: https://apps.microsoft.com/detail/9np83lwlpz9k. The Opera browser connector was not used.
+
+### Current outcome and next step
+
+Compatibility is confirmed. The official Microsoft Store listing was opened in Opera. The install attempt remains unresolved: no installed package was detected and the WinGet process was still present at the last check. Continue by checking that same process and the Store/Opera state; do not start a duplicate installation while the first attempt may still be active.
+
+This was a device inspection and software-installation attempt only. No Windows network reset, driver removal, Apple software uninstall, or other system configuration change was made. The iPhone USB tethering issue remains unresolved.
+
