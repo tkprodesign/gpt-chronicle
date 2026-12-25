@@ -1993,3 +1993,83 @@ The next major audit is the actual customer journey and operational capability: 
 ### Change boundary
 
 The audit and this clarification were discussion/document review only. No CYW source code, database, customer records, payment flow, commercial policy or production settings were changed. This is a concise operational summary, not a verbatim transcript.
+
+
+---
+
+## Conversation: CYW — original business direction and delivery-capability audit
+
+**Date:** Friday, December 25, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Completing CYW audit tasks 1 and 4: original business direction and customer-facing promises versus actual delivery capability.
+
+### User instruction
+
+The user requested completion of:
+1. Audit the original business direction: original intended offering, target customers, value proposition and relationship between services.
+2. Audit customer-facing promises against actual delivery capability, including manual work and aspirational functionality.
+
+The user also invoked **PCT**, interpreted under the Chronicle convention as **PTC**, for the archive catch-up. This entry records the audit findings concisely; it is not a verbatim transcript.
+
+### Evidence baseline and method
+
+The production repository `tkprodesign/claim-custom-launch` was re-read on `main`. The latest commit remained `f10bfdae9ebe0b8340e5c3a17b9d25e421b2ae63` (23 December 2026). Inspected material included the original `README.md`, North Star, onboarding/evolution log, reconciliation ledger, route inventory, homepage and sales routes, package/pricing and commercial helpers, claim intake and claim wizard, profile-conversion route and claim-engine service, Custom Build request/quotation functions, Business Solutions demonstration component, pricing UI, delivery-policy component and Paystack/deployment functions.
+
+This was a repository/source audit, not a fresh live-production or full end-to-end acceptance test. The documents distinguish original specification, later working direction, code-level evidence and unverified live operations.
+
+### Task 1 — original business direction
+
+The original README's central proposition is **Browse. Claim. Customize. Launch.** It describes CYW as a digital marketplace plus website production system, not simply a conventional web-design agency or a static template shop.
+
+The intended customer groups include businesses, creators, professionals, churches, NGOs, associations, community organisations and other entities. The platform was intended to serve Nigerian SMEs while remaining suitable for international customers.
+
+The core value proposition was to reduce the effort and uncertainty involved in getting a professional online presence: customers start from a ready-to-customise website concept, provide their actual business information and brand assets, and proceed through guided customisation, review, approval and launch.
+
+The original service paths fit together as:
+- Catalogue-led website acquisition and customisation as the main entry product.
+- **Convert My Profile** for customers who already have company material and want it turned into a website.
+- **Custom Build** for requirements outside the standard catalogue/packages.
+- Ongoing management and growth services to extend the relationship after launch.
+- Business-management tools and a connected customer workspace as broader expansion directions.
+
+The original specification also anticipated AI-assisted production, domain management, deployment and integrated customer/admin workflows. Crucially, it explicitly allowed an MVP to use human-assisted/manual domain registration and deployment and mocked/stubbed AI integrations. The ambition therefore did not require every proposed automation to exist at launch.
+
+The North Star's operating principle is a hybrid platform/service model: make straightforward activities accessible independently, guide customers where decisions need clarification, and apply professional human expertise wherever creative or technical work requires it. The long-term vision is a broader digital-solutions destination, but the North Star itself says this is not a claim that every service is already available.
+
+**Assessment:** The original strategic idea was coherent. The weaker part was the maturity of the commercial and operational definitions: package tiers, acquisition arrangements, ongoing obligations, Business Solutions, custom work and post-launch services had not all been bounded clearly enough. The issue was less a lack of direction than an ambitious vision whose service boundaries and fulfilment model were still evolving.
+
+### Task 4 — promises versus actual capability
+
+Source-level findings:
+
+- **Website catalogue and demos:** Catalogue-backed browsing and interactive concept previews exist. These previews are demonstrations/design starting points, not proof that every concept is a finished customer website or an automated deployable product.
+- **Claim intake:** The claim wizard collects customer/business information, branding, requirements, domain preference and package selection; it supports draft persistence and server-side claim submission. This is a real intake foundation, but fulfilment remains human-led.
+- **Payments:** Paystack checkout and payment verification logic exist. Production launch handling requires a verified live first payment. The source supports the workflow design; it does not independently certify current live provider/account operation.
+- **Website production and deployment:** Admin/production functions attach preview and production URLs, and the deployment provider is recorded as manual. No autonomous website builder/deployment pipeline was established by the inspected code. This is consistent with the original MVP's explicit manual-deployment allowance.
+- **Profile-to-Website:** File upload and private storage, conversion records, suggested structure and design recommendations exist. However, the analysis function does not read/extract the uploaded document. It receives entered business name, industry and description, then returns missing values for most other fields. Structure and design matching are deterministic/rule-based. This is not yet automated PDF/Word profile extraction and conversion.
+- **Custom Build:** The request is saved and can be reviewed/quoted by an admin. Quote acceptance changes quote status; it does not itself create a project or collect payment. The flow is an enquiry/quotation foundation, not fully automatic fulfilment.
+- **Business Solutions:** The public component demonstrates invoicing, sales, expense, inventory and reporting interactions. Its own disclaimer says the sample runs only in the browser, resets on refresh, does not save records, send invoices, collect payments or connect to customer data. It is a demonstration, not a live business-management product.
+- **Subscribe and Grow:** The offers and monthly prices can be displayed, but Paystack checkout code explicitly rejects monthly subscription checkout. The service scope and fee are arranged with the customer. These are manual service arrangements, not complete self-service subscriptions.
+- **AI-assisted pipeline:** The service layer describes deterministic stub implementations for analysis, recommendation, content scaffolding, QA and manual deployment preparation. This is an integration-ready foundation, not an autonomous AI production pipeline.
+- **Email entitlements:** The production commercial helper still hardcodes the older 2/5/10/20 mailbox counts. This conflicts with the later CYWMail package-library direction discussed in the project. The old helper is not a reliable final specification.
+- **Delivery/SEO:** Starter and Standard have stated working-day targets; Business, Corporate and Custom Build require scope assessment. SEO is on-site setup, not guaranteed rankings, traffic or sales. These promises are appropriately qualified when the same precision is preserved across customer-facing pages and agreements.
+
+### Principal conclusions
+
+1. CYW can currently support a structured, catalogue-led claim and payment intake followed by human-led customisation, review and manual deployment.
+2. The strongest real capability is the website acquisition and managed production workflow, not automated website generation.
+3. Profile conversion is intake plus deterministic recommendations; document extraction is a material capability gap.
+4. Business Solutions is currently illustrative only and should not be sold as a live invoicing, inventory or accounting service.
+5. Subscribe/Grow require manual scoping and service delivery; monthly self-service billing is not available in the inspected payment code.
+6. The original MVP explicitly permitted manual delivery and stubbed AI, so these findings should be described as capability boundaries rather than automatically as defects.
+7. No source-level audit can certify actual live production, provider accounts, delivery quality, staff capacity or every end-to-end customer journey without separate operational testing.
+
+### Audit classification and change boundary
+
+- **Established:** original marketplace-plus-production concept, target groups, catalogue-led journey, separate profile-conversion/custom paths, and source-level implementation findings listed above.
+- **Intended:** broader digital-solutions ecosystem, AI-assisted production, ongoing management/growth and business tools.
+- **Ambiguous / needs definition:** exact service entitlements, operational limits, fulfilment responsibilities and the final email entitlement model.
+- **Unverified:** live provider configuration, live domain/email operation, actual delivery capacity and full production acceptance.
+- **Recommended:** keep the catalogue-led website offer as the core; describe human-led delivery honestly; do not represent the Business Solutions demo as live software; qualify Profile-to-Website as team-reviewed intake until extraction exists; keep Subscribe/Grow as manually scoped services until recurring billing and operations are ready; reconcile email entitlements before publishing definitive counts.
+
+No CYW source code, database, customer records, commercial policy, payment flow, production setting or deployment was changed during this audit. The work remains analytical; implementation requires a separate decision after the remaining audit tasks and overall direction assessment.
