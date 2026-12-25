@@ -2245,3 +2245,41 @@ The recommended planning order begins with:
 
 No CYW production code, database, customer data, commercial policy, payment flow, deployment or settings were changed. No document was recreated, uploaded to Library or written to Google Drive during this exchange. Task 6 remains pending and is the agreed next work item.
 
+---
+
+## Conversation: CYW — GitHub sync verification and credit-free workflow
+
+**Date:** Friday, December 25, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Confirming the CYW project/repository sync and setting GitHub as the credit-free implementation route.
+
+### User instructions and decisions
+
+The user explicitly instructed the assistant to stop spending Lovable credits and to perform CYW audits and code work directly against the GitHub repository, because the Lovable project is synced to that repository. Lovable agent runs are not to be used for this work unless the user explicitly authorizes them.
+
+The user then requested a lightweight, smart sync check rather than a file-by-file inspection.
+
+### Sync verification
+
+The assistant checked the Lovable project's recorded latest commit and compared it with the latest commits returned for the GitHub repository:
+
+- **Lovable project:** Claimyourwebsite.
+- **GitHub repository:** `tkprodesign/claim-custom-launch`.
+- **Lovable latest commit:** `88e801f3ff353ed1f449be54e13c4f580926afb1`.
+- **GitHub latest commit:** `88e801f3ff353ed1f449be54e13c4f580926afb1`.
+- **Result:** Exact commit match; the project and repository are currently synced.
+
+Lovable separately reports `needs_attention` with reason `out_of_credits`. This is a workspace/agent availability status, not evidence of a repository sync mismatch.
+
+### Working boundary
+
+- Use GitHub as the working source for the next CYW audit and targeted code changes.
+- Avoid Lovable credit-consuming agent actions.
+- Preserve the existing architecture and established GitHub-to-Lovable sync workflow.
+- Do not initiate a production publish as part of this audit/workflow.
+- The earlier attempted Lovable implementation did not modify files or create a new commit; the matched commit remains the previously verified `88e801f3ff353ed1f449be54e13c4f580926afb1`.
+
+### Archive handling
+
+This is a concise, non-sensitive summary of the decisions and verified sync result. No CYW source, database, customer data or production deployment was changed during this exchange. Manual PTC logging does not imply automatic RDK capture or response-delivery gating is deployed.
+
