@@ -2343,3 +2343,49 @@ The repository verification and backend deployment checks passed. A real service
 
 The implementation is saved on GitHub `main`, with the service-request database changes applied and invoice Edge Function deployed. The Claim & Own payment path and Custom Build quotation workflow were preserved. No Lovable credits were used. This is a concise, non-sensitive implementation record, not a verbatim transcript; it contains no credentials or customer records.
 
+
+
+---
+
+## 2026-12-25 — CYW profile intake, customer dashboard and owner-centred admin Pass 1
+
+### Profile conversion intake
+
+- Updated the profile-conversion journey to collect business identity, products/services, contact and online presence, branding/materials, website goals, and final review.
+- Removed premature customer selection of pages/designs. The submitted profile now goes to CYW review; CYW determines the suitable website structure and next commercial step after assessment.
+- Expanded the admin conversion review to expose structured submission details and private attachments.
+- Prevented analytics failures from making a successfully saved submission appear failed/retryable.
+- Application commits: `ec1434ef6a7730e3d559e0cdb0937ca8b2869f66`, `022107bcd39e4beb9eee5feb9ba4726982747a54`.
+- GitHub Actions run `51753617814` passed account/signup tests, production build and static TypeScript checks.
+
+### Customer dashboard alignment
+
+- Renamed the customer dashboard's “Profile conversions” area to **Profile submissions** and aligned it with the CYW-review-first journey.
+- Shows recent submissions, readable review status and date; `awaiting_document_review` explains that the customer does not need to act while CYW reviews.
+- Only displays an Open project action when a real project is linked; full history remains on the existing profile-conversion page.
+- Removed redundant dashboard entry points and repeated Resume controls while preserving existing metrics, project logic, ownership filters and payment safeguards.
+- Application commits: `76474a4f2d9251406e1514ce8433a4e16a2aab2d`, `03339a8800f6e434c11889c964e76de1480a7db4`.
+- GitHub Actions run `51756683867` passed account/signup tests, production build and static TypeScript checks.
+
+### Admin audit and owner experience
+
+The admin audit found that the existing system already contains the core operational workspaces, but the owner experience was fragmented across many destinations. Customer history is spread across separate records; Zoho mail is read-only; invoice controls are duplicated; and several database query errors could be silently presented as empty datasets. The recommendation was to preserve the existing system and reorganize it around four daily destinations: **Overview, Customers, Work, and Money**, with specialist capabilities retained under **More Tools**. Communication consolidation and a unified customer detail view remain later passes.
+
+### Admin implementation — Pass 1
+
+- Changed the default admin destination from Projects to **Business Overview**.
+- Added an owner-facing summary of active customers, projects in progress, profile submissions awaiting review, and verified live Paystack receipts.
+- Added a Needs attention area linking to profile submissions, Custom Build quotations, and Claim & Subscribe / Claim & Grow service requests.
+- Added recent projects, latest customers and verified-payment summaries. Revenue continues to count only successful live Paystack payments with matching verification records.
+- Reorganized navigation into **Overview, Customers, Work, Money, and More Tools** without removing specialist workspaces or changing role restrictions.
+- Hardened the shared admin data query: all requested datasets are checked for errors. On failure, the dashboard explains that records could not be verified and offers a retry instead of displaying misleading empty figures.
+- No database migration, payment rule, customer workflow, permission or Lovable credit was changed.
+- Application commits: `06f4a4d8a7ba6d6a1eeca2d501de4fa0772b6d28`, `6c8c073ee58ec2ae1f17030c1e4a85ee967589af`, `b4fca617a308b49ae13445b06bc978c12400c60a`.
+- GitHub Actions run `51758744109` passed account/signup tests, production build and static TypeScript checks. The last follow-up commit only removed an obsolete unused metric helper.
+- Project notes updated in `docs/project-notes/CYW-New-Era-Onboarding-and-Evolution-Log.md`, commit `44b9c20a016dc822c3c482b6507e35e2b5107d5e`.
+
+### Verification boundary and next work
+
+- These checks establish repository build and static TypeScript success, not a real signed-in customer or owner browser acceptance test. Live UI verification remains outstanding.
+- Next admin pass: create the unified customer detail experience, then consolidate communication and payment context while preserving existing systems.
+- All CYW changes were made through the synced GitHub repository. No Lovable credits were used, no broad rebuild was introduced, and no separate production publish/deployment action was initiated.
