@@ -2283,3 +2283,63 @@ Lovable separately reports `needs_attention` with reason `out_of_credits`. This 
 
 This is a concise, non-sensitive summary of the decisions and verified sync result. No CYW source, database, customer data or production deployment was changed during this exchange. Manual PTC logging does not imply automatic RDK capture or response-delivery gating is deployed.
 
+---
+
+## Conversation: CYW — Claim & Own, Claim & Subscribe and Claim & Grow form implementation
+
+**Date:** Friday, December 25, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Completing the existing `/claim` journey for the three service models, adding separate Subscribe/Grow service requests, and aligning domain registration and invoice handling.
+
+### User direction and implementation boundary
+
+The user asked for the existing `/claim` form to be perfected in one implementation pass, preserving the established customer journeys and the existing CYW architecture. The user explicitly prohibited spending Lovable credits and directed that the synced GitHub repository be used as the working source. All changes in this implementation were made through GitHub; no Lovable agent credits were used.
+
+### Customer journey changes
+
+The existing claim form now begins with an explicit choice between **Claim & Own**, **Claim & Subscribe** and **Claim & Grow**. The existing seven-stage form structure is retained, with labels and requirements adapting to the selected service model.
+
+- **Claim & Own** retains the existing package-selection, agreement and Paystack payment journey.
+- **Claim & Subscribe** and **Claim & Grow** use a separate service-request submission path. They collect the customer's service scope for review and do not create paid claims, activate subscriptions, or initiate recurring payments.
+- **Custom Build** remains a separate quotation route. Selecting the quote-only option hands the customer to the existing Custom Build form with claim answers prefilled; it is not introduced as a fourth service model.
+- Existing saved drafts without a service-model value remain compatible and default to Claim & Own.
+
+The form retains business details, branding/uploads, website requirements, domain preference and review. Subscribe/Grow use an assessment/service-scope step rather than requiring an Own package selection or the Own agreement checkbox.
+
+### Domain and invoice handling
+
+The domain-registration flow now supports the agreed registrar preference:
+- `.com.ng` selects Smartweb automatically.
+- Other eligible extensions allow Smartweb or Spaceship.
+- Customers who use their own domain do not see an unnecessary registrar choice.
+- The registrar preference is retained in the claim data for admin visibility.
+- Subscribe/Grow domain preferences are treated as part of the service assessment; submitting a service request does not place a domain order or confirm a price.
+
+Invoice generation now applies the domain benefit only when the requested registration extension matches the package's included extension. For an included domain, the invoice shows the domain registration line with a **100% discount**, without displaying a changing original/slashed domain price. An extension outside the package inclusion is marked for confirmation rather than being assigned an invented price or treated as free.
+
+### Service-request backend and admin workspace
+
+A dedicated `service_requests` pipeline was added for Subscribe and Grow, separate from Own claims and Custom Build quotations. It validates the request, preserves form and uploaded-asset references, uses an idempotency key, and records requests for admin review.
+
+The production database migrations created the service-request table, customer-own-record access, admin-only status management and supporting indexes. The migrations were applied and confirmed in the production migration ledger. The admin workspace now includes a separate **Service Requests** area with service model, customer/business, website, requested scope, status, internal notes, uploaded-asset names and customer status notifications. The existing Custom Build Quotes workflow remains separate.
+
+The invoice Edge Function was updated and deployed to production; the latest observed active deployment was version **v83**.
+
+### Repository and verification
+
+- Repository: `tkprodesign/claim-custom-launch`, branch `main`.
+- Final implementation commit: `269d80114dc6a87f7c7abb27fc707e2bee65053a`.
+- GitHub Actions workflow: `51746763440` — **success**.
+- Passed checks: account welcome/signup tests, website compilation and static TypeScript checks.
+- Production database migration records confirmed both service-request migrations.
+- Authenticated customer permissions and anonymous-user restrictions were checked; anonymous users cannot select or insert service requests.
+- Supabase security/performance advisors were checked after the changes; no service-request-specific security or performance findings remained.
+
+### Verification boundary
+
+The repository verification and backend deployment checks passed. A real service-request submission through a signed-in customer browser session was **not** performed, so end-to-end customer submission and notification delivery through the live UI remain unverified. Do not describe that browser acceptance test as completed.
+
+### Outcome and change boundary
+
+The implementation is saved on GitHub `main`, with the service-request database changes applied and invoice Edge Function deployed. The Claim & Own payment path and Custom Build quotation workflow were preserved. No Lovable credits were used. This is a concise, non-sensitive implementation record, not a verbatim transcript; it contains no credentials or customer records.
+
