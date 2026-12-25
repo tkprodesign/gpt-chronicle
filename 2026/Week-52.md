@@ -2214,3 +2214,34 @@ Compatibility is confirmed. The official Microsoft Store listing was opened in O
 
 This was a device inspection and software-installation attempt only. No Windows network reset, driver removal, Apple software uninstall, or other system configuration change was made. The iPhone USB tethering issue remains unresolved.
 
+---
+
+## Conversation: CYW — recovering the assessment document and preparing Task 6
+
+**Date:** Friday, December 25, 2026  
+**Timezone:** Africa/Lagos (WAT, UTC+1)  
+**Topic:** Recovering the CYW final direction assessment document, confirming its Library status, and identifying the next audit task.
+
+### Document recovery
+
+The user asked to locate the recently generated CYW assessment document in ChatGPT Library. The exact document was identified from prior conversation context as **CYW_Final_Direction_Assessment_with_Summary.docx**, containing the Executive Summary followed by the full readable assessment.
+
+A fresh search of the accessible ChatGPT conversation and Library files did not return that document. The Library results were unrelated design-system spreadsheets. The earlier document had been generated as a downloadable attachment in its original chat; there is no confirmation that it was saved as a Library item or Google Doc. The prior sandbox attachment path was not revalidated in the current runtime, so it must not be reused as a verified current download link. If the user needs the file again, recreate it and verify the new file path before sharing it; upload it to Library only if explicitly requested and confirm the upload succeeds.
+
+### Next CYW task
+
+The user said, “Oya access it let’s know what’s next.” Since the original attachment could not be reopened from the available file surfaces, the assistant used the retained audit and Chronicle context to establish the next step.
+
+Tasks 1–5 of the six-part audit remain complete. **Task 6 — the targeted implementation plan — is next.** It must translate the assessment into a prioritised, implementation-ready plan for the existing production system, identifying affected pages/components/data/workflows, dependencies, and verification criteria. Preserve the current architecture and working features; inspect before proposing code changes; do not redesign or perform implementation without a separate decision.
+
+The recommended planning order begins with:
+1. Dependable claim-to-launch fulfilment (claim, verified payment, content, customisation, review, approval, deployment and launch).
+2. Alignment of commercial policies across the website, admin and customer documents.
+3. Clear customer visibility of progress, balances, revisions, approvals and delivery status.
+4. Defined Own add-on services and Subscribe/Grow deliverables.
+5. Completion or accurate limitation of Convert My Profile, Custom Build and Business Solutions.
+
+### Change boundary
+
+No CYW production code, database, customer data, commercial policy, payment flow, deployment or settings were changed. No document was recreated, uploaded to Library or written to Google Drive during this exchange. Task 6 remains pending and is the agreed next work item.
+
