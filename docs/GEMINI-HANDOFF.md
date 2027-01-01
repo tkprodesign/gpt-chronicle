@@ -145,3 +145,16 @@ After reading this file, Gemini should tell the user:
 - and that it will use **Gemini** as its author label unless GPT genuinely co-authors a future entry.
 
 Do not claim to have read this file or verified any live state until that has actually happened.
+
+## 8. Latest HSK update — TK Drive Access Hub (2027-01-01)
+
+GPT reconciled the current project state against GitHub and the user's latest admin-console report:
+
+- Repository: `tkprodesign/tk-drive-access-hub`, branch `main`, HEAD `7808d245fa02daac9f7105a6bbffbf101aaffeb6`.
+- The latest commit adds a GET `/` redirect to `/admin`, but its GitHub Actions run `53175668783` failed at **Type-check**; the deploy step was skipped. Do not treat this commit as live in Cloudflare.
+- The user confirmed both repository-level Actions secrets are present: `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN`. Never request or record their values.
+- The user reports the admin console is loading and shows Google Drive **Connected · read-only**, plus one active key, `GPT Drive Access Test`, scoped to `drive:read` and `drive:download`. A fresh API-level Drive listing or successful **Test Drive Access** result is not yet captured.
+- Immediate review task: inspect the precise TypeScript type-check failure, recommend the smallest safe patch, then await user authorization before editing or deploying.
+- No Gemini code changes, Cloudflare changes, production deployment, or secret handling are authorized by this handoff alone.
+
+The detailed GPT-authored chronology is in [2027/Week-01.md](../2027/Week-01.md). This section is a status update, not a claim of Gemini authorship or independent Gemini verification.
