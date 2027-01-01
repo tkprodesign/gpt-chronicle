@@ -44,3 +44,15 @@ The documentation changes were committed to the repository's `main` branch. No e
 - No protocol correction was required during this invocation; the existing archive already contains the earlier HSK definition update.
 - Recorded this invocation as a concise workflow audit, without copying the full conversation into the public repository.
 - Automatic RDK capture remains undeployed; this was a manual Chronicle check and archive update.
+
+
+## Gemini handoff created
+
+**Date:** Friday, January 1, 2027  
+**Authoring AI:** GPT
+
+- Created `docs/GEMINI-HANDOFF.md` as an onboarding and collaboration brief for Gemini.
+- Covered Chronicle triggers and authorship, user workflow preferences, CYW product decisions, CYW Mail/Greensphere context, Oz/Desktop Commander constraints, design direction, technical defaults and safe operating boundaries.
+- Added a link to the handoff in `README.md`.
+- Kept credentials, private account identifiers and confidential transcripts out of the handoff because the repository was previously documented as public; confirm current repository visibility before adding any sensitive material.
+- Re-read the handoff and README from GitHub after committing. Gemini has not yet independently read or acknowledged the document.
