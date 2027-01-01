@@ -58,3 +58,17 @@
 - **Mobile access issue:** The user reported that links opened on mobile break, including when using desktop mode, and said work must continue despite this blocker. The cause and a working bypass have not yet been established. Treat this as an active usability blocker; do not assume it is fixed or that desktop mode resolves it.
 - **Next operational priority:** Find a mobile-compatible way to continue the required project workflow without relying on the broken link-opening path; separately complete a reproducible build/deploy and verify the live Worker before calling the deployment complete.
 - **Privacy and verification:** No secrets, tokens, raw API keys, or personal account identifiers were recorded. This is a concise operational summary, not a verbatim transcript.
+
+
+---
+
+## 2027-01-01 — TK Drive Access Hub: GitHub organization and deployment secrets (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** `tkprodesign/tk-drive-access-hub`; GitHub organization `TK Pro Everything`.
+- **Conversation update:** User created a new GitHub organization named `TK Pro Everything`. The organization was created after earlier guidance to create `tkprodesign`; do not assume its slug or ownership settings without checking.
+- **Verified repository ownership:** GitHub repository metadata confirms `tk-drive-access-hub` is still owned by the personal user account `tkprodesign` (`tkprodesign/tk-drive-access-hub`), not by the new organization.
+- **Operational consequence:** Organization-level Actions secrets will not be available to this repository unless it is transferred into the organization. To avoid an unnecessary transfer now, guide the user to add repository-level Actions secrets at `https://github.com/tkprodesign/tk-drive-access-hub/settings/secrets/actions`: `CLOUDFLARE_API_TOKEN` (user creates and pastes the Cloudflare token directly into GitHub) and `CLOUDFLARE_ACCOUNT_ID` (value `dbc3f70bc1aed851cba8ebec8affa8d3`). Never request either secret value in chat.
+- **Status / next action:** Organization created; repository remains under personal account; no secrets are yet confirmed saved. Guide the user through adding the two repository secrets, then verify the Actions workflow can access them without exposing values.
+- **Privacy:** No secret values were recorded.
