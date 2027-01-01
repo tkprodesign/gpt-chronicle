@@ -20,23 +20,28 @@ RDK's required capture behaviour is:
 9. **Chronology:** Preserve original message order and timestamps when available. Do not invent timestamps.
 10. **Scope:** Only conversations deliberately connected to or enrolled in an RDK-capable interface can be guaranteed to pass through an external RDK controller.
 
-### PTC — PROTOCOL (manual Chronicle recovery/logging trigger)
+### PCT and HSK — equivalent manual Chronicle triggers
 
-**PTC** is the short form of **PROTOCOL**. It is a manual instruction to perform a Chronicle recovery/logging pass on the current conversation. When invoked, the assistant should:
-1. Inspect the current conversation and the applicable Chronicle protocol and weekly archive.
-2. Identify exchanges or important updates that are missing from the archive.
+**PCT** and **HSK** are two distinct names for the same manual Chronicle recovery/logging workflow. They are aliases by behaviour, not spelling corrections; preserve the exact trigger the user invoked when acknowledging or describing the run.
+
+**HSK** abbreviates **Handshake** and specifically means a GPT–Gemini handshake: coordinated work or exchange between GPT and Gemini. HSK does not mean that both agents authored every resulting log.
+
+When either **PCT** or **HSK** is invoked, the assistant should:
+1. Inspect the current conversation and applicable Chronicle protocol, README and weekly archive.
+2. Identify exchanges or important work updates missing from the archive.
 3. Append the missing material to the correct ISO-week document, preserving chronology and avoiding duplicates.
-4. Respect repository privacy and avoid publishing sensitive transcript content to a public repository; use a safe work-summary record or stop and report the privacy limitation where necessary.
-5. Re-read the changed document and verify the GitHub update before claiming completion.
-6. Report accurately what was added, already present, or blocked.
+4. Attribute every new log entry to the actual authoring AI/agent: **GPT**, **Gemini**, or **GPT + Gemini** only when genuinely co-authored.
+5. Respect repository privacy and avoid publishing sensitive transcript content to a public repository; use a safe work-summary record or stop and report the privacy limitation where necessary.
+6. Re-read the changed document and verify the GitHub update before claiming completion.
+7. Report accurately what was added, already present, or blocked.
 
-The Week 51 archive also records **PROTOCOL/PTC**, **ATTACK/ATK**, and **PLAY/PLY** as interchangeable manual Chronicle logging triggers. **PTC is the documented short form**; if the user types “PCT”, interpret it as an obvious transposition of PTC in this context, but use PTC in documentation.
+Do not reinterpret PCT as a typo for PTC. Do not invent additional active agents: the currently used AI agents are GPT and Gemini.
 
-## How RDK and PTC work together
+## How RDK, PCT and HSK work together
 
 - **RDK** names the broader correspondence protocol and its paired-message capture/verification requirements.
-- **PTC** explicitly requests a manual archive audit and catch-up pass for the current conversation.
-- When the user invokes **RDK PTC** together, perform the RDK recovery/correspondence checks and the PTC Chronicle catch-up workflow. Do not merely acknowledge the keywords.
+- **PCT** and **HSK** independently trigger the same manual Chronicle archive audit and catch-up pass.
+- When the user invokes **RDK + PCT** or **RDK + HSK**, perform the RDK recovery/correspondence checks and the same Chronicle catch-up workflow. Preserve the trigger name used.
 - Neither trigger makes automatic capture operational in an ordinary ChatGPT chat. Be truthful about what was actually persisted and verified.
 
 ## Critical platform boundary
