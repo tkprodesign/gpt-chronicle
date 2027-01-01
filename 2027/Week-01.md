@@ -14,3 +14,21 @@
   2. Applied strict read-only audit discipline before writing: no invented expansions for PCT/HSK, no fabricated completion claims, no secret exposure, and explicit `Gemini` attribution.
   3. Flagged `2026/Week-52.md` (~196 KB) and the nested Oz taskbar docs for future deduplication.
 - **Status:** Committed to `2027/Week-01.md` on `main`; pending post-commit verification.
+
+---
+
+## 2027-01-01 — TK Drive Access Hub: Google OAuth setup and project selection (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** `tkprodesign/tk-drive-access-hub` (GitHub `main`); Google Cloud setup.
+- **Conversation record (chronological):**
+  1. User confirmed the TK Drive Access Hub admin console unlocked after saving the `ADMIN_TOKEN` in Cloudflare. The token itself was not shared in chat.
+  2. GPT explained the distinction between one admin token and up to 12 separate application API keys, then asked the user to create a first test key with `drive:read` and `drive:download` scopes.
+  3. User said the generated key had been copied. The raw key was not shared. An earlier assistant reply claimed D1 had verified the key; that verification is not evidenced by a tool result in this captured exchange and must not be treated as independently confirmed here.
+  4. User asked to proceed with Google Drive OAuth. GPT directed the user to Google Cloud, proposed a dedicated `TK Drive Access Hub` project, and supplied the Worker callback URI `https://tk-drive-access-hub.tkprodesign96.workers.dev/oauth/google/callback`.
+  5. User reported reaching a two-project creation limit and asked what the other project was. GPT identified the visible `Default Gemini Project` (`gen-lang-client-0552605399`) as the existing Gemini-related project and recommended using a separate project if possible.
+  6. User then showed the Google Cloud APIs dashboard for `Default Gemini Project`. The visible enabled APIs were **Gemini API** and **Telemetry API**; no Google Drive API was shown as enabled. The user stated they were now in that project and invoked PCT.
+- **Repository inspection:** Read the Chronicle README, RDK/PCT protocol and current `2027/Week-01.md`. Read `src/index.ts` and `src/google-drive.ts` in `tkprodesign/tk-drive-access-hub`. GitHub source contains Google OAuth connect/callback handlers, encrypted token persistence, refresh logic, and a Drive files listing handler. This verifies code presence on the repository branch only; it does **not** independently verify the live Worker deployment, Google Cloud OAuth client setup, secret configuration, Drive API enablement, or a successful Drive authorization/listing test.
+- **Current state / next action:** User is inside `Default Gemini Project`, not a newly created dedicated Drive project. Before creating OAuth credentials, confirm whether to use this existing project (which currently has Gemini API and Telemetry API enabled) or request quota relief / remove an unused project to create a dedicated one. Do not start the Google Cloud free trial merely to enable Drive API. Enable Google Drive API in the selected project, configure the OAuth consent screen and test user, create a Web application OAuth client with the exact callback URI above, then add `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` as Worker secrets. Do not ask the user to paste secret values into chat.
+- **Verification boundary:** No Google OAuth client or successful Google Drive connection is confirmed yet. The code is present in GitHub, but deployment and runtime behavior remain to be tested after the Google Cloud setup.
