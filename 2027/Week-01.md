@@ -308,3 +308,18 @@
 - **Current conclusion:** GitHub, Cloudflare Pages and Neon project identities are aligned on `gtl-digital`. The earlier repository-rename-pending status is superseded by this entry. Remaining work is authentication/mobile QA, reviewing localhost access, and implementing the operational Admin/Dev workspaces.
 - **Privacy:** No passwords, OTPs, connection strings, API tokens, secret keys or raw credentials were recorded.
 
+---
+
+## 2027-01-02 — GTL Digital Neon localhost access review (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** GTL Digital; Neon project `gtl-digital`, default branch `main` (`br-soft-sunset-bgh7ggke`).
+- **Live configuration inspected:** Neon Managed Better Auth reports `allow_localhost=true`. The same branch serves the canonical production site and is the branch used by the repository's documented Vite local-development workflow (`npm run dev`).
+- **Trusted origins:** The branch explicitly trusts `https://gtl-digital.pages.dev` and `https://33d85555.gtl-digital.pages.dev`; it also retains the two legacy `gtl-crossover-photography.pages.dev` origins for the preserved fallback Pages project. These production/preview origins are separate from the localhost allowance.
+- **Official Neon guidance checked:** Neon documents that enabling Allow Localhost accepts authentication requests from localhost without adding each localhost port to the trusted-origin list. Its production checklist recommends disabling this setting in production to improve security. Localhost is intended for development only. Sources: Neon [Auth production checklist](https://neon.com/docs/auth/production-checklist), [Retrieve localhost allow setting](https://neon.com/docs/reference/api/auth/get-neon-auth-allow-localhost), and [Configure trusted domains](https://neon.com/docs/auth/guides/configure-domains).
+- **Decision:** No configuration change was made in this review. The current repository still documents local development with `npm run dev`, and no separate development Neon branch/environment has been verified. Disabling localhost on the shared production branch immediately would remove local-browser authentication access for that workflow.
+- **Recommended follow-up:** Establish a separate Neon development branch/environment and use it for local development; then disable `allow_localhost` on the production `main` branch and verify production sign-in, OTP and reset flows. Do not disable it until the development environment is ready, to avoid unexpectedly breaking local auth testing.
+- **Verification boundary:** Read-only inspection of Neon Auth configuration and H1 `README.md`, `package.json`, and `src/auth.js`. No Neon settings, GitHub source, Cloudflare deployment, credentials or accounts were changed.
+- **Privacy:** No passwords, OTPs, connection strings, API tokens, secret keys or raw credentials were recorded.
+
