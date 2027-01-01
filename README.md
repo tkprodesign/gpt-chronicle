@@ -33,9 +33,9 @@ gpt-chronicle/
 ## RDK, PCT and HSK
 
 - **RDK (Riddick)** is the broader conversation-wide correspondence protocol. It defines paired user/assistant capture, verification, chronology, idempotency and recovery. RDK can also be invoked as a manual recovery trigger.
-- **PCT** and **HSK (Handshake)** are distinct trigger names for the same manual Chronicle logging/recovery workflow. Either trigger requests inspection of the current conversation and applicable protocol/archive, appending missing material to the correct ISO-week file without duplication, then re-reading and verifying the GitHub update.
-- **HSK (Handshake)** specifically denotes a GPT–Gemini handshake: coordinated work or exchange between GPT and Gemini. It does not imply that both agents authored every entry; each log must identify its actual authoring agent.
-- **PCT** is retained as its own trigger name; do not silently rename it to PTC or treat it as a typo.
+- **PCT = HSK (Handshake):** exactly the same upgraded manual Chronicle logging/recovery workflow. PCT was the original trigger; the user coined Handshake/HSK as an addition to that process, not as a separate workflow.
+- Either trigger requests inspection of the current conversation and applicable protocol/archive, appending missing material to the correct ISO-week file without duplication, accurate GPT/Gemini authorship attribution, then re-reading and verifying the GitHub update.
+- HSK/Handshake does not imply joint authorship. Identify each entry's actual author as **GPT**, **Gemini**, or **GPT + Gemini** only when genuinely co-authored. Do not silently rename PCT to PTC or treat it as a typo.
 - When both GPT and Gemini materially collaborate on a log, identify the author as **GPT + Gemini**. Otherwise identify the actual author as **GPT** or **Gemini**.
 - **RDK + PCT** or **RDK + HSK** means perform the RDK recovery/correspondence checks and the same Chronicle catch-up workflow. Do not merely acknowledge the keywords.
 
