@@ -32,3 +32,15 @@
 - **Repository inspection:** Read the Chronicle README, RDK/PCT protocol and current `2027/Week-01.md`. Read `src/index.ts` and `src/google-drive.ts` in `tkprodesign/tk-drive-access-hub`. GitHub source contains Google OAuth connect/callback handlers, encrypted token persistence, refresh logic, and a Drive files listing handler. This verifies code presence on the repository branch only; it does **not** independently verify the live Worker deployment, Google Cloud OAuth client setup, secret configuration, Drive API enablement, or a successful Drive authorization/listing test.
 - **Current state / next action:** User is inside `Default Gemini Project`, not a newly created dedicated Drive project. Before creating OAuth credentials, confirm whether to use this existing project (which currently has Gemini API and Telemetry API enabled) or request quota relief / remove an unused project to create a dedicated one. Do not start the Google Cloud free trial merely to enable Drive API. Enable Google Drive API in the selected project, configure the OAuth consent screen and test user, create a Web application OAuth client with the exact callback URI above, then add `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` as Worker secrets. Do not ask the user to paste secret values into chat.
 - **Verification boundary:** No Google OAuth client or successful Google Drive connection is confirmed yet. The code is present in GitHub, but deployment and runtime behavior remain to be tested after the Google Cloud setup.
+
+---
+
+## 2027-01-01 — TK Drive Access Hub: Google Cloud OAuth preparation update
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** `tkprodesign/tk-drive-access-hub` and Google Cloud project `TK Drive Access Hub`.
+- **Incremental update:** The user renamed the existing `Default Gemini Project` to `TK Drive Access Hub` rather than creating another project. The user confirmed enabling the Google Drive API. The Google Auth Platform Branding setup was completed, and the user confirmed completion of the Test users step while the app remains in Testing mode.
+- **Current boundary:** A Web application OAuth client has not yet been confirmed as created. The Worker secrets `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` have not yet been confirmed configured. No successful Google OAuth callback or Drive listing test is confirmed.
+- **Next action:** Create the Web application OAuth client with the exact redirect URI `https://tk-drive-access-hub.tkprodesign96.workers.dev/oauth/google/callback`. Keep the client ID and secret private; configure them as Cloudflare Worker secrets without sharing their values in chat. Then test the connection from the admin console.
+- **Privacy:** Logged only a concise operational summary; no credentials, tokens, raw API keys, or private account identifiers were added.
