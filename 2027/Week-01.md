@@ -44,3 +44,17 @@
 - **Current boundary:** A Web application OAuth client has not yet been confirmed as created. The Worker secrets `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` have not yet been confirmed configured. No successful Google OAuth callback or Drive listing test is confirmed.
 - **Next action:** Create the Web application OAuth client with the exact redirect URI `https://tk-drive-access-hub.tkprodesign96.workers.dev/oauth/google/callback`. Keep the client ID and secret private; configure them as Cloudflare Worker secrets without sharing their values in chat. Then test the connection from the admin console.
 - **Privacy:** Logged only a concise operational summary; no credentials, tokens, raw API keys, or private account identifiers were added.
+
+---
+
+## 2027-01-01 — TK Drive Access Hub: OAuth completion, deployment blockage and mobile access issue (GPT)
+
+- **Author:** GPT
+- **Trigger:** HSK
+- **Project:** `tkprodesign/tk-drive-access-hub`.
+- **Handshake/archive update:** HSK was invoked as the manual Chronicle catch-up trigger. This entry is GPT-authored; no Gemini contribution or joint authorship is claimed.
+- **Verified historical project context:** Earlier setup records in this archive document the Drive API, Google Auth Platform branding, OAuth client preparation. Subsequent conversation context reports that the user completed Google OAuth authorization and that the connection was stored for the Worker. A successful live Drive listing/test has not been independently re-verified during this HSK pass.
+- **Deployment boundary:** The latest GitHub changes have not been confirmed live. The user reported that the live app still shows no change. Prior assistant responses described a TypeScript build/bundle issue and a planned GitHub Actions deployment workflow, but the deployment pipeline and active Cloudflare version were not independently inspected during this pass. Do not claim the latest code is deployed.
+- **Mobile access issue:** The user reported that links opened on mobile break, including when using desktop mode, and said work must continue despite this blocker. The cause and a working bypass have not yet been established. Treat this as an active usability blocker; do not assume it is fixed or that desktop mode resolves it.
+- **Next operational priority:** Find a mobile-compatible way to continue the required project workflow without relying on the broken link-opening path; separately complete a reproducible build/deploy and verify the live Worker before calling the deployment complete.
+- **Privacy and verification:** No secrets, tokens, raw API keys, or personal account identifiers were recorded. This is a concise operational summary, not a verbatim transcript.
