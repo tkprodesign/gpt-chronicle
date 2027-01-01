@@ -180,3 +180,19 @@
 - **Department workspace boundary:** Photography & Videography remains a separate linked destination to be added later; it is not included as a sixth public page or link in this heading-only milestone. Dev Panel work is deferred until the user confirms the public UI.
 - **Next step:** User to inspect the live preview and confirm the public UI. After confirmation, proceed with the Dev Panel discussion/implementation as directed. Do not start Hub integration or use any of the 12 keys before explicit authorization.
 - **Privacy:** No credentials, keys, OAuth tokens, or private media were included in the Chronicle entry.
+
+
+---
+
+## 2027-01-01 — GTL Church Dev/Admin access prototype implemented (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** GTL Church temporary website; repository `tkprodesign/gtl-crossover-2027`.
+- **User direction:** Add a separate Dev/Admin login-area UI. User explicitly chose a UI-only prototype, with no real authentication, and confirmed that submitting should navigate to the selected panel. User also explicitly requested no form validation.
+- **Implementation:** Added a separate **Staff access** header entry without adding a sixth item to the five-page public navigation. The access screen includes email/password presentation fields and a Dev Panel/Admin Panel destination selector. Submission routes directly to the selected destination; empty fields are accepted. Added `/dev-panel` and `/admin-panel`, each rendering only its matching page heading. Preserved the five existing public pages and their route behavior.
+- **Security/integration boundary:** This is navigation-only UI, not a login or security boundary. No credentials are checked; no authentication or authorization is present; the panel routes are directly accessible. No TK Drive Access Hub key, Google Drive, API, database or other integration was used. The UI explicitly identifies the access screen as a prototype and warns not to enter real credentials.
+- **GitHub:** `index.html` updated in commit `2195b78c250837fafac68d15035bcb90e199dbeb`. README updated in commit `4a1c38c9fd1627f467d53e2291ca44563879277b`.
+- **Cloudflare:** Created a direct-upload production deployment under the TK Pro Cloudflare account only. Deployment ID `ea24522b-160f-4bd5-afaf-3c9ce6732949`; preview URL `https://ea24522b.gtl-crossover-photography.pages.dev`. At the time of this entry, the deployment had been accepted and was queued; final deployment status and browser QA remain pending.
+- **Next verification:** Confirm deployment stage reaches success, then independently test the Staff access screen, both destination choices, empty-field submission, each direct panel route and the original five public routes. Do not claim authentication or security.
+- **Privacy:** No passwords, credentials, API keys or Hub key material were recorded.
