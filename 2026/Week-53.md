@@ -50,3 +50,33 @@ The preceding inventory grouped uploaded and generated files together by extensi
 
 The complete folder-level inventory and uploaded/generated split are recorded. Next inventory step: calculate file-type counts and storage separately for uploaded and generated files, ideally within each folder as well as across the whole Library. Then assess a no-additional-cost backup and retrieval architecture. No external Google Drive connection or completed backup was established in this exchange.
 
+---
+
+## Conversation: Free standalone Google Drive file-access utility
+
+**Date:** Friday, January 1, 2027  
+**Topic:** Clarifying whether a free web app can access a user-selected Google Drive folder and retrieve files without using Drive as the app's own workspace or storage.
+
+### User's intended workflow
+
+The user asked about a script/web app that can select one directory in Google Drive, recursively access its nested folders and files, and retrieve files from it when needed. The user clarified that Google Drive is **not** the directory or storage system for the app's UI; Drive is only an optional source from which the user can obtain files.
+
+### Clarified architecture
+
+- The web app has its own independent interface and workspace.
+- Google Drive is connected only when the user wants to retrieve source files.
+- The user authorises access and selects a folder.
+- The app enumerates accessible files and subfolders recursively, then allows selected files or folders to be downloaded.
+- A manifest can record file IDs, names, relative paths, sizes, and download status/errors to preserve mapping and support verification.
+- Google-native Docs, Sheets and Slides require export handling; inaccessible items must be reported rather than silently treated as downloaded.
+- Access is limited to the permissions granted by the user and Google Drive's API.
+
+### Cost discussion and current status
+
+The assistant said the utility could be built using free hosting and Google's free Drive API quota, with no paid backend required for a basic implementation. This is subject to provider quotas, file-size and export limits, hosting constraints, and the actual chosen implementation; “free” does not mean unlimited usage or guaranteed unrestricted access.
+
+The user has **not** yet selected whether to build the utility inside an existing repository or in a separate repository. No code, Google OAuth client, Drive connection, download, or deployment has been created in this conversation.
+
+### Change boundary
+
+This was architecture and cost clarification only. No Google Drive content was accessed or modified, and no repository or external account was changed.
