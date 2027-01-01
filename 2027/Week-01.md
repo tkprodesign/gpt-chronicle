@@ -272,3 +272,21 @@
 - **Deployment boundary:** No new Pages deployment was triggered because the changes were repository documentation/package metadata only. No runtime source files were changed in this pass.
 - **Pending cross-agent work:** At the time of this check, GitHub still reported the repository as `tkprodesign/gtl-crossover-2027`; Gemini's assigned repository rename and H1 update were not yet verified. Reconcile the final repository identity after Gemini completes, then verify the Chronicle entry and links.
 - **Privacy:** No passwords, OTPs, Neon connection strings, secret keys, access tokens or raw credentials were recorded.
+
+
+---
+
+## 2027-01-01 — GTL Digital canonical Pages URL migration completed (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** GTL Digital; GitHub repository still named `tkprodesign/gtl-crossover-2027` at the time of verification; Neon project `gtl-digital`.
+- **User direction:** Complete GPT's Cloudflare URL naming and integration/deployment checks in one run. The requested target identity is `gtl-digital`; no local Git remote changes were requested.
+- **Cloudflare Pages migration:** Cloudflare does not permit changing an existing `*.pages.dev` subdomain. Preserved the previous Pages project as `gtl-digital-legacy` (project ID `d22954bf-a1ac-43d9-9909-b93b3c316c41`, existing hostname `gtl-crossover-photography.pages.dev`) and created a separate Pages project `gtl-digital` (project ID `d4e19813-57ac-425a-9b37-4e1281249976`). The legacy project and its prior deployment were not deleted.
+- **New canonical deployment:** Uploaded the current GitHub `main` runtime assets (`index.html`, `src/main.js`, `src/auth.js`) to the new project using Cloudflare Pages Direct Upload. Deployment ID `33d85555-2463-4083-92b9-9e2e320f9cf0`; deploy stage **success**; canonical URL `https://gtl-digital.pages.dev`; deployment URL `https://33d85555.gtl-digital.pages.dev`. Deployment metadata associates the upload with repository commit `a6c2b89f6569efbda75b7420c99cef9c21bb7d75`.
+- **Browser QA:** TinyFish website-qa run `298e9293-f41f-43a2-b5a2-86b79369a141` completed against `https://gtl-digital.pages.dev`. Passed the five public routes (Home, Our Church, Events, Gallery, Messages) and the Staff access UI/password-reset controls. No clipping or overlap was observed in the desktop viewport. No credentials or OTPs were entered; no forms submitted; no test records created. Mobile viewport, real sign-in, OTP delivery, and role-routing were not tested in this run.
+- **Neon Auth origins:** Added and verified trusted origins for `https://gtl-digital.pages.dev` and `https://33d85555.gtl-digital.pages.dev`. Retained the legacy canonical and preview origins for the preserved fallback project. Email/password settings and the existing Neon Auth integration were unchanged. Auth webhook remains disabled.
+- **Deployment integration:** The new project is Direct Upload and is not connected to GitHub automatic deployments. Future runtime source changes still require an explicit upload until a supported Git-connected pipeline is established. The legacy project also remains a Direct Upload project.
+- **Repository documentation:** Updated `README.md` to record the new canonical URL, latest deployment URL, Direct Upload limitation and preserved legacy fallback. README commit: `ef41a634a07b0c4ec3ddacb8aac1b4bbe576aa21`. Earlier in this run, updated `package.json` name/description to `gtl-digital` in commit `a6c2b89f6569efbda75b7420c99cef9c21bb7d75`.
+- **Repository rename boundary:** GitHub still returned `tkprodesign/gtl-crossover-2027`; `tkprodesign/gtl-digital` was not yet found. Gemini's separately assigned repository rename and H1 update remain pending independent verification.
+- **Privacy:** No passwords, OTPs, connection strings, API tokens, secret keys or other credentials were recorded.
