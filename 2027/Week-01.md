@@ -337,3 +337,25 @@
 - **RDK distinction:** RDK remains separate as the broader correspondence-capture/recovery protocol. Automatic RDK capture is not deployed.
 - **Documentation alignment required:** The current `docs/RDK-PROTOCOL.md` and `README.md` wording was found to describe PCT and HSK as distinct trigger names and to over-specify HSK as a coordinated GPT–Gemini exchange. Correct both documents to state PCT = HSK and explain the authorship-attribution upgrade. Preserve the append-only archive and accurate-author rules.
 - **Privacy:** This entry records operational decisions only; no secrets or sensitive personal transcript content are included.
+
+
+---
+
+## 2027-01-02 — GTL Digital oversight split and five-part GPT Memory correction record (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Projects:** GTL Digital; GPT Memory; GPT Chronicle.
+- **Conversation update — chat/workspace separation:** The user decided to branch the existing conversation, which was titled `List Work Repositories (16)`, so the branch prioritizes GTL Digital website implementation while the original conversation remains the project overseer. The user proposed the paired chat names:
+  - `GTL Digital — Project Oversight` — this conversation, responsible for overall coordination, repository boundaries, decisions, dependencies, milestones and blockers.
+  - `GTL Digital — Website Development` — the new branch, responsible for focused GTL Digital website implementation.
+  These are chat names/purposes, not GitHub repository or branch names. The canonical website repository remains `tkprodesign/gtl-digital`. The user proposed the names; do not claim GPT renamed the chats or created the branch.
+- **Five GPT Memory correction texts supplied:** The user asked for five separate, sequential corrections through the GPT Memory “Make a correction” field. The exact subject and scope of each supplied correction were:
+  1. **H1 — GTL Digital (`tkprodesign/gtl-digital`):** project identity; canonical private repository and `main`; five public pages and linked Photography & Videography workspace; Crossover Nights 2026–2027 scope; Neon PostgreSQL, Neon Managed Better Auth and Cloudflare Pages; Direct Upload deployment and canonical URL; authentication and role routing; deliberate retention of `allow_localhost=true`; Admin/Dev Panels still placeholders; outstanding mobile/auth QA, functional panels and server-side authorization; preserve legacy fallback and distinguish verified state from pending work.
+  2. **H2 — Drive Access Hub:** Google Drive connection/file-access workflow; use the connected Google Drive integration only when exposed and operations succeed; verify file visibility; follow requested scope; do not substitute Dropbox or Desktop Commander; preserve separation between systems.
+  3. **H3 — GPT Chronicle:** repository `tkprodesign/gpt-chronicle`, branch `main`, `YYYY/Week-NN.md`, WAT/Africa-Lagos; PCT and HSK invoke the same inspect/update/verify workflow; RDK remains separate; attribute every entry to GPT, Gemini or joint GPT–Gemini; preserve history and avoid unsupported completion claims.
+  4. **Shared repository boundaries and operating rules:** GitHub as source of truth unless explicitly overridden; keep projects/repositories distinct; Project HQ separate; inspect before changing; no unauthorized delete/rename/transfer/publish/deploy/access changes; patch rather than rebuild; avoid unnecessary Lovable runs/credit spending; distinguish code changes from deployment; concise status reports with evidence.
+  5. **Memory cleanup:** remove duplicates and superseded assumptions; preserve useful milestones; separate projects; distinguish verified facts, plans, pending work and unverified claims; avoid retaining temporary troubleshooting as permanent preferences; prefer latest confirmed decisions.
+- **User-confirmed Memory application status at time of this entry:** The user explicitly confirmed that corrections **1 (H1)** and **2 (H2)** had updated GPT Memory. The user supplied the complete text for corrections 3–5 in the conversation, but had not yet confirmed that those three were applied. Do not mark H3, shared repository rules or memory cleanup as applied without later confirmation.
+- **Chronicle scope:** This entry records the five correction texts supplied and the oversight/website chat split decision. It does not imply that GPT directly edited GPT Memory, renamed chats, created the branch, or changed any GitHub project repository.
+- **Verification:** The current `2027/Week-01.md` and repository `main` were inspected before this append. Post-commit verification is required before reporting completion.
