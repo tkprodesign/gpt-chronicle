@@ -253,3 +253,22 @@
 - **Verification boundary:** User's “done” confirms completion of their setup step, but no successful real-credential sign-in, OTP email delivery, password-reset completion or role-based route transition was independently browser-tested. Dev Panel and Admin Panel remain UI placeholders; their operational functionality is not implemented.
 - **Next verification:** If continuing this project, test the user's real developer sign-in and role routing on the canonical URL with the user present, without requesting passwords or OTPs in chat. Separately decide whether to repair Git-connected Pages deployment or retain Direct Upload with a documented release step.
 - **Privacy:** No passwords, OTPs, connection strings, secret keys, access tokens or other credential values were added to Chronicle.
+
+
+---
+
+## 2027-01-01 — GTL Digital Cloudflare identity and integration recheck (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** GTL Digital; current GitHub repository at time of this entry: `tkprodesign/gtl-crossover-2027`; Neon project `gtl-digital`; Cloudflare Pages project.
+- **User direction:** Gemini is assigned the GitHub repository rename and the corresponding Chronicle/H1 identity update. GPT was assigned the Cloudflare URL/project naming work and the integration/deployment recheck, with no local Git remote operation.
+- **Cloudflare Pages project identity:** In the TK Pro Cloudflare account, updated the existing Pages project display name from `gtl-crossover-photography` to `gtl-digital`. The Pages project ID and existing deployment were preserved.
+- **Immutable subdomain finding:** Cloudflare's project API continued to report the existing subdomain `gtl-crossover-photography.pages.dev` after the project display-name change. Cloudflare documentation confirms that an existing `*.pages.dev` subdomain cannot be changed; obtaining `gtl-digital.pages.dev` requires a separate Pages project and a controlled migration. **No project deletion, replacement project creation, or deployment cutover was attempted.** Do not present the old subdomain as renamed.
+- **Deployment verification:** The latest deployment remains `40e9c2db-9ee4-4b0e-8f54-8caf1937622b`, with deploy stage `success`, associated with GitHub commit `f882a8ad8881b9239ad02712e1b9853922b29934`. Its actual URL remains `https://40e9c2db.gtl-crossover-photography.pages.dev`. The earlier `fdbfc05b` deployment is not the latest deployment.
+- **Deployment integration:** The Pages project is still Direct Upload. Its current metadata has no Git source configuration; the latest deployment trigger is `ad_hoc`, and its stages show no Git clone/build stage. Automatic GitHub-to-Cloudflare deployment is not enabled. The configured build command/output (`npm run build` / `dist`) remain present as project settings, but they were not used for the latest direct-upload deployment.
+- **Neon Auth allowlist:** Rechecked the GTL Neon Auth configuration. The valid existing trusted origins remain `https://gtl-crossover-photography.pages.dev` and `https://40e9c2db.gtl-crossover-photography.pages.dev`. Temporary candidate origins under `gtl-digital.pages.dev` were removed after confirming that the current Pages project does not serve that subdomain. Existing sign-in and email/password settings were preserved.
+- **Repository metadata alignment:** Updated `README.md` to identify the Cloudflare Pages project display name as `gtl-digital`, document the unchanged live subdomain, and state the Direct Upload/manual-deployment boundary. Updated `package.json` name to `gtl-digital` and its description to the broader website, web-solutions and database-system scope. Commits: README `455f1b6fd00360b2084f884d0a248666f2068033`; package metadata `a6c2b89f6569efbda75b7420c99cef9c21bb7d75`.
+- **Deployment boundary:** No new Pages deployment was triggered because the changes were repository documentation/package metadata only. No runtime source files were changed in this pass.
+- **Pending cross-agent work:** At the time of this check, GitHub still reported the repository as `tkprodesign/gtl-crossover-2027`; Gemini's assigned repository rename and H1 update were not yet verified. Reconcile the final repository identity after Gemini completes, then verify the Chronicle entry and links.
+- **Privacy:** No passwords, OTPs, Neon connection strings, secret keys, access tokens or raw credentials were recorded.
