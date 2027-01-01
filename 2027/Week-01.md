@@ -102,3 +102,18 @@
 - **Deployment and verification:** The initial implementation commit `68dd1d494fcdedfd9e418dde50fe2291d52dec07` was caught by CI due to an inline-script escaping error. The correction was committed as `62f8c71bf1cc5cdfb363d77507f07e11b943b964`; GitHub Actions run `53182196100` passed, and Cloudflare Worker version 20 was uploaded at 2027-01-01 18:41 UTC. User then refreshed the live admin page and confirmed the fix worked.
 - **Outcome:** Admin session now survives a page refresh while the existing session remains valid. No authentication weakening or secret exposure was performed.
 - **Next project priority:** Resume the pending Google Drive folder-to-GitHub workflow. The user has supplied folder ID `15ZHrbDgjiIJU-7R6zybRTlhXeV4llDWx`; destination repository still needs to be specified before copying.
+
+
+---
+
+## 2027-01-01 — Project HQ ecosystem architecture clarified (GPT)
+
+- **Author:** GPT
+- **Trigger:** HSK
+- **Project:** Project HQ Live and the standalone project-workspace application.
+- **User clarification:** The user confirmed that Project HQ was selected as the starting repository. The user then asked what had already been established about the holistic view of the project.
+- **Architecture restated:** Project HQ is the central control point/dashboard for the user's project ecosystem. It should provide visibility and navigation across projects. Individual projects retain their own dedicated workspaces, files, activities and workflows. The separately created application/repository is the application that manages or houses these project workspaces; it is not a replacement for Project HQ and should not be embedded inside the older Project HQ repository merely for convenience.
+- **Crossover Nights scope:** Crossover Nights 2027 is one project/workspace in that ecosystem. Its immediate media workflow is intentionally lightweight: Originals, optional Level-1 edits, Clean Copies, Watermarked Copies, five video sections, Shorts, Snippets and Chopped Clips. Do not duplicate the entire Project HQ management ecosystem or expand this into a second project-management platform.
+- **Repository identification correction:** Earlier GPT searches did not find a repository named `crossover-nights-2027`. That name was an unsupported assumption and must not be treated as the app repository. The user clarified that “the new repo” means the standalone repository created on GPT's recommendation to house the app being built, separate from the Project HQ repository. Its exact repository identity still needs to be recovered from the actual prior GitHub work/history; do not ask the user to recreate or rename it based on the mistaken Crossover Nights guess.
+- **Handshake boundary:** This is a GPT-authored reconciliation. Gemini has not yet independently read or acknowledged this update. Do not label it joint work or claim a completed two-agent review.
+- **Next action:** Identify the actual standalone app repository from the recent Project HQ build history, inspect its current code and the Project HQ source/deployment relationship, then coordinate a Gemini review of the architecture and repository boundaries. Make no repository moves, copies, or structural edits until those facts are verified.
