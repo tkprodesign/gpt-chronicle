@@ -290,3 +290,21 @@
 - **Repository documentation:** Updated `README.md` to record the new canonical URL, latest deployment URL, Direct Upload limitation and preserved legacy fallback. README commit: `ef41a634a07b0c4ec3ddacb8aac1b4bbe576aa21`. Earlier in this run, updated `package.json` name/description to `gtl-digital` in commit `a6c2b89f6569efbda75b7420c99cef9c21bb7d75`.
 - **Repository rename boundary:** GitHub still returned `tkprodesign/gtl-crossover-2027`; `tkprodesign/gtl-digital` was not yet found. Gemini's separately assigned repository rename and H1 update remain pending independent verification.
 - **Privacy:** No passwords, OTPs, connection strings, API tokens, secret keys or other credentials were recorded.
+
+---
+
+## 2027-01-02 — GTL Digital canonical repository identity and integration verification update (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** GTL Digital — Gospel Truth Liberty Church website, web solutions and database system.
+- **Canonical repository:** The GitHub repository rename is now complete and independently verified. The current repository is `tkprodesign/gtl-digital` on `main` (private, active, not archived). Its package metadata also identifies the project as `gtl-digital`. This supersedes the earlier pending-rename statements; those statements remain in the archive as historical records.
+- **Cloudflare Pages verification:** Using the established TK Pro Design Cloudflare account, verified the active Pages project `gtl-digital` and canonical production URL `https://gtl-digital.pages.dev`. The latest deployment check reported success. The deployment preview hostname is `https://33d85555.gtl-digital.pages.dev`. The prior Pages project remains preserved as `gtl-digital-legacy` with its previous `gtl-crossover-photography.pages.dev` hostname; it was not deleted.
+- **Deployment method:** The active Pages project remains Direct Upload and is not connected to GitHub automatic deployments. This matches the current H1 README. GitHub `main` remains the source of truth, with explicit uploads required for subsequent releases unless the deployment workflow is deliberately changed.
+- **Neon verification:** Confirmed Neon project `gtl-digital`, default branch `main`, and Neon Managed Better Auth integration on that branch. The Auth endpoint in H1 `src/auth.js` matches the verified Neon Auth endpoint. Trusted origins include the canonical production and current preview URLs, plus the preserved legacy canonical and preview URLs.
+- **Authentication configuration observation:** Neon Auth currently has `allow_localhost=true`. This was observed but not changed; review whether local development still needs it before disabling. Email/password sign-in remains enabled, public sign-ups disabled, and email verification required with OTP.
+- **H1 scope/status confirmation:** The H1 README continues to define five public pages (Home, Our Church, Events, Gallery, Messages), a linked Photography & Videography department workspace, and Project HQ as a separate repository. Dev Panel and Admin Panel remain UI placeholders; operational data tools and server-side authorization for future operations are not yet implemented.
+- **Verification boundary:** This was a read-only cross-system verification. No Cloudflare, Neon, GitHub source, deployment, secret, account, or authentication settings were changed. No real staff sign-in, OTP delivery, password-reset completion, role-routing or mobile viewport QA was performed during this check.
+- **Current conclusion:** GitHub, Cloudflare Pages and Neon project identities are aligned on `gtl-digital`. The earlier repository-rename-pending status is superseded by this entry. Remaining work is authentication/mobile QA, reviewing localhost access, and implementing the operational Admin/Dev workspaces.
+- **Privacy:** No passwords, OTPs, connection strings, API tokens, secret keys or raw credentials were recorded.
+
