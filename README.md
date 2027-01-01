@@ -9,6 +9,7 @@ gpt-chronicle/
 ├── README.md
 ├── docs/
 │   ├── RDK-PROTOCOL.md
+│   ├── GEMINI-HANDOFF.md
 │   └── projects/
 │       └── NOVABYTE-BRAND-DISCOVERY.md
 ├── 2026/
