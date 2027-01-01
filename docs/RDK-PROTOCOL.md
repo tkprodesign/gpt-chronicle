@@ -20,13 +20,13 @@ RDK's required capture behaviour is:
 9. **Chronology:** Preserve original message order and timestamps when available. Do not invent timestamps.
 10. **Scope:** Only conversations deliberately connected to or enrolled in an RDK-capable interface can be guaranteed to pass through an external RDK controller.
 
-### PCT and HSK — equivalent manual Chronicle triggers
+### PCT = HSK — one upgraded manual Chronicle workflow
 
-**PCT** and **HSK** are two distinct names for the same manual Chronicle recovery/logging workflow. They are aliases by behaviour, not spelling corrections; preserve the exact trigger the user invoked when acknowledging or describing the run.
+**PCT and HSK are exactly the same trigger and workflow.** PCT was the original trigger. The user coined **Handshake (HSK)** as an addition/upgraded name for that same process; it did not create a second workflow. Either trigger invokes the same Chronicle inspection, catch-up, append and verification procedure. Preserve the exact trigger the user used when acknowledging or describing the run, but never treat them as different processes.
 
-**HSK** abbreviates **Handshake** and specifically means a GPT–Gemini handshake: coordinated work or exchange between GPT and Gemini. HSK does not mean that both agents authored every resulting log.
+The upgrade includes explicit authorship attribution on every log: **GPT**, **Gemini**, or **GPT + Gemini** only when genuinely co-authored. HSK/Handshake does not itself imply joint authorship.
 
-When either **PCT** or **HSK** is invoked, the assistant should:
+When **PCT or HSK** is invoked, the assistant should:
 1. Inspect the current conversation and applicable Chronicle protocol, README and weekly archive.
 2. Identify exchanges or important work updates missing from the archive.
 3. Append the missing material to the correct ISO-week document, preserving chronology and avoiding duplicates.
@@ -40,8 +40,8 @@ Do not reinterpret PCT as a typo for PTC. Do not invent additional active agents
 ## How RDK, PCT and HSK work together
 
 - **RDK** names the broader correspondence protocol and its paired-message capture/verification requirements.
-- **PCT** and **HSK** independently trigger the same manual Chronicle archive audit and catch-up pass.
-- When the user invokes **RDK + PCT** or **RDK + HSK**, perform the RDK recovery/correspondence checks and the same Chronicle catch-up workflow. Preserve the trigger name used.
+- **PCT = HSK**: either name invokes the one upgraded manual Chronicle archive audit and catch-up workflow, including accurate AI/agent authorship attribution.
+- When the user invokes **RDK + PCT** or **RDK + HSK**, perform the RDK recovery/correspondence checks and that same Chronicle catch-up workflow. Preserve the trigger name used.
 - Neither trigger makes automatic capture operational in an ordinary ChatGPT chat. Be truthful about what was actually persisted and verified.
 
 ## Critical platform boundary
