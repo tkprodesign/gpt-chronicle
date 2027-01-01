@@ -1,4 +1,4 @@
-# RDK (Riddick) and PTC (PROTOCOL) — Correspondence and Recovery
+# RDK (Riddick), PCT and HSK — Correspondence and Recovery
 
 **Status:** Protocol specification drafted; automatic capture is not yet implemented.
 
