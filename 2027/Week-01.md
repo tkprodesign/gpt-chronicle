@@ -163,3 +163,20 @@
 - **Deployment caution:** A previous Cloudflare Pages deployment was reported by the user as a nonexistent page despite a successful deployment-stage result in the account. Do not claim the public URL works without independent verification. Any Cloudflare work for this project must use the TK Pro Design Cloudflare account only.
 - **Status:** Navigation order suggested; page order remains flexible and the final order is not yet locked. No repository code or deployment was changed during this discussion.
 - **Privacy:** This is a concise project-status summary; no credentials, access keys, personal account details or raw media were recorded.
+
+
+---
+
+## 2027-01-01 — GTL Church five-page public UI deployed and browser-verified (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** Gospel Truth Liberty Church temporary website; repository `tkprodesign/gtl-crossover-2027`.
+- **User decision:** The user approved proceeding with the five-page public UI using the current recommended order: Home, Our Church, Events, Gallery, Messages. The order remains changeable as the project develops.
+- **Implementation:** Updated the repository's root `index.html` to a minimal responsive dark UI with exactly five navigation items and a single matching heading as the content of each page. Added client-side route handling for `/`, `/our-church`, `/events`, `/gallery` and `/messages`. No page descriptions, cards, sample content, forms, Dev Panel, Admin Panel, auth, database, APIs, access keys or Drive integrations were added.
+- **Repository:** UI commit `8071f0f6cc4d628d627f03853bfb34f63f67797c`. README documentation was then updated in commit `a1d9f216ddb52aa4461d9cf647239a4a9128d56c` to reflect the public-site direction, separate Photography & Videography workspace, later Dev Panel milestone and disconnected integration boundary.
+- **Cloudflare deployment:** Used only the **TK Pro Cloudflare** account. Direct-upload Pages deployment `df4950ae-a00c-4658-9d7c-62e7f62a86dc` completed with deploy stage **success** and included `/index.html`. Preview URL: `https://df4950ae.gtl-crossover-photography.pages.dev`. The Pages project retains its legacy name `gtl-crossover-photography`; no project rename was attempted.
+- **Browser verification:** A rendered browser QA run confirmed the exact five navigation items and order; each of the five routes showed only its matching page heading; active navigation state updated; and direct reload of `/events` worked without a 404. No visible page errors were reported. Browser back/forward navigation and mobile viewport behavior were not verified in that run and must not be represented as passed.
+- **Department workspace boundary:** Photography & Videography remains a separate linked destination to be added later; it is not included as a sixth public page or link in this heading-only milestone. Dev Panel work is deferred until the user confirms the public UI.
+- **Next step:** User to inspect the live preview and confirm the public UI. After confirmation, proceed with the Dev Panel discussion/implementation as directed. Do not start Hub integration or use any of the 12 keys before explicit authorization.
+- **Privacy:** No credentials, keys, OAuth tokens, or private media were included in the Chronicle entry.
