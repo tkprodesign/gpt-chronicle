@@ -196,3 +196,15 @@
 - **Cloudflare:** Created a direct-upload production deployment under the TK Pro Cloudflare account only. Deployment ID `ea24522b-160f-4bd5-afaf-3c9ce6732949`; preview URL `https://ea24522b.gtl-crossover-photography.pages.dev`. At the time of this entry, the deployment had been accepted and was queued; final deployment status and browser QA remain pending.
 - **Next verification:** Confirm deployment stage reaches success, then independently test the Staff access screen, both destination choices, empty-field submission, each direct panel route and the original five public routes. Do not claim authentication or security.
 - **Privacy:** No passwords, credentials, API keys or Hub key material were recorded.
+
+
+## 2027-01-01 — GTL Church access routing fix and browser QA passed (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** `tkprodesign/gtl-crossover-2027`.
+- **QA finding and correction:** The first browser run exposed a path-normalization parsing issue that caused all routes to render Home. Replaced the fragile trailing-slash regular expression with explicit pathname handling in commit `2f1181b27edb82cb7ea86efffc2724fa86b11487`.
+- **Deployment:** Redeployed the corrected `index.html` to Cloudflare Pages using only the TK Pro Cloudflare account. Deployment ID `fdbfc05b-ea40-4368-8b7d-f8ae2ee6a9dc`; deploy stage **success**; preview URL `https://fdbfc05b.gtl-crossover-photography.pages.dev`. Deployment metadata associates it with GitHub commit `2f1181b27edb82cb7ea86efffc2724fa86b11487`.
+- **Independent browser QA:** TinyFish run `fca262df-7b66-473e-84a9-d84fc997ab61` completed. Passed: separate Staff access link; access screen fields and Dev/Admin selector; blank-field submission to both panels; direct reload of both panel routes; all five public page routes and Home; desktop visual inspection of root and access screen. The panel pages each show only their matching heading plus the shared header/navigation. No records were created.
+- **Scope/security reminder:** This remains a UI-only prototype. Empty fields are accepted; no authentication, authorization, credential validation, Hub key or external integration exists. Panel routes are directly accessible. No mobile viewport test was performed.
+- **Status:** Requested Dev/Admin UI milestone implemented, deployed and desktop-browser-verified. Ready to continue with the Dev Panel UI.
