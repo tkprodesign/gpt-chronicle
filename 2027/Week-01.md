@@ -31,3 +31,16 @@
 
 The documentation changes were committed to the repository's `main` branch. No existing historical entries were retroactively attributed, because their authorship should not be guessed. This entry is explicitly attributed to GPT.
 
+
+
+## HSK execution — Chronicle catch-up
+
+**Date:** Friday, January 1, 2027  
+**Trigger:** HSK  
+**Authoring AI:** GPT
+
+- Inspected the current `README.md`, `docs/RDK-PROTOCOL.md` and this ISO-week archive on `main`.
+- Confirmed the documented HSK/PCT equivalence and GPT/Gemini authorship rules.
+- No protocol correction was required during this invocation; the existing archive already contains the earlier HSK definition update.
+- Recorded this invocation as a concise workflow audit, without copying the full conversation into the public repository.
+- Automatic RDK capture remains undeployed; this was a manual Chronicle check and archive update.
