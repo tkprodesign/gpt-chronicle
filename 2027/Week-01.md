@@ -87,3 +87,18 @@
 - **Next technical blocker:** Inspect the exact TypeScript type-check error from run `53175668783`, patch the smallest cause, rerun the workflow, and verify the live root URL and `/health` only after a successful deploy.
 - **Gemini handoff:** Gemini may review the failure and propose a minimal patch. This HSK pass did not authorize Gemini to edit code, deploy, change Cloudflare resources, or handle secrets.
 - **Privacy:** No API keys, OAuth client secrets, admin tokens, or raw credentials were added to Chronicle.
+
+
+---
+
+## 2027-01-01 — TK Drive Access Hub: admin session restoration fixed and verified (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** `tkprodesign/tk-drive-access-hub`; Cloudflare Worker `tk-drive-access-hub`.
+- **User verification:** User refreshed the production admin console and confirmed: **“Worked.”** This closes the previously outstanding end-to-end browser verification for session restoration.
+- **Root cause:** The admin page did not restore an already-authenticated session on startup. The signed HttpOnly session cookie and server-side authorization remained the intended mechanism; the login screen reappeared because the frontend did not check the existing session after a page reload.
+- **Fix:** Added `GET /v1/admin/session` using the existing `adminAuthorized(request, env)` check. Added frontend startup restoration that checks the endpoint with same-origin credentials and no-store caching, then reloads the admin data and reveals the console when authenticated. Existing cookie signing, expiry, and security settings were preserved.
+- **Deployment and verification:** The initial implementation commit `68dd1d494fcdedfd9e418dde50fe2291d52dec07` was caught by CI due to an inline-script escaping error. The correction was committed as `62f8c71bf1cc5cdfb363d77507f07e11b943b964`; GitHub Actions run `53182196100` passed, and Cloudflare Worker version 20 was uploaded at 2027-01-01 18:41 UTC. User then refreshed the live admin page and confirmed the fix worked.
+- **Outcome:** Admin session now survives a page refresh while the existing session remains valid. No authentication weakening or secret exposure was performed.
+- **Next project priority:** Resume the pending Google Drive folder-to-GitHub workflow. The user has supplied folder ID `15ZHrbDgjiIJU-7R6zybRTlhXeV4llDWx`; destination repository still needs to be specified before copying.
