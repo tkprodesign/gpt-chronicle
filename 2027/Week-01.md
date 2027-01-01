@@ -208,3 +208,15 @@
 - **Independent browser QA:** TinyFish run `fca262df-7b66-473e-84a9-d84fc997ab61` completed. Passed: separate Staff access link; access screen fields and Dev/Admin selector; blank-field submission to both panels; direct reload of both panel routes; all five public page routes and Home; desktop visual inspection of root and access screen. The panel pages each show only their matching heading plus the shared header/navigation. No records were created.
 - **Scope/security reminder:** This remains a UI-only prototype. Empty fields are accepted; no authentication, authorization, credential validation, Hub key or external integration exists. Panel routes are directly accessible. No mobile viewport test was performed.
 - **Status:** Requested Dev/Admin UI milestone implemented, deployed and desktop-browser-verified. Ready to continue with the Dev Panel UI.
+
+
+## 2027-01-01 — GTL PCT recheck: no new project changes (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Scope:** Re-inspected `tkprodesign/gtl-crossover-2027` after the previous implementation and QA checkpoint.
+- **GitHub verification:** Latest project commits remain `2f1181b27edb82cb7ea86efffc2724fa86b11487` (routing fix), `4a1c38c9fd1627f467d53e2291ca44563879277b` (README), and `2195b78c250837fafac68d15035bcb90e199dbeb` (Dev/Admin access UI). No newer project commit was found.
+- **Source inspection:** `index.html` still contains all eight expected routes (five public pages, access, Dev Panel, Admin Panel), no authentication provider or validation logic. README still documents the UI-only boundary and no Hub key usage.
+- **Deployment check:** Cloudflare deployment `fdbfc05b-ea40-4368-8b7d-f8ae2ee6a9dc` still reports latest deploy stage **success** at `https://fdbfc05b.gtl-crossover-photography.pages.dev`, associated with routing-fix commit `2f1181b27edb82cb7ea86efffc2724fa86b11487`.
+- **Chronicle check:** Previous implementation and browser-QA entries are already present; this checkpoint records the recheck without duplicating their implementation details.
+- **Outcome:** No source changes required. Current handoff remains: proceed with the Dev Panel UI when directed. Admin Panel remains a placeholder; authentication and mobile QA remain out of scope.
