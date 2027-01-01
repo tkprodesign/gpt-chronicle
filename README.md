@@ -18,6 +18,7 @@ gpt-chronicle/
 
 ## Logging convention
 
+- Every new log entry must identify its authoring AI/agent as **GPT**, **Gemini**, or **GPT + Gemini** when genuinely co-authored. Do not infer or misattribute authorship.
 - Use ISO weeks: Monday through Sunday.
 - Store each week's conversations in `YEAR/Week-NN.md`.
 - Record the conversation date and title, then preserve user and assistant messages in their original order.
@@ -26,11 +27,14 @@ gpt-chronicle/
 - Avoid duplicate entries when adding later updates.
 - Preserve wording faithfully; only add headings and formatting needed for readability.
 
-## RDK and PTC
+## RDK, PCT and HSK
 
 - **RDK (Riddick)** is the broader conversation-wide correspondence protocol. It defines paired user/assistant capture, verification, chronology, idempotency and recovery. RDK can also be invoked as a manual recovery trigger.
-- **PTC (PROTOCOL)** is the manual Chronicle recovery/logging trigger. It asks the assistant to inspect the current conversation and weekly archive, append missing exchanges without duplication, and verify the GitHub update. The Week 51 archive also records PROTOCOL/PTC, ATTACK/ATK and PLAY/PLY as interchangeable manual triggers. If the user types PCT in this context, interpret it as a transposition of PTC; document the canonical form as PTC.
-- **RDK PTC together** means perform the RDK recovery/correspondence checks and the PTC archive catch-up workflow. Do not merely acknowledge the keywords.
+- **PCT** and **HSK (Handshake)** are distinct trigger names for the same manual Chronicle logging/recovery workflow. Either trigger requests inspection of the current conversation and applicable protocol/archive, appending missing material to the correct ISO-week file without duplication, then re-reading and verifying the GitHub update.
+- **HSK (Handshake)** specifically denotes a GPT–Gemini handshake: coordinated work or exchange between GPT and Gemini. It does not imply that both agents authored every entry; each log must identify its actual authoring agent.
+- **PCT** is retained as its own trigger name; do not silently rename it to PTC or treat it as a typo.
+- When both GPT and Gemini materially collaborate on a log, identify the author as **GPT + Gemini**. Otherwise identify the actual author as **GPT** or **Gemini**.
+- **RDK + PCT** or **RDK + HSK** means perform the RDK recovery/correspondence checks and the same Chronicle catch-up workflow. Do not merely acknowledge the keywords.
 
 The detailed specification and platform limitations are documented in [docs/RDK-PROTOCOL.md](docs/RDK-PROTOCOL.md).
 
