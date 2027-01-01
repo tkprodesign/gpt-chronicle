@@ -220,3 +220,18 @@
 - **Deployment check:** Cloudflare deployment `fdbfc05b-ea40-4368-8b7d-f8ae2ee6a9dc` still reports latest deploy stage **success** at `https://fdbfc05b.gtl-crossover-photography.pages.dev`, associated with routing-fix commit `2f1181b27edb82cb7ea86efffc2724fa86b11487`.
 - **Chronicle check:** Previous implementation and browser-QA entries are already present; this checkpoint records the recheck without duplicating their implementation details.
 - **Outcome:** No source changes required. Current handoff remains: proceed with the Dev Panel UI when directed. Admin Panel remains a placeholder; authentication and mobile QA remain out of scope.
+
+---
+
+## 2027-01-01 — GTL Digital Neon project created (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** GTL Digital — Gospel Truth Liberty (GTL) Church; scope: Church Website, Web Solutions and Database System.
+- **Project identity decision:** The user clarified that this is a wider church digital platform, not merely a standalone church website. The agreed short identity is **GTL Digital**; the Neon project slug is `gtl-digital`. Crossover Night 2026–2027 is a programme/section within the wider GTL platform, not a separate Neon project.
+- **Neon creation:** At the user's explicit request, created Neon project `gtl-digital` in organization **TK Pro Everything** (Free plan). Project ID: `restless-surf-76944507`. Region: `aws-eu-central-1` (AWS Europe Central 1, Frankfurt). PostgreSQL version: 17. Default branch: `main` (branch ID `br-soft-sunset-bgh7ggke`). Initial database: `gtl_digital`.
+- **Compute:** Default read-write compute endpoint ID `ep-floral-morning-bgxj71ua`; verified state **active**, autoscaling range 0.25–1 CU. The first create attempt was rejected because the account does not permit changing the suspend interval; the retry omitted that setting and succeeded using the account default. No further account settings were changed.
+- **Verification:** Re-listed the organization projects and confirmed the new project, then listed its branches and compute endpoints. The project and `main` branch reported ready; the compute endpoint reported active.
+- **Security and implementation boundary:** No database connection string or password was retrieved or recorded. Neon Auth has not yet been provisioned/configured; no user account, developer role, application schema, migrations, or website connection has been created. The earlier requested developer account remains pending secure authentication setup. Do not treat the prototype's existing Dev/Admin navigation as real authentication.
+- **Next step:** Inspect Neon Auth's supported setup and secure email/password invitation/reset flow, then configure authentication and the initial database architecture before connecting the GTL website. Keep GTL isolated from the existing CYW and Greensphere Supabase projects.
+- **Privacy:** No credentials, connection strings, passwords, API keys, or personal account secrets were added to Chronicle.
