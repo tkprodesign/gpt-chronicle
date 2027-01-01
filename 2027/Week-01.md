@@ -146,3 +146,20 @@
 - **Integration gap:** The inspected Crossover page contains no reference to the TK Drive Access Hub Worker URL or its client-key API contract. Therefore the existing Crossover UI is not yet verified as using one of the Hub's 12 scoped keys. Do not claim Hub integration, remote Google Drive media browsing, or cloud-backed media workflow is complete.
 - **Architecture status:** Project HQ Live is the overall dashboard; `crossover-2027.html` is the existing Crossover Nights UI; `tk-drive-access-hub` is the security/access service. The main Crossover UI and the Hub are currently separate implementations. The exact intended standalone application repository/build target for the broader “Magic Ecosystem” still needs to be identified; do not invent its name or conflate it with the Hub.
 - **Next technical work (not executed):** Recover the agreed app specification and target repository; define the Crossover client integration using a dedicated least-privilege Hub key; replace the direct GitHub PAT remote-manager route where appropriate; connect the media library to remote Drive operations; then verify listing/download and any explicitly authorised write operations end-to-end. No code, keys, Drive files, or repository structure were changed during this inspection.
+
+
+---
+
+## 2027-01-01 — GTL Church temporary website direction and navigation order (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** Gospel Truth Liberty (GTL) Church 2026–2027 Crossover Night; repository `tkprodesign/gtl-crossover-2027`.
+- **Scope clarification:** The project is evolving beyond a Photography & Videography department dashboard into a temporary church website centred on the 2026–2027 Crossover Night programme, while also providing useful church information, notices, reminders, programme recalls and memories. It is not intended to be a permanent, full church website at this stage.
+- **Public navigation proposal:** Keep the public website to no more than five pages: Home, Our Church, Events, Gallery and Messages. The user accepted the proposed five-page structure but clarified that the order may change; the order is not locked.
+- **Recommended starting order (GPT suggestion, not yet a user-approved final order):** 1) Home, 2) Our Church, 3) Events, 4) Gallery, 5) Messages. Rationale: welcome and current updates first; church identity and practical information next; then programmes, memories and spiritual content.
+- **Separate workspaces and access:** Photography & Videography remains a department workspace reached through a link from the public/programme interface, not a sixth public page. The Dev Panel is a separate development entry point associated with the Events experience and the ecosystem the user intends to build. The user does not want an Admin Panel at this stage. Future TK Drive Access Hub access is intended to use one of the existing 12 keys; no additional security system or integration is authorised by this UI discussion.
+- **Implementation boundary:** The initial UI direction remains disconnected from integrations. Do not add authentication, Hub keys, Drive, APIs or database connections until explicitly requested. Project HQ remains a separate repository and must not be embedded in this project.
+- **Deployment caution:** A previous Cloudflare Pages deployment was reported by the user as a nonexistent page despite a successful deployment-stage result in the account. Do not claim the public URL works without independent verification. Any Cloudflare work for this project must use the TK Pro Design Cloudflare account only.
+- **Status:** Navigation order suggested; page order remains flexible and the final order is not yet locked. No repository code or deployment was changed during this discussion.
+- **Privacy:** This is a concise project-status summary; no credentials, access keys, personal account details or raw media were recorded.
