@@ -5,41 +5,73 @@
 - **Triggers:** PCT / HSK (manual continuity review; no invented expansions)
 - **Repository:** `tkprodesign/gpt-chronicle` (`main`, prior blob SHA `77f31d54ea778b70496bef6de707ef2c80f1cf6f`)
 - **Verification Tiers:**
-  - **Verified:** Audited `gpt-chronicle` tree, commits, and file SHAs/sizes; inspected the Drive Hub structure and migrations.
-  - **Historical:** Prior session summaries and established repository conventions.
-  - **Unverified at that pass:** Live Cloudflare Worker deployment, remote D1 migration state, active secret bindings, and full line-by-line source behavior.
-- **Process Summary:** Chronicle is the shared continuity hub; Drive Access Hub is a standalone Cloudflare Worker + D1 API gateway. No secrets or private transcript material belong in this public archive.
-- **Status:** Gemini-authored record retained.
+  - **Verified:** Audited `tkprodesign/gpt-chronicle` tree, commits, and file SHAs/sizes (`README.md`, `docs/GEMINI-HANDOFF.md`, `docs/RDK-PROTOCOL.md`, `docs/projects/*`, `working-drafts/joseph-bible-study-notes.txt`, `2026/Week-51.md`–`53.md`, `2027/Week-01.md`). Checked `tkprodesign/tk-drive-access-hub` structure, migrations, and config SHAs.
+  - **Historical:** Prior session summaries on the 12-key authentication concept, Google Drive `NEW FOLDER` media organization, and established repo conventions (no raw media in Git, no Tailwind CSS, no personal names in code headers).
+  - **Unverified:** Inline line-by-line source text for `src/index.ts`, SQL migrations, and `2027/Week-01.md` (the GitHub reader returned SHA confirmations without inline text in this environment); live Cloudflare Worker deployment status, remote D1 migration state, and active secret bindings.
+  - **Inferred:** Exact runtime behavior of Drive handlers inside `src/index.ts` and whether `docs/projects/CUSTOM-TASKBAR-FOR-OZ.md` and `docs/projects/custom-taskbar-for-oz/README.md` contain overlapping or conflicting notes.
+- **Process Summary:**
+  1. Confirmed `gpt-chronicle` is the shared continuity hub and `tk-drive-access-hub` is a standalone Cloudflare Worker + D1 API gateway (backend only, not a frontend or media store).
+  2. Applied strict read-only audit discipline before writing: no invented expansions for PCT/HSK, no fabricated completion claims, no secret exposure, and explicit `Gemini` attribution.
+  3. Flagged `2026/Week-52.md` (~196 KB) and the nested Oz taskbar docs for future deduplication.
+- **Status:** Committed to `2027/Week-01.md` on `main`; pending post-commit verification.
 
 ---
 
 ## 2027-01-01 — TK Drive Access Hub: Google OAuth setup and project selection (GPT)
+
 - **Author:** GPT
 - **Trigger:** PCT
-- **Project:** `tkprodesign/tk-drive-access-hub`; Google Cloud setup.
-- User selected and renamed the existing Gemini project to `TK Drive Access Hub`, enabled Google Drive API, and completed OAuth branding and test-user setup.
-- The OAuth client and Worker secret setup were initially pending. The Worker callback URI is `https://tk-drive-access-hub.tkprodesign96.workers.dev/oauth/google/callback`.
-- No credentials or secret values were recorded.
+- **Project:** `tkprodesign/tk-drive-access-hub` (GitHub `main`); Google Cloud setup.
+- **Conversation record (chronological):**
+  1. User confirmed the TK Drive Access Hub admin console unlocked after saving the `ADMIN_TOKEN` in Cloudflare. The token itself was not shared in chat.
+  2. GPT explained the distinction between one admin token and up to 12 separate application API keys, then asked the user to create a first test key with `drive:read` and `drive:download` scopes.
+  3. User said the generated key had been copied. The raw key was not shared. An earlier assistant reply claimed D1 had verified the key; that verification is not evidenced by a tool result in this captured exchange and must not be treated as independently confirmed here.
+  4. User asked to proceed with Google Drive OAuth. GPT directed the user to Google Cloud, proposed a dedicated `TK Drive Access Hub` project, and supplied the Worker callback URI `https://tk-drive-access-hub.tkprodesign96.workers.dev/oauth/google/callback`.
+  5. User reported reaching a two-project creation limit and asked what the other project was. GPT identified the visible `Default Gemini Project` (`gen-lang-client-0552605399`) as the existing Gemini-related project and recommended using a separate project if possible.
+  6. User then showed the Google Cloud APIs dashboard for `Default Gemini Project`. The visible enabled APIs were **Gemini API** and **Telemetry API**; no Google Drive API was shown as enabled. The user stated they were now in that project and invoked PCT.
+- **Repository inspection:** Read the Chronicle README, RDK/PCT protocol and current `2027/Week-01.md`. Read `src/index.ts` and `src/google-drive.ts` in `tkprodesign/tk-drive-access-hub`. GitHub source contains Google OAuth connect/callback handlers, encrypted token persistence, refresh logic, and a Drive files listing handler. This verifies code presence on the repository branch only; it does **not** independently verify the live Worker deployment, Google Cloud OAuth client setup, secret configuration, Drive API enablement, or a successful Drive authorization/listing test.
+- **Current state / next action:** User is inside `Default Gemini Project`, not a newly created dedicated Drive project. Before creating OAuth credentials, confirm whether to use this existing project (which currently has Gemini API and Telemetry API enabled) or request quota relief / remove an unused project to create a dedicated one. Do not start the Google Cloud free trial merely to enable Drive API. Enable Google Drive API in the selected project, configure the OAuth consent screen and test user, create a Web application OAuth client with the exact callback URI above, then add `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` as Worker secrets. Do not ask the user to paste secret values into chat.
+- **Verification boundary:** No Google OAuth client or successful Google Drive connection is confirmed yet. The code is present in GitHub, but deployment and runtime behavior remain to be tested after the Google Cloud setup.
+
+---
+
+## 2027-01-01 — TK Drive Access Hub: Google Cloud OAuth preparation update
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** `tkprodesign/tk-drive-access-hub` and Google Cloud project `TK Drive Access Hub`.
+- **Incremental update:** The user renamed the existing `Default Gemini Project` to `TK Drive Access Hub` rather than creating another project. The user confirmed enabling the Google Drive API. The Google Auth Platform Branding setup was completed, and the user confirmed completion of the Test users step while the app remains in Testing mode.
+- **Current boundary:** A Web application OAuth client has not yet been confirmed as created. The Worker secrets `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` have not yet been confirmed configured. No successful Google OAuth callback or Drive listing test is confirmed.
+- **Next action:** Create the Web application OAuth client with the exact redirect URI `https://tk-drive-access-hub.tkprodesign96.workers.dev/oauth/google/callback`. Keep the client ID and secret private; configure them as Cloudflare Worker secrets without sharing their values in chat. Then test the connection from the admin console.
+- **Privacy:** Logged only a concise operational summary; no credentials, tokens, raw API keys, or private account identifiers were added.
 
 ---
 
 ## 2027-01-01 — TK Drive Access Hub: OAuth completion, deployment blockage and mobile access issue (GPT)
+
 - **Author:** GPT
 - **Trigger:** HSK
 - **Project:** `tkprodesign/tk-drive-access-hub`.
-- Conversation context later reported successful Google OAuth authorization and a stored connection, but a successful live Drive listing/test was not independently verified at that time.
-- The user reported mobile links breaking, including in desktop mode. Cause and workaround were not yet established.
-- Do not claim a deployment or successful Drive listing without live verification.
+- **Handshake/archive update:** HSK was invoked as the manual Chronicle catch-up trigger. This entry is GPT-authored; no Gemini contribution or joint authorship is claimed.
+- **Verified historical project context:** Earlier setup records in this archive document the Drive API, Google Auth Platform branding, OAuth client preparation. Subsequent conversation context reports that the user completed Google OAuth authorization and that the connection was stored for the Worker. A successful live Drive listing/test has not been independently re-verified during this HSK pass.
+- **Deployment boundary:** The latest GitHub changes have not been confirmed live. The user reported that the live app still shows no change. Prior assistant responses described a TypeScript build/bundle issue and a planned GitHub Actions deployment workflow, but the deployment pipeline and active Cloudflare version were not independently inspected during this pass. Do not claim the latest code is deployed.
+- **Mobile access issue:** The user reported that links opened on mobile break, including when using desktop mode, and said work must continue despite this blocker. The cause and a working bypass have not yet been established. Treat this as an active usability blocker; do not assume it is fixed or that desktop mode resolves it.
+- **Next operational priority:** Find a mobile-compatible way to continue the required project workflow without relying on the broken link-opening path; separately complete a reproducible build/deploy and verify the live Worker before calling the deployment complete.
+- **Privacy and verification:** No secrets, tokens, raw API keys, or personal account identifiers were recorded. This is a concise operational summary, not a verbatim transcript.
+
 
 ---
 
 ## 2027-01-01 — TK Drive Access Hub: GitHub organization and deployment secrets (GPT)
+
 - **Author:** GPT
 - **Trigger:** PCT
 - **Project:** `tkprodesign/tk-drive-access-hub`; GitHub organization `TK Pro Everything`.
-- Repository ownership was verified as personal account `tkprodesign`, not the new organization.
-- The user subsequently confirmed both repository-level Actions secrets exist: `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN`. Secret values are intentionally not recorded.
-- Repository remains under `tkprodesign`; do not assume it has been transferred to the organization.
+- **Conversation update:** User created a new GitHub organization named `TK Pro Everything`. The organization was created after earlier guidance to create `tkprodesign`; do not assume its slug or ownership settings without checking.
+- **Verified repository ownership:** GitHub repository metadata confirms `tk-drive-access-hub` is still owned by the personal user account `tkprodesign` (`tkprodesign/tk-drive-access-hub`), not by the new organization.
+- **Operational consequence:** Organization-level Actions secrets will not be available to this repository unless it is transferred into the organization. To avoid an unnecessary transfer now, guide the user to add repository-level Actions secrets at `https://github.com/tkprodesign/tk-drive-access-hub/settings/secrets/actions`: `CLOUDFLARE_API_TOKEN` (user creates and pastes the Cloudflare token directly into GitHub) and `CLOUDFLARE_ACCOUNT_ID` (value `dbc3f70bc1aed851cba8ebec8affa8d3`). Never request either secret value in chat.
+- **Status / next action:** Organization created; repository remains under personal account; no secrets are yet confirmed saved. Guide the user through adding the two repository secrets, then verify the Actions workflow can access them without exposing values.
+- **Privacy:** No secret values were recorded.
 
 ---
 
@@ -55,4 +87,3 @@
 - **Next technical blocker:** Inspect the exact TypeScript type-check error from run `53175668783`, patch the smallest cause, rerun the workflow, and verify the live root URL and `/health` only after a successful deploy.
 - **Gemini handoff:** Gemini may review the failure and propose a minimal patch. This HSK pass did not authorize Gemini to edit code, deploy, change Cloudflare resources, or handle secrets.
 - **Privacy:** No API keys, OAuth client secrets, admin tokens, or raw credentials were added to Chronicle.
-
