@@ -11,9 +11,11 @@ gpt-chronicle/
 │   ├── RDK-PROTOCOL.md
 │   └── projects/
 │       └── NOVABYTE-BRAND-DISCOVERY.md
-└── 2026/
-    ├── Week-51.md
-    └── Week-52.md
+├── 2026/
+│   ├── Week-51.md
+│   └── Week-52.md
+└── 2027/
+    └── Week-01.md
 ```
 
 ## Logging convention
@@ -48,6 +50,7 @@ This repository is an archive destination, not an automatic ChatGPT history feed
 
 ## Current archive
 
+- [2027 — Week 01](2027/Week-01.md): December 28, 2026 – January 3, 2027.
 - [2026 — Week 51](2026/Week-51.md): December 14–20, 2026.
 - [2026 — Week 52](2026/Week-52.md): December 21–27, 2026.
 - [NovaByte brand discovery](docs/projects/NOVABYTE-BRAND-DISCOVERY.md): company profile, supplied asset audit, current logo routes and open identity decisions.
