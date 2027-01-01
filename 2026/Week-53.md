@@ -80,3 +80,32 @@ The user has **not** yet selected whether to build the utility inside an existin
 ### Change boundary
 
 This was architecture and cost clarification only. No Google Drive content was accessed or modified, and no repository or external account was changed.
+
+
+---
+
+## Conversation: GitHub organization setup for TK Drive Access Hub
+
+**Date:** Friday, January 1, 2027  
+**Author:** GPT  
+**Topic:** Creating a GitHub organization to hold TK Pro Design repositories and configure organization-level deployment secrets for TK Drive Access Hub.
+
+### Current decision
+
+- The user chose **TK Pro Everything** as the proposed GitHub organization name.
+- GitHub asked whether the organization belongs to the user's personal account or to a business/institution.
+- No registered-company or formal-entity ownership status for TK Pro Everything is established in the available context.
+- GPT recommended **“My personal account”** if the organization is owned and managed by the user as an individual; “A business or institution” should be selected only if it legally belongs to an established business or institution.
+- Organization creation is not yet confirmed complete.
+
+### Deployment-secret context
+
+The organization is being created to support organization-level GitHub Actions secrets for `tk-drive-access-hub`:
+- `CLOUDFLARE_API_TOKEN`
+- `CLOUDFLARE_ACCOUNT_ID` (Cloudflare account ID; not a secret credential, but stored as an Actions secret for workflow consistency).
+
+The intended access scope is **Selected repositories**, initially only `tk-drive-access-hub`. The Cloudflare token must be entered directly into GitHub's secure secret UI and must never be pasted into ChatGPT or Gemini.
+
+### Outcome and next work
+
+Ownership selection is guidance only; the user has not yet confirmed the selection or organization creation. Once created, continue with organization Actions secrets and verify repository access. No repository, Cloudflare resource, or secret was changed in this exchange.
