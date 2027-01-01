@@ -158,3 +158,34 @@ GPT reconciled the current project state against GitHub and the user's latest ad
 - No Gemini code changes, Cloudflare changes, production deployment, or secret handling are authorized by this handoff alone.
 
 The detailed GPT-authored chronology is in [2027/Week-01.md](../2027/Week-01.md). This section is a status update, not a claim of Gemini authorship or independent Gemini verification.
+
+
+## 9. HSK update — Project HQ ecosystem architecture (2027-01-01)
+
+**GPT-authored reconciliation; Gemini acknowledgement pending.**
+
+### Established architecture
+- **Project HQ Live** is the central dashboard/control point for the user's overall project ecosystem. It must provide a holistic view and navigation across projects.
+- Each project has its own dedicated workspace with its relevant files, activity and workflow.
+- The **standalone application repository** is the home of the app being built to manage/house those project workspaces. It was intentionally created separately rather than placing the app inside the older Project HQ repository. Do not merge these responsibilities or assume that the standalone app replaces Project HQ.
+- **Crossover Nights 2027** is one project/workspace within the wider ecosystem, not the entire ecosystem.
+
+### Crossover Nights media scope
+Keep its media workflow small and practical:
+- Photos: Originals, optional Level-1 crop/resize and colour-balance edits, Clean Copies and Watermarked Copies.
+- Videos: Section-1 through Section-5.
+- Other outputs: Shorts, Snippets and Chopped Clips.
+Do not duplicate Project HQ's project-management functions or build an unnecessary second ecosystem.
+
+### Repository identity — correction required
+An earlier GPT response guessed `crossover-nights-2027` as the new repository name. That guess was not verified and is withdrawn. The user clarified that “the new repo” is the standalone repository created on GPT's recommendation to house the app being built, separate from the Project HQ repository. Its exact name must be recovered from actual recent repository/build history. Do not create, rename, move or copy repositories based on the earlier guess.
+
+### Gemini handshake request
+Gemini should independently:
+1. Read this handoff and the latest Week-01 archive entry.
+2. Inspect the Project HQ repository and identify which repository is the current app source, distinguishing the older Project HQ repo, live dashboard/deployment repo, and the newer standalone app repo.
+3. Verify the intended relationship between the dashboard and the standalone app from actual code, commit history and deployment configuration.
+4. Confirm the holistic architecture above or identify precise contradictions with evidence.
+5. Report its findings and the exact repository names/branches/commits. Do not edit, deploy, transfer, or restructure anything without explicit user authorization.
+
+**Status:** GPT has recorded the user's clarification and withdrawn the unsupported repository-name guess. The exact standalone app repository has not yet been identified in this pass. Gemini has not yet independently acknowledged or reviewed the handoff. No code or repository structure was changed.
