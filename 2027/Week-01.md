@@ -323,3 +323,17 @@
 - **Verification boundary:** Read-only inspection of Neon Auth configuration and H1 `README.md`, `package.json`, and `src/auth.js`. No Neon settings, GitHub source, Cloudflare deployment, credentials or accounts were changed.
 - **Privacy:** No passwords, OTPs, connection strings, API tokens, secret keys or raw credentials were recorded.
 
+
+
+---
+
+## 2027-01-02 — HSK: H1/H2/H3 memory alignment and PCT/HSK definition correction (GPT)
+
+- **Author:** GPT
+- **Trigger:** HSK
+- **Scope:** Memory alignment limited to the three active repositories: H1 `tkprodesign/gtl-digital`, H2 `tkprodesign/tk-drive-access-hub`, and H3 `tkprodesign/gpt-chronicle`. Unrelated projects were explicitly excluded from this focused work.
+- **Memory consolidation decision:** Organise the aligned memory into five sections: (1) H1 — GTL Digital; (2) H2 — TK Drive Access Hub; (3) H3 — GPT Chronicle, including its protocols; (4) shared repository boundaries and operating rules; and (5) memory cleanup to remove duplication, stale status and unrelated project details.
+- **User's protocol correction:** PCT and HSK are exactly the same workflow. PCT was the original Chronicle trigger. The user coined Handshake/HSK as an addition and upgrade to that same process, including the rule that every log identifies its actual authoring AI/agent: GPT, Gemini, or GPT + Gemini only when genuinely co-authored. HSK is not a separate workflow and does not automatically mean joint authorship.
+- **RDK distinction:** RDK remains separate as the broader correspondence-capture/recovery protocol. Automatic RDK capture is not deployed.
+- **Documentation alignment required:** The current `docs/RDK-PROTOCOL.md` and `README.md` wording was found to describe PCT and HSK as distinct trigger names and to over-specify HSK as a coordinated GPT–Gemini exchange. Correct both documents to state PCT = HSK and explain the authorship-attribution upgrade. Preserve the append-only archive and accurate-author rules.
+- **Privacy:** This entry records operational decisions only; no secrets or sensitive personal transcript content are included.
