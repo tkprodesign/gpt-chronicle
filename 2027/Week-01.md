@@ -392,3 +392,19 @@
 - **Verification boundary:** The flyer itself was successfully opened and visually inspected through Desktop Commander. No pixel-level colour sampling, clean logo extraction, vector tracing, or image export was performed. The palette is a practical proposal pending exact sampling from the source artwork.
 - **Next step:** When image-generation capacity is available, prepare the seven assets from the authentic flyer reference, preserving the original emblem and treating the square frame as optional decoration. For website implementation, apply the proposed palette only when the user authorizes the site theme change.
 - **Privacy:** No credentials or unrelated personal data were recorded.
+
+
+---
+
+## 2027-01-02 — GTL Digital GitHub Actions deployment pipeline restored and production deploy verified (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** GTL Digital; canonical repository `tkprodesign/gtl-digital` (`main`); Cloudflare Pages project `gtl-digital`.
+- **User decision and setup:** After initially removing the GitHub Actions deployment workflow, the user confirmed that the required repository Actions secrets `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` had been added and explicitly requested the YAML workflow setup. Secret values were not accessed or recorded.
+- **Workflow restored:** Added `.github/workflows/deploy.yml` to deploy on pushes to `main` and on manual `workflow_dispatch`. It checks out the repository, sets up Node.js 22, runs `npm install`, builds with `npm run build`, and deploys `dist` to the Cloudflare Pages project `gtl-digital` on branch `main` using Wrangler. Removed npm cache configuration because the repository has no `package-lock.json`. Workflow commit: `aa5e841a9b7b8da8ad12605da74b179448d842a5` (`Fix deployment workflow for repository without lockfile`).
+- **GitHub Actions verification:** Run `53230009448` completed with conclusion **success**. Checkout, Node setup, dependency installation, build, and Cloudflare deployment steps all completed successfully. Run URL: https://github.com/tkprodesign/gtl-digital/actions/runs/53230009448.
+- **Cloudflare production verification:** Cloudflare Pages API confirmed a new successful production deployment, ID `8a50aa3c-73bf-41d6-bfc1-2341c803a66f` (short ID `8a50aa3c`), created 2027-01-02 01:33:28 UTC. Deployment URL: https://8a50aa3c.gtl-digital.pages.dev; canonical site: https://gtl-digital.pages.dev. Deployment metadata identifies branch `main`, commit `aa5e841a9b7b8da8ad12605da74b179448d842a5`, and `uses_functions=true`, confirming that the Pages Functions bundle was included.
+- **Important runtime configuration still outstanding:** The new deployment's Cloudflare Pages environment-variable report is empty. The Events API / Neon Auth runtime still requires production configuration for `DATABASE_URL` (secret), `NEON_AUTH_BASE_URL`, and `NEON_AUTH_JWKS_URL`. Therefore, successful build and deployment are verified, but fully operational authenticated Events API behavior is **not** yet verified and must not be inferred from deployment success alone.
+- **Outcome:** GitHub Actions deployment automation is restored and has completed its first successful production deployment. Future pushes to `main` will trigger the workflow; manual dispatch is also available. No PC/Desktop Commander was used for deployment, and no secrets were exposed.
+- **Verification:** Re-inspected the current Chronicle week archive before appending. Post-commit fetch and SHA verification required.
