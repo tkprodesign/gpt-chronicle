@@ -256,7 +256,6 @@
 
 
 ---
-
 ## 2027-01-01 — GTL Digital Cloudflare identity and integration recheck (GPT)
 
 - **Author:** GPT
@@ -359,3 +358,20 @@
 - **User-confirmed Memory application status at time of this entry:** The user explicitly confirmed that corrections **1 (H1)** and **2 (H2)** had updated GPT Memory. The user supplied the complete text for corrections 3–5 in the conversation, but had not yet confirmed that those three were applied. Do not mark H3, shared repository rules or memory cleanup as applied without later confirmation.
 - **Chronicle scope:** This entry records the five correction texts supplied and the oversight/website chat split decision. It does not imply that GPT directly edited GPT Memory, renamed chats, created the branch, or changed any GitHub project repository.
 - **Verification:** The current `2027/Week-01.md` and repository `main` were inspected before this append. Post-commit verification is required before reporting completion.
+
+
+---
+
+## 2027-01-02 — GTL Digital Events workspace implementation and publication blocker (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** GTL Digital; canonical repository `tkprodesign/gtl-digital` (`main`); Cloudflare Pages project `gtl-digital`; Neon project `gtl-digital`.
+- **Events workspace implementation:** Added an Admin Panel Events workspace supporting event listing, search, status filtering, create/edit, archive and restore. Archived records are retained; there is no hard-delete action. The Neon `public.events` schema includes event details, dates, status, type, description, cover image, timestamps, and archive metadata (`archived_from_status`, `archived_at`). The existing Crossover Nights 2026–2027 event remains represented as a concluded event.
+- **API/security implementation:** Added Cloudflare Pages Function route `/api/events` with GET, POST and PATCH operations. The API independently verifies Neon Managed Auth JWTs (issuer, audience, EdDSA/JWKS and required identity claims); mutations require same-origin requests and bearer authentication. In line with the user's current instruction, any authenticated account with a valid email claim may manage events for now. This is an interim all-authenticated-admin access model, not a fine-grained role/permission system.
+- **Repository changes:** Added `src/events-admin.js` and `functions/api/events.js`; mounted the workspace from `src/main.js`; added `@neondatabase/serverless` and `jose`; updated `README.md`. Events implementation PR #1 was squash-merged. Subsequent README and API-auth-guard commits were also made on `main`; latest verified H1 commit at the time of this PCT was `ad1e5bb01184d82784f767624ed35409fe2089cc`. JavaScript syntax checks passed for the three modified runtime files. A full npm build and live authenticated browser test were not run.
+- **Neon verification:** Applied the events table migration and verified the archive metadata columns on the Neon `main` branch. No database connection string or secret value is recorded here.
+- **Publication attempt and blocker:** User explicitly requested publication. Inspected the canonical Cloudflare Pages project and its production deployment. The latest deployment at inspection was still tied to older commit `d61e66afb45b2703abd1eae8490ec76fe196ae38`; the project reported `uses_functions=false`, and both Production and Preview environment-variable sets were empty. Required Pages Function runtime configuration was therefore absent. A static-only upload would not make the Events API operational, so no deployment was triggered and publication was not claimed.
+- **Required before release:** Produce a complete Pages deployment bundle that includes the Functions route; configure `DATABASE_URL` as a Cloudflare secret and the verified `NEON_AUTH_BASE_URL` / `NEON_AUTH_JWKS_URL` variables for the required environments; run a real build; deploy only after the complete bundle and runtime configuration are ready; then test authenticated event listing, create/edit and archive/restore on the live site.
+- **Verification boundary:** GitHub merge, Neon schema and Cloudflare project/deployment configuration were inspected. The new Events workflow is committed but is not confirmed live. No Cloudflare environment variables were configured and no new deployment was made in this PCT. Do not report the Events workspace as published or operational in production.
+- **Privacy:** No database connection strings, passwords, JWTs, API tokens or other secret values were added to Chronicle.
