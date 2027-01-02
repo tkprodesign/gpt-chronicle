@@ -532,3 +532,19 @@
 - **Binding recheck:** Production `RAW_UPLOADS_BUCKET` still points to `gtl-digital-raw-uploads`; the `DRIVE_ACCESS_HUB_API_KEY` secret binding is present. Secret contents remain masked and uninspected.
 - **Boundary:** Deployment is verified. A real Drive-to-R2 transfer and its log entry have not yet been tested.
 
+
+
+---
+
+## 2027-01-02 — GTL Digital Raw Uploads filename-safety patch and latest production deployment verified (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** GTL Digital → Event Ecosystem → Cinematography & Photography → Raw Uploads; repository `tkprodesign/gtl-digital` (`main`); Cloudflare account **TK Pro Cloudflare**.
+- **Repository reconciliation:** Re-inspected the current Chronicle archive and recent commits. GTL `main` advanced after the previously recorded deployment commit `5377daab68060d1f2995c187d7fae778881624b4`; latest commit is `476bf339f6d594f3bfe60b7f848b4b07d7cbe240` (“Correct filename sanitization for path separators and control characters”). The change is limited to the `safeName()` regular expression in `functions/api/drive/transfer.js`, correctly matching path separators and control characters for filename sanitization.
+- **GitHub Actions:** Workflow run #38 / `53330031622` for commit `476bf339` completed with conclusion **success**.
+- **Cloudflare production:** Re-listed Pages production deployments for project `gtl-digital` in **TK Pro Cloudflare**. Latest deployment is `bf6617a5-d281-46a6-b623-dd4c08f11b08` (short ID `bf6617a5`), URL https://bf6617a5.gtl-digital.pages.dev, deploy stage **success**, and deployment metadata commit exactly matches `476bf339f6d594f3bfe60b7f848b4b07d7cbe240`. This supersedes the prior deployment reference `195095cd` for commit `5377daab`.
+- **Runtime configuration recheck:** The latest production deployment retains `RAW_UPLOADS_BUCKET` → `gtl-digital-raw-uploads` and the `DRIVE_ACCESS_HUB_API_KEY` secret binding. Cloudflare masks secret values; none were read or recorded.
+- **Verification boundary:** Source commit, successful Actions run and matching successful Pages deployment are verified. No real Google Drive-to-R2 file transfer has yet been confirmed; end-to-end copy, transfer-log entry, and source-file preservation still require a small non-sensitive test.
+- **Chronicle reconciliation:** Earlier Raw Uploads entries remain historical snapshots. This update records the latest filename-safety correction and superseding production deployment without rewriting prior entries.
+- **Privacy:** No secret values, OAuth credentials, API keys or media content were accessed or recorded.
