@@ -477,3 +477,18 @@
 - **Outstanding dependency:** The physical destination for `Cinematography & Photography/Raw Uploads/` has not yet been identified/confirmed (for example, Cloudflare R2 or another storage service). Until the destination and its upload interface are established, no transfer can be configured or claimed complete.
 - **Privacy:** No raw key, admin token, OAuth credential, or other secret was added to Chronicle.
 
+
+
+---
+
+## 2027-01-02 — GTL Digital Raw Uploads Google Drive browser and transfer workflow requested (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** GTL Digital Event Ecosystem → Cinematography & Photography → Raw Uploads; TK Drive Access Hub.
+- **User request:** Extend Raw Uploads with a direct Google Drive directory browser, proper folder navigation, search, item/folder selection, and copy operations. The user wants to copy selected Drive items either to the Raw Uploads root or to a chosen subfolder reached by navigating the existing Raw Uploads folder tree. Copy progress must be visible, and a transfer log file must be maintained in the Raw Uploads root.
+- **Existing verified integration:** The user previously confirmed the live Raw Uploads UI displayed “Connected successfully. Google Drive access is verified. No files were transferred.” The Pages Function uses the server-side `DRIVE_ACCESS_HUB_API_KEY`; the browser does not receive the key. The Hub currently serves the Drive source/list/download side and does not itself provide GTL destination storage.
+- **Architecture clarification given:** Explained that a Cloudflare R2 bucket would be a private destination store, with the existing workspace folders mapped to object-key paths; the Pages Functions would securely stream/copy source files from the Drive Access Hub into R2; progress and outcomes would be tracked; and a log such as `Raw Uploads Transfer Log.json` would live at the Raw Uploads root. The operation is intended to copy, not move or delete, original Drive files.
+- **Decision status:** R2 was recommended as the destination, but the user has not yet approved R2 provisioning or integration. No bucket was created, no R2 binding/credentials were configured, no Drive items were copied, and no transfer log was created. Do not represent the requested browser/copy workflow as implemented.
+- **Next step:** Explain the practical meaning and implications of creating an R2 bucket and connecting it to GTL Digital; obtain the user's decision before provisioning or changing Cloudflare resources. Once approved, inspect current GTL source and Hub endpoint contracts, implement read-only Drive browsing/search first, then safe copy-to-R2 with folder destination selection, progress/error handling, and an append-only root transfer log.
+- **Privacy and safety:** Do not request or expose the Drive application key. Keep Hub and R2 credentials server-side. Do not grant Drive write scope; the source originals must remain untouched.
