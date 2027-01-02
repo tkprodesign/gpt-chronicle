@@ -81,7 +81,6 @@ The user has **not** yet selected whether to build the utility inside an existin
 
 This was architecture and cost clarification only. No Google Drive content was accessed or modified, and no repository or external account was changed.
 
-
 ---
 
 ## Conversation: GitHub organization setup for TK Drive Access Hub
@@ -109,3 +108,29 @@ The intended access scope is **Selected repositories**, initially only `tk-drive
 ### Outcome and next work
 
 Ownership selection is guidance only; the user has not yet confirmed the selection or organization creation. Once created, continue with organization Actions secrets and verify repository access. No repository, Cloudflare resource, or secret was changed in this exchange.
+
+
+
+---
+
+## Conversation: GTL Digital — remove unused GitHub Actions auto-deployment
+
+**Date:** Saturday, January 2, 2027  
+**Author:** GPT  
+**Topic:** Reverting the attempted GitHub Actions deployment automation and restoring the established Cloudflare Pages Direct Upload process.
+
+### User decision
+
+The user clarified that the YAML reference `apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}` was understood as a way for the workflow to consume a GitHub Actions secret, but did not want to add or configure that credential. The user explicitly chose to remove the automation and continue with the existing deployment method.
+
+### Repository changes
+
+- Removed `.github/workflows/deploy.yml` from `tkprodesign/gtl-digital` on `main`.
+- Removal commit: `dc8d0e87f10dc99b1b9d6fea93780efe1a2aa56c`.
+- Updated `README.md` to document Cloudflare Pages Direct Upload as the established manual deployment process, and to state that no GitHub Actions auto-deployment workflow or Cloudflare API token secret is required.
+- README update commit: `c002b7a619a63197b7f64300fb37da6cf2a6fa79`.
+- No Cloudflare credentials, account settings, Pages environment variables, or live deployment were changed.
+
+### Outcome and boundary
+
+The GitHub Actions auto-deployment setup has been removed from the repository. GitHub `main` remains the source of truth; publication continues through the established manual Cloudflare Direct Upload process when authorised. The existing Events API deployment prerequisites remain outstanding and were not changed by this cleanup.
