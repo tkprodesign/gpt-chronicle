@@ -463,3 +463,17 @@
 - **Storage boundary:** All folders remain structural placeholders. Google Drive is not connected; no files have been uploaded, moved, or imported. Cloud storage integration and file operations/previews/video playback remain future work.
 - **Verification boundary:** Re-inspected the existing Chronicle archive before appending; confirmed both GTL commits and inspected their diffs. Verified runs #21 and #22; both completed successfully. No storage provider was provisioned or connected.
 - **Privacy:** No credentials, tokens, passwords, database URLs, or media files were added to Chronicle.
+
+---
+
+## 2027-01-02 — GTL Digital Raw Uploads transfer key created; destination pending (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Projects:** GTL Digital Event Ecosystem → Cinematography & Photography → Raw Uploads; TK Drive Access Hub.
+- **User confirmation:** The user confirmed that a new TK Drive Access Hub application key was generated in the Admin Console and saved securely. The key value was not shared in chat and is not recorded here.
+- **Intended access:** The key was created for the Google Drive source side of the planned transfer, using the previously specified `drive:read` and `drive:download` scopes. `drive:write` remains reserved and was not requested.
+- **Architecture boundary:** TK Drive Access Hub is a Google Drive read/list/download gateway, not the destination media store. Its current API does not provide an upload/write endpoint into GTL Digital's `Raw Uploads` folder. Creating the source key alone therefore does not establish a working transfer.
+- **Outstanding dependency:** The physical destination for `Cinematography & Photography/Raw Uploads/` has not yet been identified/confirmed (for example, Cloudflare R2 or another storage service). Until the destination and its upload interface are established, no transfer can be configured or claimed complete.
+- **Privacy:** No raw key, admin token, OAuth credential, or other secret was added to Chronicle.
+
