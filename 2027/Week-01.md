@@ -375,3 +375,20 @@
 - **Required before release:** Produce a complete Pages deployment bundle that includes the Functions route; configure `DATABASE_URL` as a Cloudflare secret and the verified `NEON_AUTH_BASE_URL` / `NEON_AUTH_JWKS_URL` variables for the required environments; run a real build; deploy only after the complete bundle and runtime configuration are ready; then test authenticated event listing, create/edit and archive/restore on the live site.
 - **Verification boundary:** GitHub merge, Neon schema and Cloudflare project/deployment configuration were inspected. The new Events workflow is committed but is not confirmed live. No Cloudflare environment variables were configured and no new deployment was made in this PCT. Do not report the Events workspace as published or operational in production.
 - **Privacy:** No database connection strings, passwords, JWTs, API tokens or other secret values were added to Chronicle.
+
+
+---
+
+## 2027-01-02 — GTL Digital church branding reference and website palette (GPT)
+
+- **Author:** GPT
+- **Trigger:** HSK
+- **Project:** GTL Digital — Gospel Truth Liberty Church website and visual identity.
+- **Verified source asset:** Connected Desktop Commander to the user's PC and located/opened `C:\Users\Other Users\Downloads\jubilee 2026 banner.jpg`. The flyer was visually inspected in-session. It identifies Gospel Truth Liberty Church (G.T.L.) and displays the church emblem: a globe held by two hands above an open Bible, with a cross.
+- **User's logo clarification:** The square frame surrounding the emblem in the flyer is a separate presentation frame, not part of the logo itself. Keep the standalone logo and framed logo as distinct assets; do not bake the square frame into every logo variation.
+- **Brand direction proposed:** Royal/navy blue, gold and white/ivory, with restrained sky-blue support. Proposed website palette: `#102F75` royal blue, `#071B45` deep navy, `#D5A32B` heritage gold, `#F4C95D` warm gold, `#FFF9ED` ivory, `#FFFFFF` white, `#DCE9F8` sky mist, and `#202B40` slate ink. These are visually estimated design values, not exact pixel-sampled brand codes.
+- **Website styling recommendation:** Use navy as the dominant identity, gold as a deliberate accent, and ivory/white for clear space. Keep the website cleaner and more contemporary than the ornate Jubilee flyer; reserve decorative framing for contexts that benefit from it.
+- **Requested asset set:** User requested seven deliverables: standalone transparent logo PNG, framed logo PNG, transparent website-header logo, favicon, social profile image, social/link-preview image adaptable to portrait and landscape crops, and a brand identity sheet with logo variation(s) and colours. The user ran out of image attachments and image-generation usage during this session; the asset exports have not been created. Do not imply that any files were generated or extracted.
+- **Verification boundary:** The flyer itself was successfully opened and visually inspected through Desktop Commander. No pixel-level colour sampling, clean logo extraction, vector tracing, or image export was performed. The palette is a practical proposal pending exact sampling from the source artwork.
+- **Next step:** When image-generation capacity is available, prepare the seven assets from the authentic flyer reference, preserving the original emblem and treating the square frame as optional decoration. For website implementation, apply the proposed palette only when the user authorizes the site theme change.
+- **Privacy:** No credentials or unrelated personal data were recorded.
