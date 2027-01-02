@@ -548,3 +548,20 @@
 - **Verification boundary:** Source commit, successful Actions run and matching successful Pages deployment are verified. No real Google Drive-to-R2 file transfer has yet been confirmed; end-to-end copy, transfer-log entry, and source-file preservation still require a small non-sensitive test.
 - **Chronicle reconciliation:** Earlier Raw Uploads entries remain historical snapshots. This update records the latest filename-safety correction and superseding production deployment without rewriting prior entries.
 - **Privacy:** No secret values, OAuth credentials, API keys or media content were accessed or recorded.
+
+---
+
+## 2027-01-02 — GTL Digital developer-only hard reset and session countdown (GPT)
+
+- **Author:** GPT
+- **Trigger:** PCT
+- **Project:** GTL Digital; canonical repository `tkprodesign/gtl-digital` (`main`); Cloudflare Pages project `gtl-digital`.
+- **User request:** Add two global developer-only controls, visible on every site page only while the authenticated developer account `tkprodesign96@gmail.com` is active:
+  1. A fixed bottom-right, circular, icon-only Hard Reset control that cache-busts the active page URL and reloads without clearing the authentication session.
+  2. A fixed bottom-centre countdown showing the actual remaining session lifetime, styled as a restrained rectangular paper note with subtle blush, warm ivory and gold paper texture.
+- **Implementation:** Updated `src/main.js` to check the authenticated Neon session and exact developer email, create/remove both controls, read the session's `expiresAt`, and update the countdown every second. The session check is repeated periodically and after route renders. Ordinary administrators and visitors do not receive either control. The Hard Reset action adds a one-use `__gtl_hard_reset` query parameter, reloads the current URL, and removes that parameter on the subsequent app boot; it does not call sign-out or clear cookies.
+- **Styling:** Added `src/styles/developer-session-tools.css` for fixed positioning, icon button, responsive spacing, and the requested textured paper-note treatment.
+- **GitHub commits:** `8e12767f11aedd984781c1e2def2247d913dfa9a` (developer session logic and stylesheet import); `cc8dde4475dc33ce745b678be1f7bd5bda1d5ef5` (new stylesheet). Both are on `main`; latest observed tree SHA is `cc8dde4475dc33ce745b678be1f7bd5bda1d5ef5`.
+- **Deployment status at archive time:** GitHub Actions deployment run **#53 / ID `53335331826`** was triggered by the latest commit and remained **pending** at the time of inspection. Do not claim the change is live until the run succeeds and the matching Cloudflare Pages production deployment is verified.
+- **Verification boundary:** Repository tree confirms both files and the import are present. No local Vite build or authenticated browser QA was performed in this pass. Confirm Neon Auth's runtime `session.expiresAt` value and test the countdown, session expiry, sign-out removal, ordinary-admin invisibility, and Hard Reset on the deployed site. The query-string cache-bust forces a fresh document URL; it is not a browser-level guarantee that every cached static dependency is bypassed.
+- **Privacy:** No credentials, cookies, session tokens or secret values were read or recorded.
