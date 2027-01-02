@@ -525,3 +525,10 @@
 - **Chronicle reconciliation:** This entry supersedes the earlier same-day statements that R2 had not been provisioned, no binding existed, and the Drive browser/copy workflow remained unimplemented. Those statements are retained as historical snapshots rather than silently rewritten.
 - **Privacy:** No Drive key, Cloudflare token, OAuth credential, Neon secret or media content was read or recorded.
 
+### Follow-up verification — Raw Uploads production deployment (GPT)
+
+- **Actions:** Run #37 / `53329971320` completed with conclusion **success** for GTL commit `5377daab68060d1f2995c187d7fae778881624b4`. Build and Cloudflare Pages deployment steps succeeded: https://github.com/tkprodesign/gtl-digital/actions/runs/53329971320.
+- **Cloudflare production:** Re-read the `gtl-digital` Pages project after the workflow completed. Latest production deployment is `195095cd-edf4-48cf-81d2-d150518d1b4b`, URL https://195095cd.gtl-digital.pages.dev, deployment stage **success**, and metadata commit exactly matches `5377daab68060d1f2995c187d7fae778881624b4`.
+- **Binding recheck:** Production `RAW_UPLOADS_BUCKET` still points to `gtl-digital-raw-uploads`; the `DRIVE_ACCESS_HUB_API_KEY` secret binding is present. Secret contents remain masked and uninspected.
+- **Boundary:** Deployment is verified. A real Drive-to-R2 transfer and its log entry have not yet been tested.
+
